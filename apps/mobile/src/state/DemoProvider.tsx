@@ -590,7 +590,7 @@ export function DemoProvider({ children }: { children: ReactNode }) {
     setLessonError(false);
     try {
       const resumable = resumableSession(state, catalog);
-      if (resumable) {
+      if (resumable?.lesson.id === id) {
         await prepareLesson(resumable.lesson);
         return true;
       }
@@ -612,14 +612,19 @@ export function DemoProvider({ children }: { children: ReactNode }) {
       packages.current.set(packageKey(lesson), lesson);
       setLibrary([...packages.current.values()]);
       saveCache(catalog);
-      // A stale unfinished session (its lesson was republished) gives way to the new version.
+      /* An unfinished session never blocks: starting another lesson, challenge or review drops
+         it (only finished runs are uploaded, so nothing is lost on the server). The same one is
+         resumed above; a stale one (its lesson was republished) also gives way here. */
       setState((current) =>
-        learn(resumableSession(current, catalog) ? current : { ...current, session: null }, {
-          type: 'start',
-          lesson,
-          attemptId: randomUUID(),
-          difficulty: difficultyFor(auth.account?.profile.birthYear, current.recent),
-        }),
+        learn(
+          { ...current, session: null },
+          {
+            type: 'start',
+            lesson,
+            attemptId: randomUUID(),
+            difficulty: difficultyFor(auth.account?.profile.birthYear, current.recent),
+          },
+        ),
       );
       return true;
     } catch {
@@ -642,7 +647,7 @@ export function DemoProvider({ children }: { children: ReactNode }) {
     setLessonError(false);
     try {
       const resumable = resumableSession(state, catalog);
-      if (resumable) {
+      if (resumable?.review) {
         await prepareLesson(resumable.lesson);
         return true;
       }
@@ -663,13 +668,16 @@ export function DemoProvider({ children }: { children: ReactNode }) {
       );
       await prepareLesson(lesson);
       setState((current) =>
-        learn(resumableSession(current, catalog) ? current : { ...current, session: null }, {
-          type: 'start',
-          lesson,
-          attemptId: randomUUID(),
-          difficulty: difficultyFor(auth.account?.profile.birthYear, current.recent),
-          review: { seed, words },
-        }),
+        learn(
+          { ...current, session: null },
+          {
+            type: 'start',
+            lesson,
+            attemptId: randomUUID(),
+            difficulty: difficultyFor(auth.account?.profile.birthYear, current.recent),
+            review: { seed, words },
+          },
+        ),
       );
       return true;
     } catch {
@@ -687,7 +695,7 @@ export function DemoProvider({ children }: { children: ReactNode }) {
     setLessonError(false);
     try {
       const resumable = resumableSession(state, catalog);
-      if (resumable) {
+      if (resumable?.boss?.courseId === courseId) {
         await prepareLesson(resumable.lesson);
         return true;
       }
@@ -706,17 +714,20 @@ export function DemoProvider({ children }: { children: ReactNode }) {
       const lesson = composeBoss(lessons, seed);
       await prepareLesson(lesson);
       setState((current) =>
-        learn(resumableSession(current, catalog) ? current : { ...current, session: null }, {
-          type: 'start',
-          lesson,
-          attemptId: randomUUID(),
-          difficulty: difficultyFor(auth.account?.profile.birthYear, current.recent),
-          boss: {
-            courseId,
-            seed,
-            lessons: lessons.map((l) => ({ lessonId: l.id, version: l.version })),
+        learn(
+          { ...current, session: null },
+          {
+            type: 'start',
+            lesson,
+            attemptId: randomUUID(),
+            difficulty: difficultyFor(auth.account?.profile.birthYear, current.recent),
+            boss: {
+              courseId,
+              seed,
+              lessons: lessons.map((l) => ({ lessonId: l.id, version: l.version })),
+            },
           },
-        }),
+        ),
       );
       return true;
     } catch {

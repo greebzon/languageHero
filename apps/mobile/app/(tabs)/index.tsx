@@ -46,25 +46,14 @@ export default function WorldsScreen() {
   const elsewhere = resume && resume.lesson.language !== language ? resume.lesson.language : null;
   const next = elsewhere ? current?.next : (resume?.lesson ?? current?.next);
   const openCourse = (id: string) => router.push({ pathname: '/course', params: { id } });
+  // An unfinished lesson never blocks another one: starting something else drops it.
   async function start(id: string) {
-    if (resume && resume.lesson.id !== id) {
-      setMessage(t('home.finishStarted'));
-      return;
-    }
     if (await startLesson(id)) router.push('/lesson');
   }
   async function challenge(courseId: string) {
-    if (resume && !resume.boss) {
-      setMessage(t('home.finishStarted'));
-      return;
-    }
     if (await startBoss(courseId)) router.push('/lesson');
   }
   async function review() {
-    if (resume && !resume.review) {
-      setMessage(t('home.finishStarted'));
-      return;
-    }
     if (await startReview()) router.push('/lesson');
   }
   return (

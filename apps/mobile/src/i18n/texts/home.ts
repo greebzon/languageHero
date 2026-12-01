@@ -4,8 +4,6 @@ import { defineTexts } from '../define';
 export const home = defineTexts({
   ru: {
     brandSub: 'Карта миров',
-    finishStarted:
-      'Сначала закончим начатый урок. Кнопка «Продолжить урок» вернёт тебя на сохранённое место.',
     hello: 'Привет, {name}!',
     bossStart: 'Испытание сета 👑',
     bossAgain: 'Испытание ещё раз',
@@ -55,8 +53,6 @@ export const home = defineTexts({
   },
   en: {
     brandSub: 'World map',
-    finishStarted:
-      'Let’s finish the lesson you started first. The «Continue lesson» button takes you back to where you stopped.',
     hello: 'Hi, {name}!',
     bossStart: 'Set challenge 👑',
     bossAgain: 'Challenge again',
@@ -101,7 +97,6 @@ export const home = defineTexts({
   },
   he: {
     brandSub: 'מפת העולמות',
-    finishStarted: 'קודם נסיים את השיעור שהתחלנו. הכפתור «להמשיך שיעור» יחזיר לאותו מקום.',
     hello: 'שלום, {name}!',
     bossStart: 'אתגר הסט 👑',
     bossAgain: 'שוב לאתגר',
@@ -171,7 +166,6 @@ export const course = defineTexts({
     },
     unavailable: 'Этот сет пока недоступен. Собирай звёзды за уроки или вернись к выбору миров.',
     tip: 'Здесь можно ошибаться.\nТим поможет попробовать ещё!',
-    finishStarted: 'Сначала закончим начатый урок. Тим сохранил твоё место на карте.',
     previousFirst: 'Пройди предыдущие уроки, чтобы открыть это приключение.',
   },
   en: {
@@ -193,7 +187,6 @@ export const course = defineTexts({
     },
     unavailable: 'This set isn’t open yet. Collect stars in lessons or go back to the worlds.',
     tip: 'Mistakes are fine here.\nTim will help you try again!',
-    finishStarted: 'Let’s finish the lesson you started first. Tim saved your place on the map.',
     previousFirst: 'Finish the earlier lessons to open this adventure.',
   },
   he: {
@@ -215,7 +208,6 @@ export const course = defineTexts({
     },
     unavailable: 'הסט הזה עוד לא פתוח. אוספים כוכבים בשיעורים או חוזרים לבחירת העולמות.',
     tip: 'כאן מותר לטעות.\nטים יעזור לנסות שוב!',
-    finishStarted: 'קודם נסיים את השיעור שהתחלנו. טים שמר את המקום במפה.',
     previousFirst: 'צריך לסיים את השיעורים הקודמים כדי לפתוח את ההרפתקה הזאת.',
   },
 });

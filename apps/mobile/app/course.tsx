@@ -41,8 +41,7 @@ export default function MapScreen() {
     if (await startLesson(id)) router.push('/lesson');
   }
   async function challenge(courseId: string) {
-    if (resume && !resume.boss) setLocked(true);
-    else if (await startBoss(courseId)) router.push('/lesson');
+    if (await startBoss(courseId)) router.push('/lesson');
   }
   return (
     <Screen>
@@ -140,8 +139,7 @@ export default function MapScreen() {
                             : t('course.lockedA11y', { title: refTitle(lesson, locale) })
                         }
                         onPress={() => {
-                          if (!unlocked || (resume && resume.lesson.id !== lesson.id))
-                            setLocked(true);
+                          if (!unlocked) setLocked(true);
                           else void start(lesson.id);
                         }}
                         disabled={loadingLesson}
@@ -190,10 +188,7 @@ export default function MapScreen() {
                           }
                           tone={next ? 'green' : 'light'}
                           disabled={loadingLesson}
-                          onPress={() => {
-                            if (resume && resume.lesson.id !== lesson.id) setLocked(true);
-                            else void start(lesson.id);
-                          }}
+                          onPress={() => void start(lesson.id)}
                           style={{ marginTop: 12 }}
                         />
                       )}
@@ -227,9 +222,7 @@ export default function MapScreen() {
           <View style={s.dialog}>
             <Icon name="leaf-outline" size={38} />
             <Heading>{t('common.stepByStep')}</Heading>
-            <Label style={{ textAlign: 'center' }}>
-              {resume ? t('course.finishStarted') : t('course.previousFirst')}
-            </Label>
+            <Label style={{ textAlign: 'center' }}>{t('course.previousFirst')}</Label>
             <ToyButton title={t('common.ok')} onPress={() => setLocked(false)} />
           </View>
         </View>

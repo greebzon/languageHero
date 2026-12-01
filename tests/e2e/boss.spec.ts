@@ -31,6 +31,13 @@ test('the set challenge opens after the set, crowns it with a chest, and can be 
   await page.getByTestId('open-en-forest').click();
   await expect(page.getByTestId('boss-card')).toContainText('Испытание сета');
   await page.screenshot({ path: 'test-results/boss-card.png', fullPage: true });
+  // A repeat started and left unanswered does not block the challenge: it gives way to it.
+  await page.getByTestId('start-lesson').click();
+  await expect(page.getByTestId('question-counter')).toHaveText(/^1 \//);
+  await page.getByRole('button', { name: 'Выйти из урока', exact: true }).click();
+  await page.getByRole('button', { name: 'Вернуться на карту', exact: true }).click();
+  await expect(page.getByTestId('resume-lesson')).toBeVisible();
+  await page.getByTestId('open-en-forest').click();
   await page.getByTestId('start-boss').click();
   await expect(page.getByTestId('hearts')).toHaveText('❤️❤️❤️');
   const boss = await playing(page);
