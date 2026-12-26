@@ -1,12 +1,13 @@
 import type { ReactNode } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
-import type { ChoiceOptions } from '@lingvohero/contracts';
+import type { ChoiceOptions, ChoiceView, ExerciseOf } from '@lingvohero/contracts';
 import { Heading, Icon, Label } from '../components/ui';
 import { LessonImage } from '../components/LessonImage';
 import { AudioControl } from '../components/AudioControl';
 import type { TextKey } from '../i18n';
 import { colors } from '../theme';
 import { kit, useExerciseKit } from './kit';
+import { Speaker, useSpokenWords } from './spoken';
 import type { MechanicProps, MobileMechanic } from './types';
 
 const instructions: Record<ChoiceOptions, TextKey> = {
@@ -16,9 +17,54 @@ const instructions: Record<ChoiceOptions, TextKey> = {
   'yes-no': 'exercise.chooseYesNo',
 };
 
+/* What a child who cannot read yet gets for a piece to be read: a written word is heard, its
+   translation is a picture. */
+const UNREAD: Partial<Record<ChoiceView, ChoiceView>> = { text: 'audio', translation: 'image' };
+function unreadShow(show: ExerciseOf<'choice'>['show']) {
+  const pieces = show.map((p) => ({ ...p, view: UNREAD[p.view] ?? p.view }));
+  return pieces.filter(
+    (p, i) => pieces.findIndex((q) => q.view === p.view && q.wordId === p.wordId) === i,
+  );
+}
+
+/** The word with the letter asked about standing out: a child who cannot read matches shapes. */
+function LetterModel({
+  spelling,
+  letter,
+  style,
+}: {
+  spelling: string;
+  letter: string;
+  style: object;
+}) {
+  const at = spelling.indexOf(letter);
+  return (
+    <Heading testID="letter-model" style={[s.questionText, s.ghost, style]}>
+      {spelling.slice(0, at)}
+      <Heading style={[s.questionText, s.letter]}>{letter}</Heading>
+      {spelling.slice(at + letter.length)}
+    </Heading>
+  );
+}
+
 /* «Выбор»: the question is made of `show` pieces, the options look the way `as` says. */
 function Choice({ lesson, exercise, draft, correct, onChange }: MechanicProps<'choice'>) {
-  const { t, word, size, direction, translated } = useExerciseKit(lesson);
+  const { t, word, size, direction, translated, preReader } = useExerciseKit(lesson);
+  const { say, saying } = useSpokenWords(lesson);
+  const show = preReader ? unreadShow(exercise.show) : exercise.show;
+  // The options are written words: a child who cannot read yet hears them.
+  const spoken = preReader && exercise.as === 'text';
+  const letter = exercise.options.find((o) => o.id === exercise.answerId)?.letter?.normalize('NFC');
+  const spelling = show[0] && word(show[0].wordId).spelling.normalize('NFC');
+  const model =
+    preReader && letter && spelling?.includes(letter) ? { spelling, letter } : undefined;
+  const instruction: TextKey = spoken
+    ? 'exercise.chooseSpoken'
+    : model
+      ? 'exercise.chooseLetterModel'
+      : preReader && exercise.as === 'image' && show.some((p) => p.view === 'audio')
+        ? 'exercise.listen'
+        : instructions[exercise.as];
   const chosen = draft && 'choiceId' in draft ? draft.choiceId : null;
   const option = (id: string, label: string, content: ReactNode, style?: object) => (
     <Pressable
@@ -28,7 +74,11 @@ function Choice({ lesson, exercise, draft, correct, onChange }: MechanicProps<'c
       accessibilityLabel={label}
       accessibilityState={{ selected: chosen === id, disabled: correct }}
       disabled={correct}
-      onPress={() => onChange({ choiceId: id })}
+      onPress={() => {
+        onChange({ choiceId: id });
+        const wordId = exercise.options.find((o) => o.id === id)?.wordId;
+        if (spoken && wordId) say(wordId);
+      }}
       style={[
         style ?? kit.card,
         chosen === id && kit.selected,
@@ -40,10 +90,10 @@ function Choice({ lesson, exercise, draft, correct, onChange }: MechanicProps<'c
   );
   return (
     <>
-      <Label style={kit.instructions}>{t(instructions[exercise.as])}</Label>
-      {exercise.show.length > 0 && (
+      <Label style={kit.instructions}>{t(instruction)}</Label>
+      {show.length > 0 && (
         <View style={s.question}>
-          {exercise.show.map(({ view, wordId }, i) => {
+          {show.map(({ view, wordId }, i) => {
             const w = word(wordId);
             if (view === 'audio')
               return (
@@ -59,6 +109,7 @@ function Choice({ lesson, exercise, draft, correct, onChange }: MechanicProps<'c
               </Heading>
             );
           })}
+          {model && <LetterModel {...model} style={direction} />}
         </View>
       )}
       {exercise.as === 'yes-no' ? (
@@ -112,6 +163,8 @@ function Choice({ lesson, exercise, draft, correct, onChange }: MechanicProps<'c
               <>
                 {exercise.as === 'image' ? (
                   <LessonImage lesson={lesson} id={w.imageId} size={size} />
+                ) : spoken && !correct ? (
+                  <Speaker on={saying(w.id)} size={48} />
                 ) : (
                   <Heading style={[s.optionWord, direction]}>{w.text}</Heading>
                 )}
@@ -130,6 +183,8 @@ const s = StyleSheet.create({
   question: { alignItems: 'center', gap: 10 },
   audio: { alignSelf: 'stretch' },
   questionText: { fontSize: 30, lineHeight: 38, textAlign: 'center' },
+  ghost: { color: '#B9C6D6' },
+  letter: { color: colors.blueInk },
   optionWord: { fontSize: 22, lineHeight: 30, paddingVertical: 14 },
   yesNo: { flexDirection: 'row', gap: 12, marginTop: 18 },
 });

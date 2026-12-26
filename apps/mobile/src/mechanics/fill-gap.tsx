@@ -4,22 +4,31 @@ import { LessonImage } from '../components/LessonImage';
 import { AudioControl } from '../components/AudioControl';
 import { colors } from '../theme';
 import { kit, useExerciseKit } from './kit';
+import { useSpokenWords } from './spoken';
 import type { MechanicProps, MobileMechanic } from './types';
 
 /* The sentence with a gap; the chosen word appears in it. Options of lesson words carry their
-   picture, so a child who reads slowly still knows which word is which. */
+   picture, so a child who reads slowly still knows which word is which. One who cannot read
+   yet hears the missing word (or the whole sentence, when it is recorded) and finds its picture;
+   a word without a recording stands in the gap in faded letters. */
 function FillGap({ lesson, exercise, draft, correct, onChange }: MechanicProps<'fill-gap'>) {
-  const { t, word, direction } = useExerciseKit(lesson);
+  const { t, word, direction, preReader } = useExerciseKit(lesson);
+  const { say } = useSpokenWords(lesson);
   const chosen = draft && 'choiceId' in draft ? draft.choiceId : null;
   const filled = exercise.options.find((o) => o.id === chosen);
+  const answer = exercise.options.find((o) => o.id === exercise.answerId)!;
+  const missing =
+    preReader && !exercise.audioId && answer.wordId ? word(answer.wordId).audioId : undefined;
+  const audioId = exercise.audioId ?? missing;
+  const ghost = preReader && !audioId ? answer.text : undefined;
   return (
     <>
-      <Label style={kit.instructions}>{t('exercise.gap')}</Label>
-      {exercise.audioId && (
+      <Label style={kit.instructions}>{t(missing ? 'exercise.listen' : 'exercise.gap')}</Label>
+      {audioId && (
         <AudioControl
           lesson={lesson}
-          audioId={exercise.audioId}
-          caption="audio.sentence"
+          audioId={audioId}
+          caption={missing ? 'audio.word' : 'audio.sentence'}
           autoPlay
         />
       )}
@@ -33,7 +42,7 @@ function FillGap({ lesson, exercise, draft, correct, onChange }: MechanicProps<'
         {!!exercise.before && <Heading style={s.text}>{exercise.before}</Heading>}
         <View style={[s.gap, filled && s.filled, correct && kit.correct]}>
           <Heading style={[s.text, !filled && { color: colors.muted }]}>
-            {filled?.text ?? '   ?   '}
+            {filled?.text ?? ghost ?? '   ?   '}
           </Heading>
         </View>
         {!!exercise.after && <Heading style={s.text}>{exercise.after}</Heading>}
@@ -47,7 +56,10 @@ function FillGap({ lesson, exercise, draft, correct, onChange }: MechanicProps<'
             accessibilityLabel={t('exercise.wordTile', { word: o.text })}
             accessibilityState={{ selected: chosen === o.id, disabled: correct }}
             disabled={correct}
-            onPress={() => onChange({ choiceId: o.id })}
+            onPress={() => {
+              onChange({ choiceId: o.id });
+              if (preReader && o.wordId) say(o.wordId);
+            }}
             style={[s.option, chosen === o.id && kit.selected]}
           >
             {o.wordId && <LessonImage lesson={lesson} id={word(o.wordId).imageId} size={48} />}

@@ -52,7 +52,9 @@ test('a five-year-old builds words from the model; age 8 in the profile brings t
   for (const tile of mixed.tiles)
     await expect(page.getByTestId(`letter-${tile.id}`)).toHaveCount(own.includes(tile) ? 1 : 0);
 
-  // Eight years old in the profile: the same exercise comes back plain, distractors included.
+  // Eight years old in the profile: the same exercise comes back plain. The lesson was begun at
+  // five (flawless runs do not lift a child who cannot read yet), so it stays eased: one
+  // distractor letter of the group 6–7.
   await page.getByRole('button', { name: 'Выйти из урока', exact: true }).click();
   await page.getByRole('button', { name: 'Вернуться на карту', exact: true }).click();
   await page.getByRole('tab', { name: 'Профиль' }).click();
@@ -67,6 +69,7 @@ test('a five-year-old builds words from the model; age 8 in the profile brings t
   await expect(
     page.getByText('Собери слово. Нажми на буквы по порядку.', { exact: true }),
   ).toBeVisible();
-  for (const tile of mixed.tiles) await expect(page.getByTestId(`letter-${tile.id}`)).toBeVisible();
+  for (const tile of own) await expect(page.getByTestId(`letter-${tile.id}`)).toBeVisible();
+  await expect(page.locator('[data-testid^="letter-"]')).toHaveCount(own.length + 1);
   await expect(page.getByTestId('slot-0')).toHaveCount(0);
 });

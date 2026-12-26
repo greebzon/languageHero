@@ -4,24 +4,30 @@ import { Heading, Icon, Label } from '../components/ui';
 import { LessonImage } from '../components/LessonImage';
 import { colors } from '../theme';
 import { kit, useExerciseKit } from './kit';
+import { Speaker, useSpokenWords } from './spoken';
 import type { MechanicProps, MobileMechanic } from './types';
 
 const cardWord = (card: string) => card.replace(/-(image|text)$/, '');
+/** How long two cards that do not match stay open; a word that is heard needs longer. */
+const SHOWN_MS = 900;
+const HEARD_MS = 1800;
 
 /* Cards are turned two at a time; a picture and its word stay open, anything else turns back.
    Only the pairs found go into the answer, so the game ends when the last one is found. */
 function Memory({ lesson, exercise, draft, correct, onChange }: MechanicProps<'memory'>) {
-  const { t, word, direction } = useExerciseKit(lesson);
+  const { t, word, direction, preReader } = useExerciseKit(lesson);
+  const { say, saying } = useSpokenWords(lesson);
   const found = draft && 'pairs' in draft ? draft.pairs : {};
   const [open, setOpen] = useState<string[]>([]);
   // Two cards that do not match stay visible for a moment, then turn back.
   useEffect(() => {
     if (open.length < 2) return;
-    const timer = setTimeout(() => setOpen([]), 900);
+    const timer = setTimeout(() => setOpen([]), preReader ? HEARD_MS : SHOWN_MS);
     return () => clearTimeout(timer);
-  }, [open]);
+  }, [open, preReader]);
   const turn = (card: string) => {
     if (correct || open.length >= 2 || open.includes(card) || found[cardWord(card)]) return;
+    if (preReader && card.endsWith('-text')) say(cardWord(card));
     const next = [...open, card];
     if (next.length === 2 && cardWord(next[0]!) === cardWord(card)) {
       onChange({ pairs: { ...found, [cardWord(card)]: cardWord(card) } });
@@ -30,7 +36,9 @@ function Memory({ lesson, exercise, draft, correct, onChange }: MechanicProps<'m
   };
   return (
     <>
-      <Label style={kit.instructions}>{t('exercise.memory')}</Label>
+      <Label style={kit.instructions}>
+        {t(preReader ? 'exercise.memoryListen' : 'exercise.memory')}
+      </Label>
       <View style={s.table}>
         {exercise.order.map((card, index) => {
           const id = cardWord(card);
@@ -56,6 +64,8 @@ function Memory({ lesson, exercise, draft, correct, onChange }: MechanicProps<'m
                 <Icon name="help" size={34} color="#FFFFFF" />
               ) : picture ? (
                 <LessonImage lesson={lesson} id={word(id).imageId} size={64} />
+              ) : preReader && !found[id] ? (
+                <Speaker on={saying(id)} size={44} />
               ) : (
                 <Heading style={[s.word, direction]}>{word(id).text}</Heading>
               )}

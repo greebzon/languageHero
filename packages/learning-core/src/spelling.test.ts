@@ -2,8 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { releaseSchema } from '@lingvohero/contracts';
 import { assess } from './course';
-import { ageFrom, birthYearFor } from './age';
-import { spellingHelp, spellingTiles } from './spelling';
+import { ageFrom, birthYearFor, isPreReader } from './age';
+import { sentenceTiles, spellingHelp, spellingTiles } from './spelling';
 import data from '../../../content/seed.json';
 
 const { lessons } = releaseSchema.parse(data);
@@ -13,6 +13,37 @@ test('the age the child taps becomes a birth year that keeps growing', () => {
   assert.equal(birthYearFor(6, now), 2020);
   assert.equal(ageFrom(2020, now), 6);
   assert.equal(ageFrom(2020, new Date('2027-03-01T12:00:00Z')), 7);
+});
+
+test('children up to six are not asked to read; without an age nothing changes', () => {
+  assert.deepEqual(
+    [4, 5, 6, 7, 8].map((age) => isPreReader(birthYearFor(age, now), now)),
+    [true, true, true, false, false],
+  );
+  assert.equal(isPreReader(null, now), false);
+  assert.equal(isPreReader(undefined, now), false);
+});
+
+test('the sentence model is the sentence in order, and following it is a correct answer', () => {
+  const exercise = {
+    id: 'ex',
+    type: 'build-sentence' as const,
+    prompt: 'p',
+    hint: 'h',
+    tokens: [
+      { id: 'a', text: 'cat' },
+      { id: 'b', text: 'the' },
+      { id: 'c', text: 'dog' },
+      { id: 'd', text: 'sees' },
+      { id: 'e', text: 'the' },
+      { id: 'f', text: 'blue' },
+    ],
+    answer: ['The', 'dog', 'sees', 'the', 'cat'],
+    audioId: 'sentence',
+  };
+  const tileIds = sentenceTiles(exercise).map((t) => t.id);
+  assert.deepEqual(tileIds, ['b', 'c', 'd', 'e', 'a']);
+  assert.equal(assess(exercise, { tileIds }, lessons[0]!), 'correct');
 });
 
 test('up to six «Собери слово» shows the model, from seven on the plain exercise', () => {

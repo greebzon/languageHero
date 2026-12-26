@@ -1,5 +1,7 @@
 import { StyleSheet, useWindowDimensions } from 'react-native';
 import type { CourseLesson } from '@lingvohero/contracts';
+import { isPreReader } from '@lingvohero/learning-core';
+import { useAccount } from '../account/AccountProvider';
 import { useDemo } from '../state/DemoProvider';
 import { useT } from '../i18n';
 import { showTranslation, wordDirection } from '../i18n/content';
@@ -9,6 +11,7 @@ import { colors } from '../theme';
 export function useExerciseKit(lesson: CourseLesson) {
   const { width } = useWindowDimensions();
   const { fullCatalog } = useDemo();
+  const { account } = useAccount();
   const { t, locale } = useT();
   return {
     t,
@@ -18,6 +21,9 @@ export function useExerciseKit(lesson: CourseLesson) {
     direction: { direction: wordDirection(fullCatalog, lesson.language) },
     // A translation into the language being learned would only repeat the word.
     translated: showTranslation(lesson.language, locale),
+    // Too young to read: words to be read are heard instead (spoken.tsx) or matched by shape.
+    // By age only, and only on screen: the exercise and its answer stay the same.
+    preReader: isPreReader(account?.profile.birthYear),
   };
 }
 

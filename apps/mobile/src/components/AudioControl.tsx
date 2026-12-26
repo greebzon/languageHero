@@ -15,12 +15,14 @@ import { Icon, Label } from './ui';
 import { colors, fonts } from '../theme';
 
 /* Word lists show dozens of compact buttons at once; a player per button would load every
-   clip on mount and make scrolling stutter, so they share one lazily created player. */
+   clip on mount and make scrolling stutter, so they share one lazily created player. It
+   remembers the file, not the media id: lessons reuse an id for different recordings. */
+type Source = string | number;
 let shared: AudioPlayer | null = null;
-let sharedId: string | null = null;
+let sharedSource: Source | null = null;
 const listeners = new Set<() => void>();
-function setShared(id: string | null) {
-  sharedId = id;
+function setShared(source: Source | null) {
+  sharedSource = source;
   listeners.forEach((l) => l());
 }
 const subscribe = (l: () => void) => {
@@ -29,29 +31,19 @@ const subscribe = (l: () => void) => {
     listeners.delete(l);
   };
 };
-function CompactSpeaker({
-  audioId,
-  source,
-  word,
-}: {
-  audioId: string;
-  source: string | number;
-  /* The spoken word, for screen readers. */
-  word: string;
-}) {
+/** Recordings played one at a time on the shared player; `playing` is the one heard now. */
+export function useSharedAudio() {
   if (!shared) shared = createAudioPlayer(null);
   const player = shared;
   const status = useAudioPlayerStatus(player);
-  const current = useSyncExternalStore(subscribe, () => sharedId);
+  const current = useSyncExternalStore(subscribe, () => sharedSource);
   const { state, dispatch } = useDemo();
-  const { t } = useT();
-  const playing = current === audioId && status.playing;
-  async function play() {
+  async function play(source: Source) {
     if (!state.soundEnabled) dispatch({ type: 'sound', enabled: true });
     try {
       await setAudioModeAsync({ playsInSilentMode: true, shouldPlayInBackground: false });
-      if (current !== audioId) {
-        setShared(audioId);
+      if (sharedSource !== source) {
+        setShared(source);
         player.replace(source);
       } else await player.seekTo(0);
       player.play();
@@ -59,11 +51,24 @@ function CompactSpeaker({
       setShared(null);
     }
   }
+  return { play, playing: status.playing ? current : null };
+}
+function CompactSpeaker({
+  source,
+  word,
+}: {
+  source: Source;
+  /* The spoken word, for screen readers. */
+  word: string;
+}) {
+  const { t } = useT();
+  const audio = useSharedAudio();
+  const playing = audio.playing === source;
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={t('audio.listenTo', { word })}
-      onPress={() => void play()}
+      onPress={() => void audio.play(source)}
       style={s.compact}
     >
       <Icon name={playing ? 'volume-high' : 'volume-medium-outline'} color={colors.blueInk} />
@@ -90,7 +95,6 @@ export function AudioControl({
   if (compact)
     return (
       <CompactSpeaker
-        audioId={audioId}
         source={source}
         word={lesson.words.find((w) => w.audioId === audioId)?.text ?? ''}
       />

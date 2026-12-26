@@ -262,11 +262,14 @@ test('the age group follows the birth year', () => {
   assert.deepEqual(difficultyFor(birthYearFor(7, now), [], now), { ageBand: '6-7' });
   assert.deepEqual(difficultyFor(birthYearFor(8, now), [], now), { ageBand: '8-9' });
   assert.deepEqual(difficultyFor(2010, [], now), { ageBand: '8-9' });
-  // Three flawless runs lift a 6-year-old, three hard ones ease an older child; one run or a
+  // Three flawless runs lift a 7-year-old, three hard ones ease an older child; one run or a
   // mixed streak changes nothing.
-  const six = birthYearFor(6, now);
-  assert.deepEqual(difficultyFor(six, [1, 3, 3, 3], now), { ageBand: '8-9' });
-  assert.deepEqual(difficultyFor(six, [3, 2, 3], now), { ageBand: '6-7' });
+  const seven = birthYearFor(7, now);
+  assert.deepEqual(difficultyFor(seven, [1, 3, 3, 3], now), { ageBand: '8-9' });
+  assert.deepEqual(difficultyFor(seven, [3, 2, 3], now), { ageBand: '6-7' });
+  // A child who cannot read yet stays with the easier tasks, however well they go.
+  for (const age of [4, 5, 6])
+    assert.deepEqual(difficultyFor(birthYearFor(age, now), [3, 3, 3], now), { ageBand: '6-7' });
   assert.deepEqual(difficultyFor(2010, [3, 1, 1, 1], now), { ageBand: '6-7' });
   assert.deepEqual(difficultyFor(null, [1, 1, 1], now), { ageBand: '6-7' });
   assert.deepEqual(difficultyFor(2010, [1, 1], now), { ageBand: '8-9' });

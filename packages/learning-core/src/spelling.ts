@@ -1,5 +1,5 @@
-import type { CourseExercise } from '@lingvohero/contracts';
-import { ageFrom } from './age';
+import { sentenceKey, type CourseExercise } from '@lingvohero/contracts';
+import { isPreReader } from './age';
 
 /**
  * How much «Собери слово» helps. `model`: the word stands in faded letters in its slots and
@@ -7,12 +7,10 @@ import { ageFrom } from './age';
  * `self`: the plain exercise with distractor letters.
  */
 export type SpellingHelp = 'model' | 'self';
-/** Up to this age children mostly cannot read yet, Latin letters even less. */
-export const MODEL_SPELLING_MAX_AGE = 6;
 
 /** No age yet (an account from before the question): the exercise as it always was. */
 export function spellingHelp(birthYear: number | null, now: Date): SpellingHelp {
-  return birthYear !== null && ageFrom(birthYear, now) <= MODEL_SPELLING_MAX_AGE ? 'model' : 'self';
+  return isPreReader(birthYear, now) ? 'model' : 'self';
 }
 
 /** The word's tiles in their shuffled order, without the distractors (NFC, as the schema). */
@@ -27,4 +25,16 @@ export function spellingTiles(
     needed.splice(index, 1);
     return true;
   });
+}
+
+/** «Собери фразу» from a model: the tiles of the sentence in its order, without the extra words. */
+export function sentenceTiles(exercise: Extract<CourseExercise, { type: 'build-sentence' }>) {
+  const left = [...exercise.tokens];
+  return exercise.answer.map(
+    (word) =>
+      left.splice(
+        left.findIndex((t) => sentenceKey(t.text) === sentenceKey(word)),
+        1,
+      )[0]!,
+  );
 }
