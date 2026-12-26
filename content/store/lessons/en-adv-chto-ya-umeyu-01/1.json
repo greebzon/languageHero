@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-chto-ya-umeyu-01",
+  "version": 1,
+  "language": "en",
+  "title": "Кто как движется?",
+  "presentation": {
+    "intro": "Привет! Я Тим, лис. Давай посмотрим, кто умеет бегать, прыгать, плавать и летать!",
+    "completionTitle": "Звери в движении!",
+    "completionMessage": "Отлично! Ты подбираешь движение для зверя: dog can run, fish can swim, owl can fly."
+  },
+  "texts": {
+    "en": {
+      "title": "Who Moves How?",
+      "presentation": {
+        "intro": "Hi! I’m Tim, the fox. Let’s see who can run, jump, swim, and fly!",
+        "completionTitle": "Animals on the Move!",
+        "completionMessage": "Great! You match a move to an animal: dog can run, fish can swim, owl can fly."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Answer Tim’s question.",
+          "hint": "Tim: The question is about what a bird can do."
+        },
+        "ex-2": {
+          "prompt": "Listen to the sentence and choose the picture.",
+          "hint": "Tim: Listen to what the fish does."
+        },
+        "ex-3": {
+          "prompt": "Answer Tim’s question.",
+          "hint": "Tim: The question is about what a dog can do."
+        },
+        "ex-4": {
+          "prompt": "Listen to the sentence and choose the picture.",
+          "hint": "Tim: Listen to what the animal can do."
+        },
+        "ex-5": {
+          "prompt": "Choose the word for the gap.",
+          "hint": "Tim: Remember what a fish can do."
+        },
+        "ex-6": {
+          "prompt": "Look at the picture and choose the word.",
+          "hint": "Tim: Find the animal’s name in the picture."
+        }
+      },
+      "words": {
+        "dog": {
+          "translation": "a dog"
+        },
+        "fly": {
+          "translation": "to fly"
+        },
+        "owl": {
+          "translation": "an owl"
+        },
+        "run": {
+          "translation": "to run"
+        },
+        "fish": {
+          "translation": "a fish"
+        },
+        "swim": {
+          "translation": "to swim"
+        }
+      }
+    },
+    "he": {
+      "title": "מי זז איך?",
+      "presentation": {
+        "intro": "שלום! אני טים, השועל. בואו נראה מי יכול לרוץ, לקפוץ, לשחות ולעוף!",
+        "completionTitle": "חיות בתנועה!",
+        "completionMessage": "כל הכבוד! אפשר להתאים תנועה לחיה: dog can run, fish can swim, owl can fly."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "לענות לטים על השאלה.",
+          "hint": "טים: השאלה היא על מה שציפור יכולה לעשות."
+        },
+        "ex-2": {
+          "prompt": "להקשיב למשפט ולבחור תמונה.",
+          "hint": "טים: להקשיב למה שהדג עושה."
+        },
+        "ex-3": {
+          "prompt": "לענות לטים על השאלה.",
+          "hint": "טים: השאלה היא על מה שכלב יכול לעשות."
+        },
+        "ex-4": {
+          "prompt": "להקשיב למשפט ולבחור תמונה.",
+          "hint": "טים: להקשיב למה שהחיה יכולה לעשות."
+        },
+        "ex-5": {
+          "prompt": "לבחור מילה לחסר.",
+          "hint": "טים: להיזכר במה שדג יכול לעשות."
+        },
+        "ex-6": {
+          "prompt": "להסתכל על התמונה ולבחור מילה.",
+          "hint": "טים: למצוא את שם החיה בתמונה."
+        }
+      },
+      "words": {
+        "dog": {
+          "translation": "כלב"
+        },
+        "fly": {
+          "translation": "לעוף"
+        },
+        "owl": {
+          "translation": "ינשוף"
+        },
+        "run": {
+          "translation": "לרוץ"
+        },
+        "fish": {
+          "translation": "דג"
+        },
+        "swim": {
+          "translation": "לשחות"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "run",
+      "text": "run",
+      "spelling": "run",
+      "translation": "бежать",
+      "imageId": "run-image",
+      "audioId": "run-audio"
+    },
+    {
+      "id": "swim",
+      "text": "swim",
+      "spelling": "swim",
+      "translation": "плавать",
+      "imageId": "swim-image",
+      "audioId": "swim-audio"
+    },
+    {
+      "id": "fly",
+      "text": "fly",
+      "spelling": "fly",
+      "translation": "летать",
+      "imageId": "fly-image",
+      "audioId": "fly-audio"
+    },
+    {
+      "id": "dog",
+      "text": "A dog",
+      "spelling": "dog",
+      "translation": "собака",
+      "imageId": "dog-image",
+      "audioId": "dog-audio"
+    },
+    {
+      "id": "fish",
+      "text": "A fish",
+      "spelling": "fish",
+      "translation": "рыбка",
+      "imageId": "fish-image",
+      "audioId": "fish-audio"
+    },
+    {
+      "id": "owl",
+      "text": "An owl",
+      "spelling": "owl",
+      "translation": "сова",
+      "imageId": "owl-image",
+      "audioId": "owl-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "run-image",
+      "path": "/v1/media/540a4948af8876bff78630072c3d9dd9a717852559b5f93b1297836bf13b9303.png",
+      "kind": "image"
+    },
+    {
+      "id": "run-audio",
+      "path": "/v1/media/385422a11019d94498f131d7166b242fad3a3aa804d9c413616f74031360cb05.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "swim-image",
+      "path": "/v1/media/badbc4e4e9920b242b0124da5908d3726ca742edc7532c9907eddb33b83ac5d7.png",
+      "kind": "image"
+    },
+    {
+      "id": "swim-audio",
+      "path": "/v1/media/a19ea74823f488d17e54b08ef3ecd73f4628af1834dd722013f9d2f9ceb232cd.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "fly-image",
+      "path": "/v1/media/d62db6a04ee3853cafd883856fe7208e5601e4ac907ca04873e10cee5b3fbb4d.png",
+      "kind": "image"
+    },
+    {
+      "id": "fly-audio",
+      "path": "/v1/media/e86c7657711e6061945ffb8de01e1612fdd61d2dd04c5b6267e096bcbf8bdf0f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "dog-image",
+      "path": "/v1/media/9773d3db87b6ff2a382e3c8e02ed92934f7bfe05deb31a78f9b48ae76fb1e487.png",
+      "kind": "image"
+    },
+    {
+      "id": "dog-audio",
+      "path": "/v1/media/c792554a49420a37db1eb9d6785bce038fad0a1abd4f4cb20ed2c4ab1abd23e9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "fish-image",
+      "path": "/v1/media/0913401706aca51c9865d2b4b1ad31d19a4f665f1c7f60954b6dfee0dd973c6f.png",
+      "kind": "image"
+    },
+    {
+      "id": "fish-audio",
+      "path": "/v1/media/a7c3f4648080f6780d4feab6b57645e2b09e601c7de5c92e5439e4c444bbeb35.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "owl-image",
+      "path": "/v1/media/272f03cc2bee45e545440109e751c29b3218f23368e83aa28cb7ec7b887f50f0.png",
+      "kind": "image",
+      "region": {
+        "columns": 2,
+        "rows": 2,
+        "column": 1,
+        "row": 1
+      }
+    },
+    {
+      "id": "owl-audio",
+      "path": "/v1/media/6a9b309b28e1588749f756d443b1b08aa624a268efb26248f87390db53e5e13d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-1-audio",
+      "path": "/v1/media/86d9ae8db7445ad4164c134e7d9abfd699866da901f046188cb4c43e2c96e710.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-1-audio",
+      "path": "/v1/media/d109fc830b286ecb0b3381baec88e199984f4232d50856efd488647b6260fcc5.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-2-audio",
+      "path": "/v1/media/bde86fa448e64f76a6fa4541b72aede5aaee45dc3d52617328c15d7251abc1de.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-3-audio",
+      "path": "/v1/media/546ea8c589cd0e01d76b1d5bca9a0add9be9cfef976abdc500223b17ac7d6266.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-4-audio",
+      "path": "/v1/media/a4f048f33126f922602a5793748384744d32641b43b94fd7126b4ccd7dc2155d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-3-line-1-audio",
+      "path": "/v1/media/8c2f2c50daae6597ff22807c8a87d59a7b82f9b22ff3ae62b007e5cfe2795754.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-1-audio",
+      "path": "/v1/media/b7eb5c3131b382286c97f3761a65dcf98ad676b5efdfae8ac9e1f182bb343963.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-1-audio",
+      "path": "/v1/media/7208ba652a247faba943f938c91ab62b98e2e69eab7823fe7ed9c4769aa13cd2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-2-audio",
+      "path": "/v1/media/87aa23be5e1bd2333a94023430f8a20ce86998d7e1876632a96a827524ead11c.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-3-audio",
+      "path": "/v1/media/1bbf090b4a5944dae4288a705e0af180e48bd97b66669ad76d4cb19b15ea279e.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-4-audio",
+      "path": "/v1/media/245cef8b7163f17f05ae719a283e14dac74655de6fc7c70e623de92b3c339142.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-scene-1-image",
+      "path": "/v1/media/3e90a0f52ef2676fbd43a7d27e29da8815ded5bdf8420ecf56e0a21fa22368c5.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-1-scene-2-image",
+      "path": "/v1/media/8f4a783bf5d2269df9da4e73513382148bcca361dcfe6689bfd97863f709eb27.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-1-scene-3-image",
+      "path": "/v1/media/5a7f0aae40dcf530c55dbc10b73f851ed90afd0c8a5e8cad24af3012454daf46.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-5-scene-1-image",
+      "path": "/v1/media/eff639a8703925e040acaf2e347a5d567e6346a9905e7d7c3267d9445f5663fc.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-5-scene-2-image",
+      "path": "/v1/media/cf6c6b29de95f39138f7530d8f26c0d8b0bd671c369650ef61f9352dbb6caf0e.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-5-scene-3-image",
+      "path": "/v1/media/b3b4067585c3edfb41277609b8c1d5ae8e66dede05850d84347e74894b07abd5.png",
+      "kind": "image"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Ответь Тиму на вопрос.",
+      "hint": "Тим: Вопрос про то, что умеет птица.",
+      "type": "dialogue",
+      "question": "What can an owl do?",
+      "audioId": "ex-2-line-1-audio",
+      "replies": [
+        {
+          "id": "r2",
+          "text": "It is a dog.",
+          "audioId": "ex-2-line-3-audio"
+        },
+        {
+          "id": "r3",
+          "text": "A fish can swim.",
+          "audioId": "ex-2-line-4-audio"
+        },
+        {
+          "id": "r1",
+          "text": "It can fly.",
+          "audioId": "ex-2-line-2-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "owl"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Послушай фразу и выбери картинку.",
+      "hint": "Тим: Слушай, что делает рыбка.",
+      "type": "scene-choice",
+      "phrase": "A fish can swim.",
+      "audioId": "ex-5-line-1-audio",
+      "options": [
+        {
+          "id": "s1",
+          "imageId": "ex-5-scene-1-image"
+        },
+        {
+          "id": "s3",
+          "imageId": "ex-5-scene-3-image"
+        }
+      ],
+      "answerId": "s1",
+      "wordIds": [
+        "fish",
+        "swim"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Ответь Тиму на вопрос.",
+      "hint": "Тим: Вопрос про то, что умеет собака.",
+      "type": "dialogue",
+      "question": "What can a dog do?",
+      "audioId": "ex-6-line-1-audio",
+      "replies": [
+        {
+          "id": "r2",
+          "text": "It is an owl.",
+          "audioId": "ex-6-line-3-audio"
+        },
+        {
+          "id": "r3",
+          "text": "A fish can swim.",
+          "audioId": "ex-6-line-4-audio"
+        },
+        {
+          "id": "r1",
+          "text": "It can run.",
+          "audioId": "ex-6-line-2-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "run"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай фразу и выбери картинку.",
+      "hint": "Тим: Слушай, что умеет зверёк.",
+      "type": "scene-choice",
+      "phrase": "A dog can run.",
+      "audioId": "ex-1-line-1-audio",
+      "options": [
+        {
+          "id": "s3",
+          "imageId": "ex-1-scene-3-image"
+        },
+        {
+          "id": "s1",
+          "imageId": "ex-1-scene-1-image"
+        },
+        {
+          "id": "s2",
+          "imageId": "ex-1-scene-2-image"
+        }
+      ],
+      "answerId": "s1",
+      "wordIds": [
+        "run",
+        "dog"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Тим: Вспомни, что умеет рыбка.",
+      "type": "fill-gap",
+      "before": "A fish can",
+      "after": ".",
+      "options": [
+        {
+          "id": "fly",
+          "text": "fly",
+          "wordId": "fly"
+        },
+        {
+          "id": "swim",
+          "text": "swim",
+          "wordId": "swim"
+        },
+        {
+          "id": "dog",
+          "text": "dog",
+          "wordId": "dog"
+        },
+        {
+          "id": "run",
+          "text": "run",
+          "wordId": "run"
+        }
+      ],
+      "answerId": "swim",
+      "audioId": "ex-3-line-1-audio"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Посмотри на картинку и выбери слово.",
+      "hint": "Тим: Найди название зверька на картинке.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "dog"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "dog",
+          "wordId": "dog"
+        },
+        {
+          "id": "owl",
+          "wordId": "owl"
+        },
+        {
+          "id": "run",
+          "wordId": "run"
+        },
+        {
+          "id": "fish",
+          "wordId": "fish"
+        }
+      ],
+      "answerId": "dog"
+    }
+  ]
+}

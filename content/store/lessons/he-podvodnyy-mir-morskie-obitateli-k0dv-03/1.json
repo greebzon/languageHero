@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 2,
+  "id": "he-podvodnyy-mir-morskie-obitateli-k0dv-03",
+  "version": 1,
+  "language": "he",
+  "title": "Морские формы",
+  "presentation": {
+    "intro": "Я, Тим-лисёнок, нашёл необычных морских друзей. Поможешь назвать каждого?",
+    "completionTitle": "Вот это находка!",
+    "completionMessage": "Ты знаешь морскую звезду, медузу, омара и пингвина. Молодец!"
+  },
+  "texts": {
+    "en": {
+      "title": "Sea Shapes",
+      "presentation": {
+        "intro": "I'm Tim the little fox, and I found unusual sea friends. Will you help name each one?",
+        "completionTitle": "What a find!",
+        "completionMessage": "You know a starfish, a jellyfish, a lobster, and a penguin. Great job!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen to the word and choose the right picture.",
+          "hint": "Tim the little fox whispers: this sea creature has five points, like a little star."
+        },
+        "ex-2": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim the little fox says: look closely at the shape of each sea creature."
+        },
+        "ex-3": {
+          "prompt": "Build the word from the letters.",
+          "hint": "Tim the little fox says: this bird wears black and white and swims very well."
+        },
+        "ex-4": {
+          "prompt": "Listen to the word and choose the right picture.",
+          "hint": "Tim the little fox whispers: this sea creature has a soft body and long tentacles."
+        },
+        "ex-5": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim the little fox says: find the creature with claws and the one with points."
+        },
+        "ex-6": {
+          "prompt": "Build the word from the letters.",
+          "hint": "Tim the little fox says: this sea creature has big claws."
+        }
+      },
+      "words": {
+        "lobster": {
+          "translation": "lobster"
+        },
+        "penguin": {
+          "translation": "penguin"
+        },
+        "starfish": {
+          "translation": "starfish"
+        },
+        "jellyfish": {
+          "translation": "jellyfish"
+        }
+      }
+    },
+    "he": {
+      "title": "צורות בים",
+      "presentation": {
+        "intro": "אני טים השועלון, ומצאתי חברים מיוחדים בים. לעזור לי לקרוא בשם לכל אחד?",
+        "completionTitle": "איזו מציאה!",
+        "completionMessage": "הכרת כוכב ים, מדוזה, לובסטר ופינגווין. כל הכבוד!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב למילה ולבחור את התמונה הנכונה.",
+          "hint": "טים השועלון לוחש: ליצור הים הזה יש חמש זרועות, כמו כוכב קטן."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים השועלון אומר: כדאי להסתכל טוב על הצורה של כל יצור ים."
+        },
+        "ex-3": {
+          "prompt": "לבנות את המילה מהאותיות.",
+          "hint": "טים השועלון אומר: הציפור הזאת לבושה בשחור ולבן ושוחה מצוין."
+        },
+        "ex-4": {
+          "prompt": "להקשיב למילה ולבחור את התמונה הנכונה.",
+          "hint": "טים השועלון לוחש: ליצור הים הזה יש גוף רך וזרועות ארוכות."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים השועלון אומר: למצוא את היצור עם הצבתות ואת היצור עם הזרועות."
+        },
+        "ex-6": {
+          "prompt": "לבנות את המילה מהאותיות.",
+          "hint": "טים השועלון אומר: ליצור הים הזה יש צבתות גדולות."
+        }
+      },
+      "words": {
+        "lobster": {
+          "translation": "לובסטר"
+        },
+        "penguin": {
+          "translation": "פינגווין"
+        },
+        "starfish": {
+          "translation": "כוכב ים"
+        },
+        "jellyfish": {
+          "translation": "מדוזה"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "starfish",
+      "text": "כוכב ים",
+      "spelling": "כוכבים",
+      "translation": "морская звезда",
+      "imageId": "starfish-image",
+      "audioId": "starfish-audio"
+    },
+    {
+      "id": "jellyfish",
+      "text": "מדוזה",
+      "spelling": "מדוזה",
+      "translation": "медуза",
+      "imageId": "jellyfish-image",
+      "audioId": "jellyfish-audio"
+    },
+    {
+      "id": "lobster",
+      "text": "לובסטר",
+      "spelling": "לובסטר",
+      "translation": "омар",
+      "imageId": "lobster-image",
+      "audioId": "lobster-audio"
+    },
+    {
+      "id": "penguin",
+      "text": "פינגווין",
+      "spelling": "פינגווין",
+      "translation": "пингвин",
+      "imageId": "penguin-image",
+      "audioId": "penguin-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "starfish-image",
+      "path": "/v1/media/add6b089466ad422d165722e675bdd514bf6d06007533d8673f074394d71acb8.png",
+      "kind": "image"
+    },
+    {
+      "id": "starfish-audio",
+      "path": "/v1/media/1af3d9a24582f183ea2a3e31d2ff78e131d960460fe0f2541b1a92cfb28a9b76.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "jellyfish-image",
+      "path": "/v1/media/2dfcc17593ad7f715cdb0e8d757de4d777d89f4e24705ccbdc401b3dbc73f7df.png",
+      "kind": "image"
+    },
+    {
+      "id": "jellyfish-audio",
+      "path": "/v1/media/5dea46e1a70e1b025a63ccc18ad70442cc59ecba113d8bd4322c78077626510a.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "lobster-image",
+      "path": "/v1/media/c8245c3db9f5e8c015fb552bcb9caa6a78081baf1d6d6c76fde3abf145e14481.png",
+      "kind": "image"
+    },
+    {
+      "id": "lobster-audio",
+      "path": "/v1/media/8aab46466d4ae721bb2b7bef8412fe99777c55e6d117b25f5ded04b09780577f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "penguin-image",
+      "path": "/v1/media/5721a07e32f02b07bf26ca36e176e7b2d199943fbfd3a4eeaa66e43a820dfd59.png",
+      "kind": "image"
+    },
+    {
+      "id": "penguin-audio",
+      "path": "/v1/media/47460e0a73567404ab53c995d1f321530e30aa684559346697f39057ade61a94.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай слово и выбери нужную картинку.",
+      "hint": "Тим-лисёнок шепчет: у этого морского жителя пять лучиков, как у звёздочки.",
+      "type": "listen-and-select",
+      "wordId": "starfish",
+      "choices": [
+        "jellyfish",
+        "starfish",
+        "lobster"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим-лисёнок советует: присмотрись к форме каждого морского жителя.",
+      "type": "match-pairs",
+      "wordIds": [
+        "jellyfish",
+        "lobster",
+        "penguin"
+      ],
+      "imageOrder": [
+        "lobster",
+        "penguin",
+        "jellyfish"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим-лисёнок подсказывает: это птица в чёрно-белом наряде, она отлично плавает.",
+      "type": "build-word",
+      "wordId": "penguin",
+      "tiles": [
+        {
+          "id": "t6",
+          "letter": "ו"
+        },
+        {
+          "id": "t5",
+          "letter": "ו"
+        },
+        {
+          "id": "t3",
+          "letter": "נ"
+        },
+        {
+          "id": "t10",
+          "letter": "ד"
+        },
+        {
+          "id": "t9",
+          "letter": "א"
+        },
+        {
+          "id": "t2",
+          "letter": "י"
+        },
+        {
+          "id": "t7",
+          "letter": "י"
+        },
+        {
+          "id": "t8",
+          "letter": "ן"
+        },
+        {
+          "id": "t1",
+          "letter": "פ"
+        },
+        {
+          "id": "t4",
+          "letter": "ג"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай слово и выбери нужную картинку.",
+      "hint": "Тим-лисёнок шепчет: у этого жителя моря мягкое тело и длинные щупальца.",
+      "type": "listen-and-select",
+      "wordId": "jellyfish",
+      "choices": [
+        "jellyfish",
+        "starfish",
+        "lobster",
+        "penguin"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим-лисёнок говорит: найди жителя с клешнями и жителя с лучиками.",
+      "type": "match-pairs",
+      "wordIds": [
+        "starfish",
+        "lobster"
+      ],
+      "imageOrder": [
+        "lobster",
+        "starfish"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим-лисёнок подсказывает: у этого морского жителя есть большие клешни.",
+      "type": "build-word",
+      "wordId": "lobster",
+      "tiles": [
+        {
+          "id": "t4",
+          "letter": "ס"
+        },
+        {
+          "id": "t2",
+          "letter": "ו"
+        },
+        {
+          "id": "t8",
+          "letter": "ד"
+        },
+        {
+          "id": "t7",
+          "letter": "ה"
+        },
+        {
+          "id": "t1",
+          "letter": "ל"
+        },
+        {
+          "id": "t3",
+          "letter": "ב"
+        },
+        {
+          "id": "t5",
+          "letter": "ט"
+        },
+        {
+          "id": "t6",
+          "letter": "ר"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 2,
+  "id": "he-schitaem-do-desyati-cx0s-02",
+  "version": 1,
+  "language": "he",
+  "title": "Считаем до семи",
+  "presentation": {
+    "intro": "Тим говорит: «Теперь кубиков становится больше! Посчитаем пять, шесть и семь.»",
+    "completionTitle": "Середина счёта пройдена!",
+    "completionMessage": "У тебя получилось! Ты называешь на иврите пять, шесть и семь. Счёт становится всё длиннее."
+  },
+  "texts": {
+    "en": {
+      "title": "Counting to Seven",
+      "presentation": {
+        "intro": "Tim says: “Now there are more blocks! Let’s count five, six, and seven.”",
+        "completionTitle": "You’re halfway through counting!",
+        "completionMessage": "You did it! You can say five, six, and seven in Hebrew. The count is getting longer."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim the fox is listening with you. Tap the right number."
+        },
+        "ex-2": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim is putting out blocks. Count them in each picture."
+        },
+        "ex-3": {
+          "prompt": "Put the letters in the right order.",
+          "hint": "Tim counted five blocks. Find the letters for this number."
+        },
+        "ex-4": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim is counting blocks. Choose the picture with the right number."
+        },
+        "ex-5": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim asks you to find a match for each number."
+        },
+        "ex-6": {
+          "prompt": "Put the letters in order to make the number word.",
+          "hint": "Tim counted seven blocks. One letter does not belong."
+        }
+      },
+      "words": {
+        "six": {
+          "translation": "six"
+        },
+        "five": {
+          "translation": "five"
+        },
+        "seven": {
+          "translation": "seven"
+        }
+      }
+    },
+    "he": {
+      "title": "סופרים עד שבע",
+      "presentation": {
+        "intro": "טים אומר: ״עכשיו יש יותר קוביות! בואו נספור חמש, שש ושבע.״",
+        "completionTitle": "עברנו את אמצע הספירה!",
+        "completionMessage": "הצלחת! אפשר להגיד בעברית חמש, שש ושבע. הספירה הולכת ומתארכת."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב ולבחור את התמונה הנכונה.",
+          "hint": "טים השועל מקשיב איתך. לבחור את המספר הנכון."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים מסדר קוביות. לספור אותן בכל תמונה."
+        },
+        "ex-3": {
+          "prompt": "לסדר את האותיות בסדר הנכון.",
+          "hint": "טים ספר חמש קוביות. למצוא את האותיות של המספר הזה."
+        },
+        "ex-4": {
+          "prompt": "להקשיב ולבחור את התמונה הנכונה.",
+          "hint": "טים סופר קוביות. לבחור את התמונה עם המספר הנכון."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים מבקש למצוא זוג לכל מספר."
+        },
+        "ex-6": {
+          "prompt": "לסדר את האותיות כדי ליצור את שם המספר.",
+          "hint": "טים ספר שבע קוביות. אות אחת מיותרת."
+        }
+      },
+      "words": {
+        "six": {
+          "translation": "שש"
+        },
+        "five": {
+          "translation": "חמש"
+        },
+        "seven": {
+          "translation": "שבע"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "five",
+      "text": "חמש",
+      "spelling": "חמש",
+      "translation": "пять",
+      "imageId": "five-image",
+      "audioId": "five-audio"
+    },
+    {
+      "id": "six",
+      "text": "שש",
+      "spelling": "שש",
+      "translation": "шесть",
+      "imageId": "six-image",
+      "audioId": "six-audio"
+    },
+    {
+      "id": "seven",
+      "text": "שבע",
+      "spelling": "שבע",
+      "translation": "семь",
+      "imageId": "seven-image",
+      "audioId": "seven-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "five-image",
+      "path": "/v1/media/bf867904838b459ea12ac10169be9fb95d33f9c93fa4ec5dc90d54bf6b388c8b.png",
+      "kind": "image"
+    },
+    {
+      "id": "five-audio",
+      "path": "/v1/media/d3a758d3bd95500d9f0cf243920c7d6500affba7f4db44c920c41632b7a67845.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "six-image",
+      "path": "/v1/media/67e53543e5276aff3a20c5ba7841b8d99c4e89d823d51b60c10bc0cfca79128a.png",
+      "kind": "image"
+    },
+    {
+      "id": "six-audio",
+      "path": "/v1/media/0b34cb18608f9586d4ed9eaa915c0bf79aba184b346b5360f8e3c08da1c715ff.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "seven-image",
+      "path": "/v1/media/b83d5f8febbdc54686f79602841a8c947a17729c0b148c94cb9f23c4b1d1f15a.png",
+      "kind": "image"
+    },
+    {
+      "id": "seven-audio",
+      "path": "/v1/media/53f60e358a274c105e6dff929ee3ba41ca886e5524e4e7739c9f30f85524638e.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай и выбери правильную картинку.",
+      "hint": "Тим-лисёнок слушает вместе с тобой. Нажми на нужное число.",
+      "type": "listen-and-select",
+      "wordId": "five",
+      "choices": [
+        "six",
+        "five",
+        "seven"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим раскладывает кубики. Посчитай их на каждой картинке.",
+      "type": "match-pairs",
+      "wordIds": [
+        "five",
+        "six",
+        "seven"
+      ],
+      "imageOrder": [
+        "seven",
+        "six",
+        "five"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Расставь буквы в правильном порядке.",
+      "hint": "Тим насчитал пять кубиков. Найди буквы для этого числа.",
+      "type": "build-word",
+      "wordId": "five",
+      "tiles": [
+        {
+          "id": "t3",
+          "letter": "ש"
+        },
+        {
+          "id": "t4",
+          "letter": "א"
+        },
+        {
+          "id": "t5",
+          "letter": "ת"
+        },
+        {
+          "id": "t2",
+          "letter": "מ"
+        },
+        {
+          "id": "t1",
+          "letter": "ח"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай и выбери правильную картинку.",
+      "hint": "Тим считает кубики. Выбери картинку с нужным числом.",
+      "type": "listen-and-select",
+      "wordId": "six",
+      "choices": [
+        "six",
+        "seven"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим просит найти пару для каждого числа.",
+      "type": "match-pairs",
+      "wordIds": [
+        "six",
+        "seven"
+      ],
+      "imageOrder": [
+        "six",
+        "seven"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Поставь буквы так, чтобы получилось название числа.",
+      "hint": "Тим насчитал семь кубиков. Одна буква здесь лишняя.",
+      "type": "build-word",
+      "wordId": "seven",
+      "tiles": [
+        {
+          "id": "t1",
+          "letter": "ש"
+        },
+        {
+          "id": "t4",
+          "letter": "ד"
+        },
+        {
+          "id": "t3",
+          "letter": "ע"
+        },
+        {
+          "id": "t2",
+          "letter": "ב"
+        },
+        {
+          "id": "t5",
+          "letter": "א"
+        }
+      ]
+    }
+  ]
+}

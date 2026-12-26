@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 2,
+  "id": "he-kosmos-planety-i-zvezdy-w6bi-01",
+  "version": 1,
+  "language": "he",
+  "title": "Солнечная прогулка",
+  "presentation": {
+    "intro": "Тим говорит: «Отправляемся в солнечное путешествие и найдём космические слова!»",
+    "completionTitle": "Солнечный исследователь!",
+    "completionMessage": "Отлично! Ты находишь солнце, комету и спутник и называешь их на иврите."
+  },
+  "texts": {
+    "en": {
+      "title": "Sunny Walk",
+      "presentation": {
+        "intro": "Tim says: “Let’s go on a sunny trip and find space words!”",
+        "completionTitle": "Solar Explorer!",
+        "completionMessage": "Great! You find the sun, comet, and satellite and name them in Hebrew."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim says: it is a bright star that you see in the day."
+        },
+        "ex-2": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim says: find the spaceship and the satellite."
+        },
+        "ex-3": {
+          "prompt": "Build the word from the letters.",
+          "hint": "Tim says: it is a sky visitor with a long tail."
+        },
+        "ex-4": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim says: rockets, planets, and stars fly there."
+        },
+        "ex-5": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim says: find the bright thing, the comet, and the spaceship."
+        },
+        "ex-6": {
+          "prompt": "Build the word from the letters.",
+          "hint": "Tim says: this machine flies around a planet."
+        }
+      },
+      "words": {
+        "sun": {
+          "translation": "sun"
+        },
+        "comet": {
+          "translation": "comet"
+        },
+        "space": {
+          "translation": "space"
+        },
+        "bright": {
+          "translation": "bright"
+        },
+        "satellite": {
+          "translation": "satellite"
+        },
+        "spaceship": {
+          "translation": "spaceship"
+        }
+      }
+    },
+    "he": {
+      "title": "טיול שמשי",
+      "presentation": {
+        "intro": "טים אומר: ״בואו נצא למסע שמשי ונמצא מילים מהחלל!״",
+        "completionTitle": "חוקר השמש!",
+        "completionMessage": "מצוין! מצאת את השמש, השביט והלוויין וקראת להם בעברית."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב ולבחור את התמונה הנכונה.",
+          "hint": "טים אומר: זה כוכב שמאיר ורואים ביום."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים לתמונות המתאימות.",
+          "hint": "טים אומר: למצוא כלי טיס בחלל ומכשיר שמקיף כוכב לכת."
+        },
+        "ex-3": {
+          "prompt": "לבנות את המילה מהאותיות.",
+          "hint": "טים אומר: זה אורח בשמים עם זנב ארוך."
+        },
+        "ex-4": {
+          "prompt": "להקשיב ולבחור את התמונה הנכונה.",
+          "hint": "טים אומר: שם עפים טילים, כוכבי לכת וכוכבים."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים לתמונות המתאימות.",
+          "hint": "טים אומר: למצוא דבר שמאיר, אורח עם זנב וכלי טיס."
+        },
+        "ex-6": {
+          "prompt": "לבנות את המילה מהאותיות.",
+          "hint": "טים אומר: המכשיר הזה עף סביב כוכב לכת."
+        }
+      },
+      "words": {
+        "sun": {
+          "translation": "השמש"
+        },
+        "comet": {
+          "translation": "שביט"
+        },
+        "space": {
+          "translation": "החלל"
+        },
+        "bright": {
+          "translation": "בהיר"
+        },
+        "satellite": {
+          "translation": "לוויין"
+        },
+        "spaceship": {
+          "translation": "חללית"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "sun",
+      "text": "השמש",
+      "spelling": "שמש",
+      "translation": "солнце",
+      "imageId": "sun-image",
+      "audioId": "sun-audio"
+    },
+    {
+      "id": "spaceship",
+      "text": "חללית",
+      "spelling": "חללית",
+      "translation": "космический корабль",
+      "imageId": "spaceship-image",
+      "audioId": "spaceship-audio"
+    },
+    {
+      "id": "satellite",
+      "text": "לוויין",
+      "spelling": "לוויין",
+      "translation": "спутник",
+      "imageId": "satellite-image",
+      "audioId": "satellite-audio"
+    },
+    {
+      "id": "comet",
+      "text": "שביט",
+      "spelling": "שביט",
+      "translation": "комета",
+      "imageId": "comet-image",
+      "audioId": "comet-audio"
+    },
+    {
+      "id": "space",
+      "text": "החלל",
+      "spelling": "חלל",
+      "translation": "космос",
+      "imageId": "space-image",
+      "audioId": "space-audio"
+    },
+    {
+      "id": "bright",
+      "text": "בהיר",
+      "spelling": "בהיר",
+      "translation": "яркий",
+      "imageId": "bright-image",
+      "audioId": "bright-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "sun-image",
+      "path": "/v1/media/d2476debed4adb2fc48e179f6ddf9a6b1a1e3f94b665003f33863b1eede69b1c.png",
+      "kind": "image"
+    },
+    {
+      "id": "sun-audio",
+      "path": "/v1/media/b26dbf0b54dd8b068c47c9ff7d56ca25bf611080a62b27b616e367d83721c2d2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "spaceship-image",
+      "path": "/v1/media/1e3e2020c4da240a02dfbdf21b6ca2257c4619deb50b14e03d1aa74541c2a3a7.png",
+      "kind": "image"
+    },
+    {
+      "id": "spaceship-audio",
+      "path": "/v1/media/b2f53b399bc454572847bdbc60d4e480951304cc22bc699936e704337487a9e5.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "satellite-image",
+      "path": "/v1/media/1801c17ae77b7bbe607c1ccc847eec381ab46ed849bb2d476a695f579d4e807b.png",
+      "kind": "image"
+    },
+    {
+      "id": "satellite-audio",
+      "path": "/v1/media/af005e89be0ff7dad609d8c0f707d382d40008e67ac5341ec9ce2cabba47c4ca.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "comet-image",
+      "path": "/v1/media/a461796980d2912f59c86b689ce489cf360bb9a2e167caf0206abcf0e5802f41.png",
+      "kind": "image"
+    },
+    {
+      "id": "comet-audio",
+      "path": "/v1/media/8bc42fba54ce6c5d59afbadeb5373262f6a8d5c5b351bfbf1c8d709602fb3aad.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "space-image",
+      "path": "/v1/media/b8af898843bf75db38ee740809f61366643faa35146708f8a1a8e35f4a3fd3d1.png",
+      "kind": "image"
+    },
+    {
+      "id": "space-audio",
+      "path": "/v1/media/fa780425d65d53a41403d111774f678e79dc114d383c943c003ed5f3548a6453.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "bright-image",
+      "path": "/v1/media/30a24ec31021352712e93e262d917210b47460726bfc004e15ab48e084f6bc18.png",
+      "kind": "image"
+    },
+    {
+      "id": "bright-audio",
+      "path": "/v1/media/306137d11a6d63b2f477c44d37f427830db8e4135922e05fa52cd65f87f5ab65.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай и выбери правильную картинку.",
+      "hint": "Тим говорит: это яркая звезда, которую мы видим днём.",
+      "type": "listen-and-select",
+      "wordId": "sun",
+      "choices": [
+        "sun",
+        "comet",
+        "bright"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова с подходящими картинками.",
+      "hint": "Тим говорит: найди космический корабль и спутник.",
+      "type": "match-pairs",
+      "wordIds": [
+        "spaceship",
+        "satellite"
+      ],
+      "imageOrder": [
+        "spaceship",
+        "satellite"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим говорит: это небесный гость с длинным хвостом.",
+      "type": "build-word",
+      "wordId": "comet",
+      "tiles": [
+        {
+          "id": "t5",
+          "letter": "ג"
+        },
+        {
+          "id": "t1",
+          "letter": "ש"
+        },
+        {
+          "id": "t2",
+          "letter": "ב"
+        },
+        {
+          "id": "t3",
+          "letter": "י"
+        },
+        {
+          "id": "t6",
+          "letter": "ל"
+        },
+        {
+          "id": "t4",
+          "letter": "ט"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай и выбери правильную картинку.",
+      "hint": "Тим говорит: там летают ракеты, планеты и звёзды.",
+      "type": "listen-and-select",
+      "wordId": "space",
+      "choices": [
+        "satellite",
+        "space",
+        "sun"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова с подходящими картинками.",
+      "hint": "Тим говорит: найди яркий предмет, комету и корабль.",
+      "type": "match-pairs",
+      "wordIds": [
+        "bright",
+        "comet",
+        "spaceship"
+      ],
+      "imageOrder": [
+        "spaceship",
+        "bright",
+        "comet"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим говорит: этот аппарат летает вокруг планеты.",
+      "type": "build-word",
+      "wordId": "satellite",
+      "tiles": [
+        {
+          "id": "t8",
+          "letter": "ק"
+        },
+        {
+          "id": "t7",
+          "letter": "ב"
+        },
+        {
+          "id": "t4",
+          "letter": "י"
+        },
+        {
+          "id": "t6",
+          "letter": "ן"
+        },
+        {
+          "id": "t5",
+          "letter": "י"
+        },
+        {
+          "id": "t1",
+          "letter": "ל"
+        },
+        {
+          "id": "t3",
+          "letter": "ו"
+        },
+        {
+          "id": "t2",
+          "letter": "ו"
+        }
+      ]
+    }
+  ]
+}

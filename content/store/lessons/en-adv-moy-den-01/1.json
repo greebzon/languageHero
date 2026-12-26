@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-moy-den-01",
+  "version": 1,
+  "language": "en",
+  "title": "Завтрак для Тима",
+  "presentation": {
+    "intro": "Тим-лисёнок говорит: «Давай устроим вкусный завтрак и скажем по-английски, что мы делаем!»",
+    "completionTitle": "Завтрак готово!",
+    "completionMessage": "Отлично! Ты умеешь говорить о завтраке: eat, drink, milk и bread. Тим улыбается и машет лапкой!"
+  },
+  "texts": {
+    "en": {
+      "title": "Tim's Breakfast",
+      "presentation": {
+        "intro": "Tim the fox says: “Let’s make a yummy breakfast and say in English what we do!”",
+        "completionTitle": "Breakfast Is Ready!",
+        "completionMessage": "Great! You can talk about breakfast: eat, drink, milk and bread. Tim smiles and waves a paw!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Choose the word for the gap.",
+          "hint": "Listen to the whole sentence and think about what Tim drinks."
+        },
+        "ex-2": {
+          "prompt": "Choose an answer for Tim.",
+          "hint": "Tim asks about food. Answer with a short full sentence."
+        },
+        "ex-3": {
+          "prompt": "Listen and choose a picture.",
+          "hint": "Tim eats at breakfast. Find the picture with that food."
+        },
+        "ex-4": {
+          "prompt": "Choose an answer for Tim.",
+          "hint": "Tim asks what you drink. Choose the right sentence."
+        },
+        "ex-5": {
+          "prompt": "Listen and choose a picture.",
+          "hint": "Tim drinks at breakfast. Find the picture with that action."
+        },
+        "ex-6": {
+          "prompt": "Choose the word for the picture.",
+          "hint": "The picture shows breakfast food. Find its name."
+        }
+      },
+      "words": {
+        "eat": {
+          "translation": "to eat"
+        },
+        "milk": {
+          "translation": "milk"
+        },
+        "bread": {
+          "translation": "bread"
+        },
+        "drink": {
+          "translation": "to drink"
+        }
+      }
+    },
+    "he": {
+      "title": "ארוחת הבוקר של טים",
+      "presentation": {
+        "intro": "טים השועל אומר: ״בואו נכין ארוחת בוקר טעימה ונגיד באנגלית מה אנחנו עושים!״",
+        "completionTitle": "ארוחת הבוקר מוכנה!",
+        "completionMessage": "נהדר! עכשיו אפשר לדבר על ארוחת בוקר: eat, drink, milk ו-bread. טים מחייך ומנופף בכף!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "לבחור את המילה החסרה.",
+          "hint": "להקשיב לכל המשפט ולחשוב מה טים שותה."
+        },
+        "ex-2": {
+          "prompt": "לבחור תשובה לטים.",
+          "hint": "טים שואל על אוכל. לבחור משפט קצר ומלא."
+        },
+        "ex-3": {
+          "prompt": "להקשיב ולבחור תמונה.",
+          "hint": "טים אוכל בארוחת הבוקר. למצוא את התמונה עם האוכל הזה."
+        },
+        "ex-4": {
+          "prompt": "לבחור תשובה לטים.",
+          "hint": "טים שואל מה שותים. לבחור את המשפט המתאים."
+        },
+        "ex-5": {
+          "prompt": "להקשיב ולבחור תמונה.",
+          "hint": "טים שותה בארוחת הבוקר. למצוא את התמונה עם הפעולה הזאת."
+        },
+        "ex-6": {
+          "prompt": "לבחור את המילה לתמונה.",
+          "hint": "בתמונה יש אוכל לארוחת בוקר. למצוא את השם שלו."
+        }
+      },
+      "words": {
+        "eat": {
+          "translation": "לאכול"
+        },
+        "milk": {
+          "translation": "חלב"
+        },
+        "bread": {
+          "translation": "לחם"
+        },
+        "drink": {
+          "translation": "לשתות"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "eat",
+      "text": "Eat",
+      "spelling": "eat",
+      "translation": "есть",
+      "imageId": "eat-image",
+      "audioId": "eat-audio"
+    },
+    {
+      "id": "drink",
+      "text": "Drink",
+      "spelling": "drink",
+      "translation": "пить",
+      "imageId": "drink-image",
+      "audioId": "drink-audio"
+    },
+    {
+      "id": "milk",
+      "text": "Milk",
+      "spelling": "milk",
+      "translation": "молоко",
+      "imageId": "milk-image",
+      "audioId": "milk-audio"
+    },
+    {
+      "id": "bread",
+      "text": "Bread",
+      "spelling": "bread",
+      "translation": "хлеб",
+      "imageId": "bread-image",
+      "audioId": "bread-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "eat-image",
+      "path": "/v1/media/972de85d7c0f97a08557f97aa2fecdf62c78883dd8ab33b26bb9e7d9054da51d.png",
+      "kind": "image"
+    },
+    {
+      "id": "eat-audio",
+      "path": "/v1/media/f52d79ba3e5f44c15e02ce2823df04ada86470ab639e8660501453e633cb0d6b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "drink-image",
+      "path": "/v1/media/db822b9983f147dfaf22ad93cd4ca347f901af65b677feca652a31fb232cc6d2.png",
+      "kind": "image"
+    },
+    {
+      "id": "drink-audio",
+      "path": "/v1/media/fc867240ab3b6d6c477d26db7531275f31347f875f83b5a5ee0b7c25c546e621.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "milk-image",
+      "path": "/v1/media/f3d6b130740dd2960183c9342bf1f050f1e8fe50336ee64ff26f4f4dfd8969ab.png",
+      "kind": "image"
+    },
+    {
+      "id": "milk-audio",
+      "path": "/v1/media/be26fa2aa378f91383e0eba04226cff38718c5bf4c523f132dbcde175092f42b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "bread-image",
+      "path": "/v1/media/8c4dbc106d87a6a05c546227a3a4fb39165d14cd06d292e6b4a2ca3526df82d7.png",
+      "kind": "image"
+    },
+    {
+      "id": "bread-audio",
+      "path": "/v1/media/f394bea7b6402d630042ee2038fbc10c034e9ebdec27e6b7f18cc8d258c36a84.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-1-audio",
+      "path": "/v1/media/3031def10f869a7714174a737f4fba394dbe77dc3ae05b714de1ac4b12b53503.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-1-audio",
+      "path": "/v1/media/0c852e32bfec9f2158b984fdcfd39b3e1b65216043aba48fd1f3e69932a63283.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-2-audio",
+      "path": "/v1/media/68cf16523f4382a3b7f2c12e055e0c7a02ee1a253cd517c62b7a98bb05d8bab9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-3-audio",
+      "path": "/v1/media/cd6d9a4a7517534483077d0d28d0668c2b07d5d016d14cecf9635daa898f4502.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-4-audio",
+      "path": "/v1/media/507aa0c95b5dafeb8acaa210164fa8603f252b506bb089a3e0b800635b65fa7f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-3-line-1-audio",
+      "path": "/v1/media/2b6ce7c57de9c86956b79886b8f730465334d76f496e1fa457c88922b757027e.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-1-audio",
+      "path": "/v1/media/935e46db05ebb3b1d8c22f216200098a00d136d4988ae854ce957a4a62452296.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-1-audio",
+      "path": "/v1/media/8ddc79df256fbdda7f24e2802f1fc8625d7b9d8230d5684b44653b82a472b401.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-2-audio",
+      "path": "/v1/media/a776f9434c5476bca849392852ea39f618ce0cda8f9395bfadd59422927e03d9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-3-audio",
+      "path": "/v1/media/7bae261ba8f99a9c8e6ffb5b9a180d4c505ade463f61179c62ce6e36cd34f31d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-4-audio",
+      "path": "/v1/media/c51e19848790bb45751bd985e1a619453ea03cc921a6268b789a3e5198a2f3a2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-scene-1-image",
+      "path": "/v1/media/b3bafca747c6fc36f9eb4caea21a855bcd336ac10487d5f23543b84fd715dbeb.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-1-scene-2-image",
+      "path": "/v1/media/a2951460eb38fd984dfae6fd9ab91d62fa6c019ddf7a73604b2f6016f3b00d88.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-1-scene-3-image",
+      "path": "/v1/media/c2bbf614e31c0f97c8eb09391164dcbcf755d04a839961f7d7fc2d9ec38c3cca.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-5-scene-1-image",
+      "path": "/v1/media/544d19f0d819c19d2fdd6f1f165d028c0cb4ccadc94621a8d1b556ee61c20e59.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-5-scene-2-image",
+      "path": "/v1/media/0f812501170447dacb920f310aee081ecc5410473f6b7c34c4b0f70fd5c1cfa0.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-5-scene-3-image",
+      "path": "/v1/media/342290a055c4e736f40dc22fd54175a0c053908275b98404f975d0b49dab9d78.png",
+      "kind": "image"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Послушай всю фразу и подумай, что Тим пьёт.",
+      "type": "fill-gap",
+      "before": "Tim drinks",
+      "after": ".",
+      "options": [
+        {
+          "id": "drink",
+          "text": "drink",
+          "wordId": "drink"
+        },
+        {
+          "id": "bread",
+          "text": "bread",
+          "wordId": "bread"
+        },
+        {
+          "id": "eat",
+          "text": "eat",
+          "wordId": "eat"
+        },
+        {
+          "id": "milk",
+          "text": "milk",
+          "wordId": "milk"
+        }
+      ],
+      "answerId": "milk",
+      "audioId": "ex-3-line-1-audio"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Выбери ответ Тиму.",
+      "hint": "Тим спрашивает про еду. Ответь полной короткой фразой.",
+      "type": "dialogue",
+      "question": "What do you eat?",
+      "audioId": "ex-2-line-1-audio",
+      "replies": [
+        {
+          "id": "r1",
+          "text": "I eat bread.",
+          "audioId": "ex-2-line-2-audio"
+        },
+        {
+          "id": "r3",
+          "text": "I drink.",
+          "audioId": "ex-2-line-4-audio"
+        },
+        {
+          "id": "r2",
+          "text": "I drink milk.",
+          "audioId": "ex-2-line-3-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "eat"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Послушай и выбери картинку.",
+      "hint": "Тим ест за завтраком. Найди картинку с такой едой.",
+      "type": "scene-choice",
+      "phrase": "Tim eats bread.",
+      "audioId": "ex-5-line-1-audio",
+      "options": [
+        {
+          "id": "s1",
+          "imageId": "ex-5-scene-1-image"
+        },
+        {
+          "id": "s2",
+          "imageId": "ex-5-scene-2-image"
+        }
+      ],
+      "answerId": "s1",
+      "wordIds": [
+        "eat",
+        "bread"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Выбери ответ Тиму.",
+      "hint": "Тим спрашивает, что ты пьёшь. Выбери подходящую фразу.",
+      "type": "dialogue",
+      "question": "What do you drink?",
+      "audioId": "ex-6-line-1-audio",
+      "replies": [
+        {
+          "id": "r2",
+          "text": "I eat bread.",
+          "audioId": "ex-6-line-3-audio"
+        },
+        {
+          "id": "r3",
+          "text": "I eat.",
+          "audioId": "ex-6-line-4-audio"
+        },
+        {
+          "id": "r1",
+          "text": "I drink milk.",
+          "audioId": "ex-6-line-2-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "drink"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Послушай и выбери картинку.",
+      "hint": "Тим пьёт за завтраком. Найди картинку с таким действием.",
+      "type": "scene-choice",
+      "phrase": "Tim drinks milk.",
+      "audioId": "ex-1-line-1-audio",
+      "options": [
+        {
+          "id": "s1",
+          "imageId": "ex-1-scene-1-image"
+        },
+        {
+          "id": "s3",
+          "imageId": "ex-1-scene-3-image"
+        }
+      ],
+      "answerId": "s1",
+      "wordIds": [
+        "drink",
+        "milk"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Выбери слово к картинке.",
+      "hint": "На картинке еда для завтрака. Найди её название.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "bread"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "bread",
+          "wordId": "bread"
+        },
+        {
+          "id": "milk",
+          "wordId": "milk"
+        },
+        {
+          "id": "eat",
+          "wordId": "eat"
+        },
+        {
+          "id": "drink",
+          "wordId": "drink"
+        }
+      ],
+      "answerId": "bread"
+    }
+  ]
+}

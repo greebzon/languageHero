@@ -1,0 +1,758 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-kakoy-on-04",
+  "version": 1,
+  "language": "en",
+  "title": "Собери фразы",
+  "presentation": {
+    "intro": "Из знакомых слов получаются целые фразы. Давай попробуем!",
+    "completionTitle": "Фразы собраны!",
+    "completionMessage": "Теперь у тебя получается говорить целыми фразами. Тим в восторге!"
+  },
+  "texts": {
+    "en": {
+      "title": "Build Sentences",
+      "presentation": {
+        "intro": "You can make whole sentences from words you know. Let's try!",
+        "completionTitle": "Sentences Built!",
+        "completionMessage": "Now you can say whole sentences. Tim is so happy!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Build the sentence: “I see a cat”",
+          "hint": "Tim the fox: find the one you can see."
+        },
+        "ex-2": {
+          "prompt": "Build the sentence: “The ball is blue”",
+          "hint": "Tim the fox: choose the ball and its color."
+        },
+        "ex-3": {
+          "prompt": "Build the sentence: “I like fish”",
+          "hint": "Tim the fox: there is a word here about liking something."
+        },
+        "ex-4": {
+          "prompt": "Build the sentence: “The fish is red”",
+          "hint": "Tim the fox: the fish has a bright color."
+        },
+        "ex-5": {
+          "prompt": "Build the sentence: “The ball is under the bed”",
+          "hint": "Tim the fox: the ball is hiding down low, near the bed."
+        },
+        "ex-6": {
+          "prompt": "Build the sentence: “The small cat can jump”",
+          "hint": "Tim the fox: the cat is small and can jump."
+        },
+        "ex-7": {
+          "prompt": "Build the sentence: “The green fish is big”",
+          "hint": "Tim the fox: the fish is green and big."
+        },
+        "ex-8": {
+          "prompt": "Build the sentence: “I have a yellow ball”",
+          "hint": "Tim the fox: choose words about a ball you have."
+        }
+      },
+      "words": {
+        "big": {
+          "translation": "big"
+        },
+        "cat": {
+          "translation": "cat"
+        },
+        "red": {
+          "translation": "red"
+        },
+        "ball": {
+          "translation": "ball"
+        },
+        "blue": {
+          "translation": "blue"
+        },
+        "fish": {
+          "translation": "fish"
+        },
+        "apple": {
+          "translation": "apple"
+        },
+        "green": {
+          "translation": "green"
+        },
+        "small": {
+          "translation": "small"
+        },
+        "yellow": {
+          "translation": "yellow"
+        }
+      }
+    },
+    "he": {
+      "title": "לבנות משפטים",
+      "presentation": {
+        "intro": "ממילים מוכרות אפשר לבנות משפטים שלמים. בואו ננסה!",
+        "completionTitle": "המשפטים מוכנים!",
+        "completionMessage": "עכשיו אפשר לדבר במשפטים שלמים. טים ממש מתלהב!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "לבנות את המשפט: ״I see a cat״",
+          "hint": "טים השועל: למצוא את מי שאפשר לראות."
+        },
+        "ex-2": {
+          "prompt": "לבנות את המשפט: ״The ball is blue״",
+          "hint": "טים השועל: לבחור את הכדור ואת הצבע שלו."
+        },
+        "ex-3": {
+          "prompt": "לבנות את המשפט: ״I like fish״",
+          "hint": "טים השועל: יש כאן מילה על משהו שאוהבים."
+        },
+        "ex-4": {
+          "prompt": "לבנות את המשפט: ״The fish is red״",
+          "hint": "טים השועל: לדג יש צבע בהיר."
+        },
+        "ex-5": {
+          "prompt": "לבנות את המשפט: ״The ball is under the bed״",
+          "hint": "טים השועל: הכדור מתחבא למטה, ליד המיטה."
+        },
+        "ex-6": {
+          "prompt": "לבנות את המשפט: ״The small cat can jump״",
+          "hint": "טים השועל: החתול קטן ויודע לקפוץ."
+        },
+        "ex-7": {
+          "prompt": "לבנות את המשפט: ״The green fish is big״",
+          "hint": "טים השועל: הדג ירוק וגדול."
+        },
+        "ex-8": {
+          "prompt": "לבנות את המשפט: ״I have a yellow ball״",
+          "hint": "טים השועל: לבחור מילים על כדור שיש לך."
+        }
+      },
+      "words": {
+        "big": {
+          "translation": "גדול"
+        },
+        "cat": {
+          "translation": "חתול"
+        },
+        "red": {
+          "translation": "אדום"
+        },
+        "ball": {
+          "translation": "כדור"
+        },
+        "blue": {
+          "translation": "כחול"
+        },
+        "fish": {
+          "translation": "דג"
+        },
+        "apple": {
+          "translation": "תפוח"
+        },
+        "green": {
+          "translation": "ירוק"
+        },
+        "small": {
+          "translation": "קטן"
+        },
+        "yellow": {
+          "translation": "צהוב"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "big",
+      "text": "big",
+      "spelling": "big",
+      "translation": "большой",
+      "imageId": "big-image",
+      "audioId": "big-audio"
+    },
+    {
+      "id": "small",
+      "text": "small",
+      "spelling": "small",
+      "translation": "маленький",
+      "imageId": "small-image",
+      "audioId": "small-audio"
+    },
+    {
+      "id": "red",
+      "text": "red",
+      "spelling": "red",
+      "translation": "красный",
+      "imageId": "red-image",
+      "audioId": "red-audio"
+    },
+    {
+      "id": "green",
+      "text": "green",
+      "spelling": "green",
+      "translation": "зелёный",
+      "imageId": "green-image",
+      "audioId": "green-audio"
+    },
+    {
+      "id": "yellow",
+      "text": "yellow",
+      "spelling": "yellow",
+      "translation": "жёлтый",
+      "imageId": "yellow-image",
+      "audioId": "yellow-audio"
+    },
+    {
+      "id": "blue",
+      "text": "blue",
+      "spelling": "blue",
+      "translation": "синий",
+      "imageId": "blue-image",
+      "audioId": "blue-audio"
+    },
+    {
+      "id": "apple",
+      "text": "apple",
+      "spelling": "apple",
+      "translation": "яблоко",
+      "imageId": "apple-image",
+      "audioId": "apple-audio"
+    },
+    {
+      "id": "ball",
+      "text": "ball",
+      "spelling": "ball",
+      "translation": "мяч",
+      "imageId": "ball-image",
+      "audioId": "ball-audio"
+    },
+    {
+      "id": "cat",
+      "text": "cat",
+      "spelling": "cat",
+      "translation": "кот",
+      "imageId": "cat-image",
+      "audioId": "cat-audio"
+    },
+    {
+      "id": "fish",
+      "text": "fish",
+      "spelling": "fish",
+      "translation": "рыба",
+      "imageId": "fish-image",
+      "audioId": "fish-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "big-image",
+      "path": "/v1/media/474e38f29422a941a483d041b1e41bfeb1d57473f17d2cfb5f043562aa981caf.png",
+      "kind": "image"
+    },
+    {
+      "id": "big-audio",
+      "path": "/v1/media/fa86bdf14cc726acbc526220ce3d50b40647075a65dd2711a45d0f3e3382dd99.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "small-image",
+      "path": "/v1/media/994015062a66f859a3d49bf75467ed1c4c87cff55f8438ebcd9091bf4f5acd00.png",
+      "kind": "image"
+    },
+    {
+      "id": "small-audio",
+      "path": "/v1/media/aaac9a3a5bac1d188ed151e7bff22ec38503e5644bb6db8ec56ad21ef6a6003f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "red-image",
+      "path": "/v1/media/25ede5fb9ec901be1d48b587dcc310c0d828e1c606822252e0ec9193f780c888.png",
+      "kind": "image"
+    },
+    {
+      "id": "red-audio",
+      "path": "/v1/media/9e7acf5d6618fcc270ae66f43069678193bb710b4d85b6c100faba0cd1408c6e.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "green-image",
+      "path": "/v1/media/da10e4d6e57690f85dcb1d70fab94e80514fe663b638e6be018695409c9a67f5.png",
+      "kind": "image"
+    },
+    {
+      "id": "green-audio",
+      "path": "/v1/media/247ab4e0eba9c48a6d022061321a6f0a1f333c2755fc8538aa11b53fa5e5999d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "yellow-image",
+      "path": "/v1/media/3ce5524e11b42315531b203dac774bd7474923f76dc3153ee9c6e6794f082510.png",
+      "kind": "image"
+    },
+    {
+      "id": "yellow-audio",
+      "path": "/v1/media/348bb02534a84bc813835629016a52733d28fcaa2f788ddc02e87a9db191364c.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "blue-image",
+      "path": "/v1/media/d22a8115d03583f1e8834558b111c0b50d043fa92dbca30768512aa01580a8c8.png",
+      "kind": "image"
+    },
+    {
+      "id": "blue-audio",
+      "path": "/v1/media/080af5533b73bdd57f425d4b813ad59df9f0ae79bc5270b4005c8d60c639b4d5.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "apple-image",
+      "path": "/v1/media/d42d3d747ac7c9696f0c36a15fe80fd7a668dd2afb37b98594114ce29bafdc8d.png",
+      "kind": "image"
+    },
+    {
+      "id": "apple-audio",
+      "path": "/v1/media/4d8847c3a3520a72ad2eb4e2a452d52bc9e1c28c339988783af9da63b48525f7.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ball-image",
+      "path": "/v1/media/2f82a21301d58dde382000d216b04c455276c517c7642de311b8cdac20e83a30.png",
+      "kind": "image"
+    },
+    {
+      "id": "ball-audio",
+      "path": "/v1/media/33442c5e28d780104610e5de3140f6bdae0d03cff79879e788e459a9e657d6b8.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "cat-image",
+      "path": "/v1/media/fee548f2a009fb6618baf2aabb1145c3d139d5a547b0f1f0ec4c387df7179629.png",
+      "kind": "image"
+    },
+    {
+      "id": "cat-audio",
+      "path": "/v1/media/bbe910295fe419aa0ed89e700c92e6c862484e2d27ee8849a8c5025157fc0034.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "fish-image",
+      "path": "/v1/media/0913401706aca51c9865d2b4b1ad31d19a4f665f1c7f60954b6dfee0dd973c6f.png",
+      "kind": "image"
+    },
+    {
+      "id": "fish-audio",
+      "path": "/v1/media/5874895137bab683097569f46a68dc170eaf214136c926a20ce9a440e3ae6a56.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-1-audio",
+      "path": "/v1/media/e99dbb70f98bee1176827928193d229b100b6a5f265a58512aba3c9744acab67.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-2-audio",
+      "path": "/v1/media/dd5b4abac344eb7a7897245a8ad169036bad96a86c9be2e99fd19db83c004600.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-3-audio",
+      "path": "/v1/media/7145804e8c958d7eb30a7025955b11997aafbc3b6a82dd6d5e3d328fe2f7ac09.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-4-audio",
+      "path": "/v1/media/f09e0bcaaa70f01cde3ac7f72c560235146944886b9b49cccfac8b3f9ccd1e43.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-5-audio",
+      "path": "/v1/media/bd753a521456dc21d949f651cfc950dda87d0d3c3a284c8add74d9d7ad263e85.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-6-audio",
+      "path": "/v1/media/fca199d0d4b0506f81fc2310db35dffcef3c472d194a31b90994a78bbd009719.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-7-audio",
+      "path": "/v1/media/8b9cb209dea53fcccdeb5d4ee1c61dce47693efb6cb5a89ecfbaf932683d314b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-8-audio",
+      "path": "/v1/media/93067eabf632def5333fc78eaee1d446cf42e6b914b658dd447679fd25087ef5.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Собери фразу: «Я вижу кота»",
+      "hint": "Тим-лисёнок: найди того, кого можно увидеть.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w2",
+          "text": "see"
+        },
+        {
+          "id": "w4",
+          "text": "cat",
+          "wordId": "cat"
+        },
+        {
+          "id": "w5",
+          "text": "fish",
+          "wordId": "fish"
+        },
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w3",
+          "text": "a"
+        }
+      ],
+      "answer": [
+        "i",
+        "see",
+        "a",
+        "cat"
+      ],
+      "audioId": "sentence-1-audio"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Собери фразу: «Мяч синий»",
+      "hint": "Тим-лисёнок: выбери мяч и его цвет.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w3",
+          "text": "is"
+        },
+        {
+          "id": "w4",
+          "text": "blue",
+          "wordId": "blue"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w2",
+          "text": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "w5",
+          "text": "red",
+          "wordId": "red"
+        }
+      ],
+      "answer": [
+        "the",
+        "ball",
+        "is",
+        "blue"
+      ],
+      "audioId": "sentence-2-audio"
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери фразу: «Мне нравится рыба»",
+      "hint": "Тим-лисёнок: здесь есть слово про то, что нравится.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w3",
+          "text": "the"
+        },
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w2",
+          "text": "like"
+        },
+        {
+          "id": "w4",
+          "text": "fish",
+          "wordId": "fish"
+        },
+        {
+          "id": "w5",
+          "text": "apple",
+          "wordId": "apple"
+        }
+      ],
+      "answer": [
+        "i",
+        "like",
+        "the",
+        "fish"
+      ],
+      "audioId": "sentence-3-audio"
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Собери фразу: «Рыба красная»",
+      "hint": "Тим-лисёнок: у рыбки яркий цвет.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w4",
+          "text": "red",
+          "wordId": "red"
+        },
+        {
+          "id": "w2",
+          "text": "fish",
+          "wordId": "fish"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w5",
+          "text": "blue",
+          "wordId": "blue"
+        },
+        {
+          "id": "w3",
+          "text": "is"
+        }
+      ],
+      "answer": [
+        "the",
+        "fish",
+        "is",
+        "red"
+      ],
+      "audioId": "sentence-4-audio"
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Собери фразу: «Мяч под кроватью»",
+      "hint": "Тим-лисёнок: мяч спрятался внизу, возле кровати.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w7",
+          "text": "red",
+          "wordId": "red"
+        },
+        {
+          "id": "w3",
+          "text": "is"
+        },
+        {
+          "id": "w2",
+          "text": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "w6",
+          "text": "bed"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w8",
+          "text": "cat",
+          "wordId": "cat"
+        },
+        {
+          "id": "w4",
+          "text": "under"
+        },
+        {
+          "id": "w5",
+          "text": "the"
+        }
+      ],
+      "answer": [
+        "the",
+        "ball",
+        "is",
+        "under",
+        "the",
+        "bed"
+      ],
+      "audioId": "sentence-5-audio"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери фразу: «Маленький кот умеет прыгать»",
+      "hint": "Тим-лисёнок: котик маленький и умеет прыгать.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w3",
+          "text": "cat",
+          "wordId": "cat"
+        },
+        {
+          "id": "w6",
+          "text": "fish",
+          "wordId": "fish"
+        },
+        {
+          "id": "w7",
+          "text": "blue",
+          "wordId": "blue"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w5",
+          "text": "jump"
+        },
+        {
+          "id": "w2",
+          "text": "small",
+          "wordId": "small"
+        },
+        {
+          "id": "w4",
+          "text": "can"
+        }
+      ],
+      "answer": [
+        "the",
+        "small",
+        "cat",
+        "can",
+        "jump"
+      ],
+      "audioId": "sentence-6-audio"
+    },
+    {
+      "id": "ex-7",
+      "prompt": "Собери фразу: «Зелёная рыба большая»",
+      "hint": "Тим-лисёнок: у рыбки зелёный цвет и большой размер.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w4",
+          "text": "is"
+        },
+        {
+          "id": "w2",
+          "text": "green",
+          "wordId": "green"
+        },
+        {
+          "id": "w6",
+          "text": "small",
+          "wordId": "small"
+        },
+        {
+          "id": "w5",
+          "text": "big",
+          "wordId": "big"
+        },
+        {
+          "id": "w7",
+          "text": "apple",
+          "wordId": "apple"
+        },
+        {
+          "id": "w3",
+          "text": "fish",
+          "wordId": "fish"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        }
+      ],
+      "answer": [
+        "the",
+        "green",
+        "fish",
+        "is",
+        "big"
+      ],
+      "audioId": "sentence-7-audio"
+    },
+    {
+      "id": "ex-8",
+      "prompt": "Собери фразу: «У меня есть жёлтый мяч»",
+      "hint": "Тим-лисёнок: выбери слова про мяч, который есть у тебя.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w4",
+          "text": "yellow",
+          "wordId": "yellow"
+        },
+        {
+          "id": "w6",
+          "text": "red",
+          "wordId": "red"
+        },
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w2",
+          "text": "have"
+        },
+        {
+          "id": "w3",
+          "text": "a"
+        },
+        {
+          "id": "w5",
+          "text": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "w7",
+          "text": "bed"
+        }
+      ],
+      "answer": [
+        "i",
+        "have",
+        "a",
+        "yellow",
+        "ball"
+      ],
+      "audioId": "sentence-8-audio"
+    }
+  ]
+}

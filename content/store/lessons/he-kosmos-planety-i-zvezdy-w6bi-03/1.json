@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 2,
+  "id": "he-kosmos-planety-i-zvezdy-w6bi-03",
+  "version": 1,
+  "language": "he",
+  "title": "Небесные находки",
+  "presentation": {
+    "intro": "Тим говорит: «Смотри внимательно: в небе спрятались удивительные космические находки!»",
+    "completionTitle": "Мастер космических находок!",
+    "completionMessage": "Ура! Ты замечаешь галактику, метеор и орбиту. Твои слова на иврите сияют ярко!"
+  },
+  "texts": {
+    "en": {
+      "title": "Sky Finds",
+      "presentation": {
+        "intro": "Tim says: “Look closely: amazing space finds are hiding in the sky!”",
+        "completionTitle": "Space Find Master!",
+        "completionMessage": "Hooray! You can spot a galaxy, a meteor, and an orbit. Your Hebrew words shine bright!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim the fox: It shines brightly in the sky during the day."
+        },
+        "ex-2": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim the fox: One thing flies with a tail, and another is made by people."
+        },
+        "ex-3": {
+          "prompt": "Build the name of a big star family.",
+          "hint": "Tim the fox: Very many stars live in it."
+        },
+        "ex-4": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim the fox: It is a fiery streak that flies quickly across the sky."
+        },
+        "ex-5": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim the fox: One is a path around a planet, and the other is a bright star near us."
+        },
+        "ex-6": {
+          "prompt": "Build the name of a space helper from the letters.",
+          "hint": "Tim the fox: People send it high above Earth."
+        }
+      },
+      "words": {
+        "sun": {
+          "translation": "sun"
+        },
+        "comet": {
+          "translation": "comet"
+        },
+        "orbit": {
+          "translation": "orbit"
+        },
+        "galaxy": {
+          "translation": "galaxy"
+        },
+        "meteor": {
+          "translation": "meteor"
+        },
+        "satellite": {
+          "translation": "satellite"
+        }
+      }
+    },
+    "he": {
+      "title": "מציאות בשמים",
+      "presentation": {
+        "intro": "טים אומר: ״להסתכל היטב: בשמים מסתתרים גילויים מדהימים מהחלל!״",
+        "completionTitle": "מומחה למציאות בחלל!",
+        "completionMessage": "הידד! אפשר לזהות גלקסיה, מטאור ומסלול. המילים שלמדת בעברית זוהרות באור חזק!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב ולבחור את התמונה הנכונה.",
+          "hint": "טים השועל: זה זוהר בשמים ביום."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים השועל: דבר אחד עף עם זנב, ודבר אחר עשוי בידי אנשים."
+        },
+        "ex-3": {
+          "prompt": "לבנות את השם של משפחת כוכבים גדולה.",
+          "hint": "טים השועל: חיים בה המון כוכבים."
+        },
+        "ex-4": {
+          "prompt": "להקשיב ולבחור את התמונה הנכונה.",
+          "hint": "טים השועל: זה פס אש שעף מהר בשמים."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים השועל: אחד הוא דרך סביב כוכב לכת, והשני הוא כוכב בהיר לידנו."
+        },
+        "ex-6": {
+          "prompt": "לבנות מהאותיות את השם של עוזר מהחלל.",
+          "hint": "טים השועל: אנשים שולחים אותו גבוה מעל כדור הארץ."
+        }
+      },
+      "words": {
+        "sun": {
+          "translation": "שמש"
+        },
+        "comet": {
+          "translation": "שביט"
+        },
+        "orbit": {
+          "translation": "מסלול"
+        },
+        "galaxy": {
+          "translation": "גלקסיה"
+        },
+        "meteor": {
+          "translation": "מטאור"
+        },
+        "satellite": {
+          "translation": "לוויין"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "sun",
+      "text": "השמש",
+      "spelling": "שמש",
+      "translation": "солнце",
+      "imageId": "sun-image",
+      "audioId": "sun-audio"
+    },
+    {
+      "id": "satellite",
+      "text": "לוויין",
+      "spelling": "לוויין",
+      "translation": "спутник",
+      "imageId": "satellite-image",
+      "audioId": "satellite-audio"
+    },
+    {
+      "id": "comet",
+      "text": "שביט",
+      "spelling": "שביט",
+      "translation": "комета",
+      "imageId": "comet-image",
+      "audioId": "comet-audio"
+    },
+    {
+      "id": "galaxy",
+      "text": "גלקסיה",
+      "spelling": "גלקסיה",
+      "translation": "галактика",
+      "imageId": "galaxy-image",
+      "audioId": "galaxy-audio"
+    },
+    {
+      "id": "meteor",
+      "text": "מטאור",
+      "spelling": "מטאור",
+      "translation": "метеор",
+      "imageId": "meteor-image",
+      "audioId": "meteor-audio"
+    },
+    {
+      "id": "orbit",
+      "text": "מסלול",
+      "spelling": "מסלול",
+      "translation": "орбита",
+      "imageId": "orbit-image",
+      "audioId": "orbit-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "sun-image",
+      "path": "/v1/media/d2476debed4adb2fc48e179f6ddf9a6b1a1e3f94b665003f33863b1eede69b1c.png",
+      "kind": "image"
+    },
+    {
+      "id": "sun-audio",
+      "path": "/v1/media/b26dbf0b54dd8b068c47c9ff7d56ca25bf611080a62b27b616e367d83721c2d2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "satellite-image",
+      "path": "/v1/media/1801c17ae77b7bbe607c1ccc847eec381ab46ed849bb2d476a695f579d4e807b.png",
+      "kind": "image"
+    },
+    {
+      "id": "satellite-audio",
+      "path": "/v1/media/af005e89be0ff7dad609d8c0f707d382d40008e67ac5341ec9ce2cabba47c4ca.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "comet-image",
+      "path": "/v1/media/a461796980d2912f59c86b689ce489cf360bb9a2e167caf0206abcf0e5802f41.png",
+      "kind": "image"
+    },
+    {
+      "id": "comet-audio",
+      "path": "/v1/media/8bc42fba54ce6c5d59afbadeb5373262f6a8d5c5b351bfbf1c8d709602fb3aad.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "galaxy-image",
+      "path": "/v1/media/cf556939921277f0de97867ad56f16f345a304c9e08d5431517af850a4421a43.png",
+      "kind": "image"
+    },
+    {
+      "id": "galaxy-audio",
+      "path": "/v1/media/28e56d59391cf1df25dfcea9efee15f58cca066d8e674ff4ce4beced950f2bc4.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "meteor-image",
+      "path": "/v1/media/cbae9a6a58a21238a9945e039e6a639846056fa0c4e903129921d7a512bc1dd3.png",
+      "kind": "image"
+    },
+    {
+      "id": "meteor-audio",
+      "path": "/v1/media/d9741a6ea12c12d25d1a307871ab64fa17542b8ccff40465baae82b1c5f076b9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "orbit-image",
+      "path": "/v1/media/9bf13fa4eaaebb94b4d12085099b402cc92f7cdc8d5ac198a3faaf22b5e15dd8.png",
+      "kind": "image"
+    },
+    {
+      "id": "orbit-audio",
+      "path": "/v1/media/989326762bf9c5ca067aea30356b045f0cf4d4be2024dd41e0ca40b4019f0142.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай и выбери нужную картинку.",
+      "hint": "Тим-лисёнок: Это ярко светит днём на небе.",
+      "type": "listen-and-select",
+      "wordId": "sun",
+      "choices": [
+        "sun",
+        "satellite",
+        "comet"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим-лисёнок: Один объект летит с хвостом, а другой сделан людьми.",
+      "type": "match-pairs",
+      "wordIds": [
+        "comet",
+        "satellite"
+      ],
+      "imageOrder": [
+        "satellite",
+        "comet"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Сложи название большой звёздной семьи.",
+      "hint": "Тим-лисёнок: В ней живёт очень много звёзд.",
+      "type": "build-word",
+      "wordId": "galaxy",
+      "tiles": [
+        {
+          "id": "t1",
+          "letter": "ג"
+        },
+        {
+          "id": "t2",
+          "letter": "ל"
+        },
+        {
+          "id": "t8",
+          "letter": "נ"
+        },
+        {
+          "id": "t4",
+          "letter": "ס"
+        },
+        {
+          "id": "t3",
+          "letter": "ק"
+        },
+        {
+          "id": "t7",
+          "letter": "ת"
+        },
+        {
+          "id": "t5",
+          "letter": "י"
+        },
+        {
+          "id": "t6",
+          "letter": "ה"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай и выбери нужную картинку.",
+      "hint": "Тим-лисёнок: Это огненная полоска, которая быстро летит по небу.",
+      "type": "listen-and-select",
+      "wordId": "meteor",
+      "choices": [
+        "orbit",
+        "galaxy",
+        "sun",
+        "meteor"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим-лисёнок: Одно — путь вокруг планеты, другое — яркая звезда рядом с нами.",
+      "type": "match-pairs",
+      "wordIds": [
+        "orbit",
+        "sun"
+      ],
+      "imageOrder": [
+        "sun",
+        "orbit"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Выложи из букв название космического помощника.",
+      "hint": "Тим-лисёнок: Люди запускают его высоко над Землёй.",
+      "type": "build-word",
+      "wordId": "satellite",
+      "tiles": [
+        {
+          "id": "t5",
+          "letter": "י"
+        },
+        {
+          "id": "t7",
+          "letter": "ש"
+        },
+        {
+          "id": "t6",
+          "letter": "ן"
+        },
+        {
+          "id": "t8",
+          "letter": "מ"
+        },
+        {
+          "id": "t3",
+          "letter": "ו"
+        },
+        {
+          "id": "t4",
+          "letter": "י"
+        },
+        {
+          "id": "t1",
+          "letter": "ל"
+        },
+        {
+          "id": "t2",
+          "letter": "ו"
+        }
+      ]
+    }
+  ]
+}

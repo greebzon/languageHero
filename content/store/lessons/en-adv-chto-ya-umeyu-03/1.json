@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-chto-ya-umeyu-03",
+  "version": 1,
+  "language": "en",
+  "title": "Движения звериного клуба",
+  "presentation": {
+    "intro": "В клубе зверей каждый показывает своё умение. Помоги Тиму назвать движение и зверя в полной фразе!",
+    "completionTitle": "Клуб умений открыт!",
+    "completionMessage": "Замечательно! Ты умеешь говорить о движениях зверей по-английски: The dog can run, the fish can swim, the owl can fly."
+  },
+  "texts": {
+    "en": {
+      "title": "Animal Club Moves",
+      "presentation": {
+        "intro": "In the animal club, everyone shows what they can do. Help Tim name the move and the animal in a full sentence!",
+        "completionTitle": "The Skills Club Is Open!",
+        "completionMessage": "Great! You can talk about animal moves in English: The dog can run, the fish can swim, the owl can fly."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Look at the picture and choose the word.",
+          "hint": "Tim says: look for an animal that lives in water."
+        },
+        "ex-2": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim says: listen carefully first."
+        },
+        "ex-3": {
+          "prompt": "Choose the word that fits the sentence.",
+          "hint": "Tim says: a fish can move in water."
+        },
+        "ex-4": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim says: read the word and find the move."
+        },
+        "ex-5": {
+          "prompt": "Choose the first letter of the word.",
+          "hint": "Tim whispers: listen to the very beginning."
+        },
+        "ex-6": {
+          "prompt": "Listen to the word and choose its picture.",
+          "hint": "Tim says: this move goes up and down."
+        }
+      },
+      "words": {
+        "fly": {
+          "translation": "to fly"
+        },
+        "run": {
+          "translation": "to run"
+        },
+        "fish": {
+          "translation": "a fish"
+        },
+        "jump": {
+          "translation": "to jump"
+        },
+        "swim": {
+          "translation": "to swim"
+        },
+        "climb": {
+          "translation": "to climb"
+        }
+      }
+    },
+    "he": {
+      "title": "תנועות במועדון החיות",
+      "presentation": {
+        "intro": "במועדון החיות כל חיה מראה מה היא יודעת לעשות. בואו לעזור לטים לומר את התנועה ואת החיה במשפט מלא!",
+        "completionTitle": "מועדון הכישרונות פתוח!",
+        "completionMessage": "נהדר! עכשיו אפשר לדבר באנגלית על תנועות של חיות: The dog can run, the fish can swim, the owl can fly."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להסתכל על התמונה ולבחור את המילה.",
+          "hint": "טים רומז: לחפש חיה שחיה במים."
+        },
+        "ex-2": {
+          "prompt": "להקשיב ולבחור את התמונה הנכונה.",
+          "hint": "טים אומר: קודם להקשיב היטב."
+        },
+        "ex-3": {
+          "prompt": "לבחור את המילה שמתאימה למשפט.",
+          "hint": "טים רומז: דג יודע לנוע במים."
+        },
+        "ex-4": {
+          "prompt": "לחבר את המילים לתמונות המתאימות.",
+          "hint": "טים מציע: לקרוא את המילה ולמצוא את התנועה."
+        },
+        "ex-5": {
+          "prompt": "לבחור את האות הראשונה של המילה.",
+          "hint": "טים לוחש: להקשיב להתחלה."
+        },
+        "ex-6": {
+          "prompt": "להקשיב למילה ולבחור את התמונה שלה.",
+          "hint": "טים אומר: זו תנועה למעלה ולמטה."
+        }
+      },
+      "words": {
+        "fly": {
+          "translation": "לעוף"
+        },
+        "run": {
+          "translation": "לרוץ"
+        },
+        "fish": {
+          "translation": "דג"
+        },
+        "jump": {
+          "translation": "לקפוץ"
+        },
+        "swim": {
+          "translation": "לשחות"
+        },
+        "climb": {
+          "translation": "לטפס"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "run",
+      "text": "run",
+      "spelling": "run",
+      "translation": "бежать",
+      "imageId": "run-image",
+      "audioId": "run-audio"
+    },
+    {
+      "id": "jump",
+      "text": "jump",
+      "spelling": "jump",
+      "translation": "прыгать",
+      "imageId": "jump-image",
+      "audioId": "jump-audio"
+    },
+    {
+      "id": "swim",
+      "text": "swim",
+      "spelling": "swim",
+      "translation": "плавать",
+      "imageId": "swim-image",
+      "audioId": "swim-audio"
+    },
+    {
+      "id": "fly",
+      "text": "fly",
+      "spelling": "fly",
+      "translation": "летать",
+      "imageId": "fly-image",
+      "audioId": "fly-audio"
+    },
+    {
+      "id": "climb",
+      "text": "climb",
+      "spelling": "climb",
+      "translation": "карабкаться, лазать",
+      "imageId": "climb-image",
+      "audioId": "climb-audio"
+    },
+    {
+      "id": "fish",
+      "text": "A fish",
+      "spelling": "fish",
+      "translation": "рыбка",
+      "imageId": "fish-image",
+      "audioId": "fish-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "run-image",
+      "path": "/v1/media/540a4948af8876bff78630072c3d9dd9a717852559b5f93b1297836bf13b9303.png",
+      "kind": "image"
+    },
+    {
+      "id": "run-audio",
+      "path": "/v1/media/385422a11019d94498f131d7166b242fad3a3aa804d9c413616f74031360cb05.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "jump-image",
+      "path": "/v1/media/2faf80900a99e4297fc986cb9d74046ad95313436dd6e4187350ca96b6295e26.png",
+      "kind": "image"
+    },
+    {
+      "id": "jump-audio",
+      "path": "/v1/media/fddc4497b126384a1a8865d09b95362f223a46da1fdc02b2d157a3a5c117908c.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "swim-image",
+      "path": "/v1/media/badbc4e4e9920b242b0124da5908d3726ca742edc7532c9907eddb33b83ac5d7.png",
+      "kind": "image"
+    },
+    {
+      "id": "swim-audio",
+      "path": "/v1/media/a19ea74823f488d17e54b08ef3ecd73f4628af1834dd722013f9d2f9ceb232cd.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "fly-image",
+      "path": "/v1/media/d62db6a04ee3853cafd883856fe7208e5601e4ac907ca04873e10cee5b3fbb4d.png",
+      "kind": "image"
+    },
+    {
+      "id": "fly-audio",
+      "path": "/v1/media/e86c7657711e6061945ffb8de01e1612fdd61d2dd04c5b6267e096bcbf8bdf0f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "climb-image",
+      "path": "/v1/media/460a94aaed4e24162fc8552db87ac14eda658934b5987e71e966a93c895b0dae.png",
+      "kind": "image"
+    },
+    {
+      "id": "climb-audio",
+      "path": "/v1/media/8952672c2e9b63ea262ce157c4ebe1e097714b591d724b25280fbe94c0678343.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "fish-image",
+      "path": "/v1/media/0913401706aca51c9865d2b4b1ad31d19a4f665f1c7f60954b6dfee0dd973c6f.png",
+      "kind": "image"
+    },
+    {
+      "id": "fish-audio",
+      "path": "/v1/media/a7c3f4648080f6780d4feab6b57645e2b09e601c7de5c92e5439e4c444bbeb35.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-3-line-1-audio",
+      "path": "/v1/media/ecbd5b2e34ba5fe80f7be143b2de17643c7abda203c6ece7f4f9d809ae5c3c25.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Посмотри на картинку и выбери слово.",
+      "hint": "Тим подсказывает: ищи жителя воды.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "fish"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "fly",
+          "wordId": "fly"
+        },
+        {
+          "id": "run",
+          "wordId": "run"
+        },
+        {
+          "id": "fish",
+          "wordId": "fish"
+        },
+        {
+          "id": "jump",
+          "wordId": "jump"
+        }
+      ],
+      "answerId": "fish"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Послушай и выбери нужную картинку.",
+      "hint": "Тим говорит: сначала внимательно послушай.",
+      "type": "listen-and-select",
+      "wordId": "run",
+      "choices": [
+        "swim",
+        "run",
+        "jump",
+        "fly"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Выбери слово, которое подходит в предложение.",
+      "hint": "Тим подсказывает: рыбка умеет двигаться в воде.",
+      "type": "fill-gap",
+      "before": "A fish can",
+      "after": ".",
+      "options": [
+        {
+          "id": "swim",
+          "text": "swim",
+          "wordId": "swim"
+        },
+        {
+          "id": "run",
+          "text": "run",
+          "wordId": "run"
+        },
+        {
+          "id": "jump",
+          "text": "jump",
+          "wordId": "jump"
+        },
+        {
+          "id": "fly",
+          "text": "fly",
+          "wordId": "fly"
+        }
+      ],
+      "answerId": "swim",
+      "audioId": "ex-3-line-1-audio"
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Соедини слова с подходящими картинками.",
+      "hint": "Тим советует: прочитай слово и найди движение.",
+      "type": "match-pairs",
+      "wordIds": [
+        "fly",
+        "climb"
+      ],
+      "imageOrder": [
+        "climb",
+        "fly"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Выбери первую букву слова.",
+      "hint": "Тим шепчет: послушай самое начало.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "climb"
+        },
+        {
+          "view": "audio",
+          "wordId": "climb"
+        }
+      ],
+      "as": "letter",
+      "options": [
+        {
+          "id": "l1",
+          "letter": "c"
+        },
+        {
+          "id": "l2",
+          "letter": "s"
+        },
+        {
+          "id": "l3",
+          "letter": "f"
+        }
+      ],
+      "answerId": "l1"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Послушай слово и выбери его картинку.",
+      "hint": "Тим говорит: это движение вверх и вниз.",
+      "type": "listen-and-select",
+      "wordId": "jump",
+      "choices": [
+        "jump",
+        "run",
+        "fly",
+        "climb"
+      ]
+    }
+  ]
+}

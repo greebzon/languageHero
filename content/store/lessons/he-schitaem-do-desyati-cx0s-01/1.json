@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 2,
+  "id": "he-schitaem-do-desyati-cx0s-01",
+  "version": 1,
+  "language": "he",
+  "title": "Считаем до четырёх",
+  "presentation": {
+    "intro": "Тим говорит: «Давай считать маленькие кубики вместе: один, два, три, четыре!»",
+    "completionTitle": "Первый счёт готов!",
+    "completionMessage": "Отлично! Ты умеешь считать на иврите от одного до четырёх. Повтори слова ещё раз и слушай их внимательно."
+  },
+  "texts": {
+    "en": {
+      "title": "Counting to Four",
+      "presentation": {
+        "intro": "Tim says: “Let’s count the little blocks together: one, two, three, four!”",
+        "completionTitle": "First counting done!",
+        "completionMessage": "Great! You can count in Hebrew from one to four. Say the words again and listen carefully."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen and choose the picture.",
+          "hint": "Tim put down one block. Listen carefully!"
+        },
+        "ex-2": {
+          "prompt": "Match the words to the pictures.",
+          "hint": "Tim is counting blocks. Find a match for each word!"
+        },
+        "ex-3": {
+          "prompt": "Build the word from letters.",
+          "hint": "Tim is holding one block. Put the letters in order!"
+        },
+        "ex-4": {
+          "prompt": "Listen and choose the picture.",
+          "hint": "Tim built a tower of four blocks. Listen to the word!"
+        },
+        "ex-5": {
+          "prompt": "Match the words to the pictures.",
+          "hint": "Tim likes counting to four. Match all the pairs!"
+        },
+        "ex-6": {
+          "prompt": "Build the word from letters.",
+          "hint": "Tim stacked three blocks. Start with the first letter!"
+        }
+      },
+      "words": {
+        "one": {
+          "translation": "one"
+        },
+        "two": {
+          "translation": "two"
+        },
+        "four": {
+          "translation": "four"
+        },
+        "three": {
+          "translation": "three"
+        }
+      }
+    },
+    "he": {
+      "title": "סופרים עד ארבע",
+      "presentation": {
+        "intro": "טים אומר: ״בואו נספור יחד קוביות קטנות: אחת, שתיים, שלוש, ארבע!״",
+        "completionTitle": "הספירה הראשונה מוכנה!",
+        "completionMessage": "נהדר! עכשיו אפשר לספור בעברית מאחת עד ארבע. כדאי לחזור על המילים ולהקשיב טוב."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב ולבחור את התמונה.",
+          "hint": "טים שם קובייה אחת. להקשיב טוב!"
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים לתמונות.",
+          "hint": "טים סופר קוביות. למצוא זוג לכל מילה!"
+        },
+        "ex-3": {
+          "prompt": "לבנות את המילה מהאותיות.",
+          "hint": "טים מחזיק קובייה אחת. לסדר את האותיות לפי הסדר!"
+        },
+        "ex-4": {
+          "prompt": "להקשיב ולבחור את התמונה.",
+          "hint": "טים בנה מגדל מארבע קוביות. להקשיב למילה!"
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים לתמונות.",
+          "hint": "טים אוהב לספור עד ארבע. לחבר את כל הזוגות!"
+        },
+        "ex-6": {
+          "prompt": "לבנות את המילה מהאותיות.",
+          "hint": "טים ערם שלוש קוביות. להתחיל באות הראשונה!"
+        }
+      },
+      "words": {
+        "one": {
+          "translation": "אחד"
+        },
+        "two": {
+          "translation": "שניים"
+        },
+        "four": {
+          "translation": "ארבעה"
+        },
+        "three": {
+          "translation": "שלושה"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "one",
+      "text": "אחת",
+      "spelling": "אחת",
+      "translation": "один",
+      "imageId": "one-image",
+      "audioId": "one-audio"
+    },
+    {
+      "id": "two",
+      "text": "שתיים",
+      "spelling": "שתיים",
+      "translation": "два",
+      "imageId": "two-image",
+      "audioId": "two-audio"
+    },
+    {
+      "id": "three",
+      "text": "שלוש",
+      "spelling": "שלוש",
+      "translation": "три",
+      "imageId": "three-image",
+      "audioId": "three-audio"
+    },
+    {
+      "id": "four",
+      "text": "ארבע",
+      "spelling": "ארבע",
+      "translation": "четыре",
+      "imageId": "four-image",
+      "audioId": "four-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "one-image",
+      "path": "/v1/media/f50f44e7c1d406554bd33bdb851dcf7a5e52aa09a1b8d2f54159b428493e9002.png",
+      "kind": "image"
+    },
+    {
+      "id": "one-audio",
+      "path": "/v1/media/2815a2feb7c442f7c484cf9001cdcf030fb35cae48288c8b2540fb6920359e38.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "two-image",
+      "path": "/v1/media/bda23a07eba53690085529d8b39fc27d5ec0e7d5ebf2cecdb930aa63704e7d59.png",
+      "kind": "image"
+    },
+    {
+      "id": "two-audio",
+      "path": "/v1/media/d70d7cda21e47ab9f7a94196e45ba27268ea496910e7027b3bef7cd0e4b95e7b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "three-image",
+      "path": "/v1/media/2951f2a2311e53a53441b08fb0b9a5ea9b9117aa83014aae3d2dcd449fa93e72.png",
+      "kind": "image"
+    },
+    {
+      "id": "three-audio",
+      "path": "/v1/media/f59d04c2f74c11096316260ac7329554c8d9952ca536d0f68ae1495c8dfcc732.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "four-image",
+      "path": "/v1/media/ec32877b635739fcd30fd95867289b676bd42636b0cccc7a55382393e78d9136.png",
+      "kind": "image"
+    },
+    {
+      "id": "four-audio",
+      "path": "/v1/media/cea61ad6e84ef2389e21f1395865092110ae2a06826cb1af49a90e8bd846a533.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай и выбери картинку.",
+      "hint": "Тим поставил один кубик. Слушай внимательно!",
+      "type": "listen-and-select",
+      "wordId": "one",
+      "choices": [
+        "one",
+        "two"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова с картинками.",
+      "hint": "Тим считает кубики. Найди пару для каждого слова!",
+      "type": "match-pairs",
+      "wordIds": [
+        "one",
+        "two",
+        "three"
+      ],
+      "imageOrder": [
+        "two",
+        "three",
+        "one"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Сложи слово из букв.",
+      "hint": "Тим держит один кубик. Поставь буквы по порядку!",
+      "type": "build-word",
+      "wordId": "one",
+      "tiles": [
+        {
+          "id": "t2",
+          "letter": "ח"
+        },
+        {
+          "id": "t3",
+          "letter": "ת"
+        },
+        {
+          "id": "t5",
+          "letter": "ש"
+        },
+        {
+          "id": "t4",
+          "letter": "ב"
+        },
+        {
+          "id": "t1",
+          "letter": "א"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай и выбери картинку.",
+      "hint": "Тим построил башенку из четырёх кубиков. Слушай слово!",
+      "type": "listen-and-select",
+      "wordId": "four",
+      "choices": [
+        "three",
+        "four",
+        "two"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова с картинками.",
+      "hint": "Тим любит считать до четырёх. Соедини все пары!",
+      "type": "match-pairs",
+      "wordIds": [
+        "two",
+        "three",
+        "four"
+      ],
+      "imageOrder": [
+        "four",
+        "three",
+        "two"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Сложи слово из букв.",
+      "hint": "Тим сложил три кубика. Начни с первой буквы!",
+      "type": "build-word",
+      "wordId": "three",
+      "tiles": [
+        {
+          "id": "t5",
+          "letter": "ב"
+        },
+        {
+          "id": "t2",
+          "letter": "ל"
+        },
+        {
+          "id": "t4",
+          "letter": "ש"
+        },
+        {
+          "id": "t6",
+          "letter": "א"
+        },
+        {
+          "id": "t1",
+          "letter": "ש"
+        },
+        {
+          "id": "t3",
+          "letter": "ו"
+        }
+      ]
+    }
+  ]
+}

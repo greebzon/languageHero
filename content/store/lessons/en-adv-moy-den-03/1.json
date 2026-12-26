@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-moy-den-03",
+  "version": 1,
+  "language": "en",
+  "title": "Тихий вечер",
+  "presentation": {
+    "intro": "Тим-лисёнок говорит: «Днём можно read, а вечером пора идти в bed и sleep. Поможешь мне?»",
+    "completionTitle": "Вечерняя история",
+    "completionMessage": "Отлично! Ты умеешь говорить: read, bed, sleep. Тим слушает историю и готовится ко сну."
+  },
+  "texts": {
+    "en": {
+      "title": "Quiet Evening",
+      "presentation": {
+        "intro": "Tim the fox says: “In the day you can read, and in the evening it is time to go to bed and sleep. Will you help me?”",
+        "completionTitle": "Evening Story",
+        "completionMessage": "Great! You can say: read, bed, sleep. Tim is listening to a story and getting ready for sleep."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen to the word and choose the picture.",
+          "hint": "Tim: This is a quiet thing to do with a book."
+        },
+        "ex-2": {
+          "prompt": "Match the words to the pictures.",
+          "hint": "Tim: First read the word, then find its picture."
+        },
+        "ex-3": {
+          "prompt": "Choose a word for the sentence.",
+          "hint": "Tim: You do this at night in bed."
+        },
+        "ex-4": {
+          "prompt": "Look at the picture and choose the word.",
+          "hint": "Tim: In the picture, there is a quiet thing to do before bed."
+        },
+        "ex-5": {
+          "prompt": "Choose a word for the sentence.",
+          "hint": "Tim: You lie on this at night."
+        },
+        "ex-6": {
+          "prompt": "Listen and choose the first letter.",
+          "hint": "Tim: This word starts like the sound a snake makes: s-s-s."
+        }
+      },
+      "words": {
+        "bed": {
+          "translation": "a bed"
+        },
+        "read": {
+          "translation": "to read"
+        },
+        "sleep": {
+          "translation": "to sleep"
+        }
+      }
+    },
+    "he": {
+      "title": "ערב שקט",
+      "presentation": {
+        "intro": "טים השועל אומר: ״ביום אפשר read, ובערב הגיע הזמן ללכת ל-bed ו-sleep. לעזור לי?״",
+        "completionTitle": "סיפור ערב",
+        "completionMessage": "נהדר! אפשר לומר: read, bed, sleep. טים מקשיב לסיפור ומתכונן לישון."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב למילה ולבחור את התמונה.",
+          "hint": "טים: זו פעילות שקטה עם ספר."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים לתמונות.",
+          "hint": "טים: קודם לקרוא את המילה, ואז למצוא את התמונה שלה."
+        },
+        "ex-3": {
+          "prompt": "לבחור מילה למשפט.",
+          "hint": "טים: את זה עושים בלילה במיטה."
+        },
+        "ex-4": {
+          "prompt": "להסתכל בתמונה ולבחור את המילה.",
+          "hint": "טים: בתמונה יש פעילות שקטה לפני השינה."
+        },
+        "ex-5": {
+          "prompt": "לבחור מילה למשפט.",
+          "hint": "טים: על הדבר הזה שוכבים בלילה."
+        },
+        "ex-6": {
+          "prompt": "להקשיב ולבחור את האות הראשונה.",
+          "hint": "טים: המילה הזאת מתחילה כמו קול של נחש: ס-ס-ס."
+        }
+      },
+      "words": {
+        "bed": {
+          "translation": "מיטה"
+        },
+        "read": {
+          "translation": "לקרוא"
+        },
+        "sleep": {
+          "translation": "לישון"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "sleep",
+      "text": "Sleep",
+      "spelling": "sleep",
+      "translation": "спать",
+      "imageId": "sleep-image",
+      "audioId": "sleep-audio"
+    },
+    {
+      "id": "read",
+      "text": "Read",
+      "spelling": "read",
+      "translation": "читать",
+      "imageId": "read-image",
+      "audioId": "read-audio"
+    },
+    {
+      "id": "bed",
+      "text": "A bed",
+      "spelling": "bed",
+      "translation": "кровать",
+      "imageId": "bed-image",
+      "audioId": "bed-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "sleep-image",
+      "path": "/v1/media/d7a59de90f55c26ad03a4a28f16cde3b555aa65c95ec4c9be4f83a6eba98a1c0.png",
+      "kind": "image"
+    },
+    {
+      "id": "sleep-audio",
+      "path": "/v1/media/66508ebdaa8335a2c5d85b6334aac97c1052c09afb016e6123801f6cce9f80e2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "read-image",
+      "path": "/v1/media/c2ce57ee702af7f2c4ca8e39d36f3c927fd8299e2047ae41aae834b0d81aedaa.png",
+      "kind": "image"
+    },
+    {
+      "id": "read-audio",
+      "path": "/v1/media/0447abe3d0bf41ef0b1268d52ce7a828ce5c9d6fb994e91821ed90faa4c919fd.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "bed-image",
+      "path": "/v1/media/72393e2015bb5f3cf04585ce55796652d297add61e1f32bc14e4197719a20b85.png",
+      "kind": "image"
+    },
+    {
+      "id": "bed-audio",
+      "path": "/v1/media/1c1cf77846c86e90eb9f5723da3b69ffb6989fd0326fa8de8143fa39f7b1bfa0.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-1-audio",
+      "path": "/v1/media/1186fc988bf4d6705379809579893c9bcbee1d491123889bb9b19342b0fa316c.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-1-audio",
+      "path": "/v1/media/bebcdacd366af1b590c897f484bc1579a9eb1441099fcf220efbb4d2f6ca85fd.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай слово и выбери картинку.",
+      "hint": "Тим: Это спокойное занятие с книжкой.",
+      "type": "listen-and-select",
+      "wordId": "read",
+      "choices": [
+        "sleep",
+        "bed",
+        "read"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова с картинками.",
+      "hint": "Тим: Сначала прочитай слово, потом найди его картинку.",
+      "type": "match-pairs",
+      "wordIds": [
+        "sleep",
+        "read",
+        "bed"
+      ],
+      "imageOrder": [
+        "sleep",
+        "read",
+        "bed"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Выбери слово для предложения.",
+      "hint": "Тим: Это делают ночью в кровати.",
+      "type": "fill-gap",
+      "before": "I",
+      "after": "in bed.",
+      "options": [
+        {
+          "id": "read",
+          "text": "read",
+          "wordId": "read"
+        },
+        {
+          "id": "bed",
+          "text": "bed",
+          "wordId": "bed"
+        },
+        {
+          "id": "sleep",
+          "text": "sleep",
+          "wordId": "sleep"
+        }
+      ],
+      "answerId": "sleep",
+      "audioId": "ex-1-line-1-audio"
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Посмотри на картинку и выбери слово.",
+      "hint": "Тим: На картинке тихое занятие перед сном.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "read"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "read",
+          "wordId": "read"
+        },
+        {
+          "id": "bed",
+          "wordId": "bed"
+        },
+        {
+          "id": "sleep",
+          "wordId": "sleep"
+        }
+      ],
+      "answerId": "read"
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Выбери слово для предложения.",
+      "hint": "Тим: На этом предмете ты лежишь ночью.",
+      "type": "fill-gap",
+      "before": "I read in",
+      "after": ".",
+      "options": [
+        {
+          "id": "read",
+          "text": "read",
+          "wordId": "read"
+        },
+        {
+          "id": "sleep",
+          "text": "sleep",
+          "wordId": "sleep"
+        },
+        {
+          "id": "bed",
+          "text": "bed",
+          "wordId": "bed"
+        }
+      ],
+      "answerId": "bed",
+      "audioId": "ex-5-line-1-audio"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Послушай и выбери первую букву.",
+      "hint": "Тим: Это слово начинается так же, как звук змейки: с-с-с.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "sleep"
+        },
+        {
+          "view": "audio",
+          "wordId": "sleep"
+        }
+      ],
+      "as": "letter",
+      "options": [
+        {
+          "id": "l1",
+          "letter": "s"
+        },
+        {
+          "id": "l2",
+          "letter": "b"
+        },
+        {
+          "id": "l3",
+          "letter": "r"
+        }
+      ],
+      "answerId": "l1"
+    }
+  ]
+}

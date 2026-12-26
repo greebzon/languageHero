@@ -1,0 +1,694 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-odezhda-pogoda-04",
+  "version": 1,
+  "language": "en",
+  "title": "Собери фразы",
+  "presentation": {
+    "intro": "Из знакомых слов получаются целые фразы. Давай попробуем!",
+    "completionTitle": "Фразы собраны!",
+    "completionMessage": "Теперь у тебя получается говорить целыми фразами. Тим в восторге!"
+  },
+  "texts": {
+    "en": {
+      "title": "Build Phrases",
+      "presentation": {
+        "intro": "You can make whole phrases from words you know. Let's try!",
+        "completionTitle": "Phrases Built!",
+        "completionMessage": "Now you can speak in whole phrases. Tim is excited!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Build the phrase: “Sunny.”",
+          "hint": "Tim the fox: this is weather when the sun is shining."
+        },
+        "ex-2": {
+          "prompt": "Build the phrase: “Rainy.”",
+          "hint": "Tim the fox: this is weather with rain."
+        },
+        "ex-3": {
+          "prompt": "Build the phrase: “Cold.”",
+          "hint": "Tim the fox: this is weather when you want to dress warmly."
+        },
+        "ex-4": {
+          "prompt": "Build the phrase: “I wear boots.”",
+          "hint": "Tim the fox: you wear these clothes on your feet."
+        },
+        "ex-5": {
+          "prompt": "Build the phrase: “I wear a hat.”",
+          "hint": "Tim the fox: this keeps your head warm."
+        },
+        "ex-6": {
+          "prompt": "Build the phrase: “I wear a coat.”",
+          "hint": "Tim the fox: you wear these warm clothes outside."
+        },
+        "ex-7": {
+          "prompt": "Build the phrase: “The umbrella is red.”",
+          "hint": "Tim the fox: find the thing for rain and its color."
+        },
+        "ex-8": {
+          "prompt": "Build the phrase: “The boots are under the coat.”",
+          "hint": "Tim the fox: the boots are below the coat."
+        }
+      },
+      "words": {
+        "hat": {
+          "translation": "hat"
+        },
+        "hot": {
+          "translation": "hot"
+        },
+        "sun": {
+          "translation": "sun"
+        },
+        "coat": {
+          "translation": "coat"
+        },
+        "cold": {
+          "translation": "cold"
+        },
+        "boots": {
+          "translation": "boots"
+        },
+        "rainy": {
+          "translation": "rainy"
+        },
+        "sunny": {
+          "translation": "sunny"
+        },
+        "umbrella": {
+          "translation": "umbrella"
+        }
+      }
+    },
+    "he": {
+      "title": "לבנות משפטים",
+      "presentation": {
+        "intro": "ממילים מוכרות אפשר לבנות משפטים שלמים. בואו ננסה!",
+        "completionTitle": "המשפטים מוכנים!",
+        "completionMessage": "עכשיו אפשר לדבר במשפטים שלמים. טים מתרגש!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "לבנות את המשפט: ״Sunny.״",
+          "hint": "טים השועל: זה מזג האוויר כשהשמש זורחת."
+        },
+        "ex-2": {
+          "prompt": "לבנות את המשפט: ״Rainy.״",
+          "hint": "טים השועל: זה מזג האוויר כשיורד גשם."
+        },
+        "ex-3": {
+          "prompt": "לבנות את המשפט: ״Cold.״",
+          "hint": "טים השועל: זה מזג האוויר כשרוצים להתלבש חם."
+        },
+        "ex-4": {
+          "prompt": "לבנות את המשפט: ״I wear boots.״",
+          "hint": "טים השועל: את הבגד הזה נועלים על הרגליים."
+        },
+        "ex-5": {
+          "prompt": "לבנות את המשפט: ״I wear a hat.״",
+          "hint": "טים השועל: הדבר הזה מחמם את הראש."
+        },
+        "ex-6": {
+          "prompt": "לבנות את המשפט: ״I wear a coat.״",
+          "hint": "טים השועל: את הבגד החם הזה לובשים בחוץ."
+        },
+        "ex-7": {
+          "prompt": "לבנות את המשפט: ״The umbrella is red.״",
+          "hint": "טים השועל: למצוא את הדבר לגשם ואת הצבע שלו."
+        },
+        "ex-8": {
+          "prompt": "לבנות את המשפט: ״The boots are under the coat.״",
+          "hint": "טים השועל: המגפיים נמצאים מתחת למעיל."
+        }
+      },
+      "words": {
+        "hat": {
+          "translation": "כובע"
+        },
+        "hot": {
+          "translation": "חם"
+        },
+        "sun": {
+          "translation": "שמש"
+        },
+        "coat": {
+          "translation": "מעיל"
+        },
+        "cold": {
+          "translation": "קר"
+        },
+        "boots": {
+          "translation": "מגפיים"
+        },
+        "rainy": {
+          "translation": "גשום"
+        },
+        "sunny": {
+          "translation": "שמשי"
+        },
+        "umbrella": {
+          "translation": "מטרייה"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "sunny",
+      "text": "sunny",
+      "spelling": "sunny",
+      "translation": "солнечно",
+      "imageId": "sunny-image",
+      "audioId": "sunny-audio"
+    },
+    {
+      "id": "rainy",
+      "text": "rainy",
+      "spelling": "rainy",
+      "translation": "дождливо",
+      "imageId": "rainy-image",
+      "audioId": "rainy-audio"
+    },
+    {
+      "id": "cold",
+      "text": "cold",
+      "spelling": "cold",
+      "translation": "холодно",
+      "imageId": "cold-image",
+      "audioId": "cold-audio"
+    },
+    {
+      "id": "hot",
+      "text": "hot",
+      "spelling": "hot",
+      "translation": "жарко",
+      "imageId": "hot-image",
+      "audioId": "hot-audio"
+    },
+    {
+      "id": "hat",
+      "text": "hat",
+      "spelling": "hat",
+      "translation": "шапка",
+      "imageId": "hat-image",
+      "audioId": "hat-audio"
+    },
+    {
+      "id": "coat",
+      "text": "coat",
+      "spelling": "coat",
+      "translation": "пальто",
+      "imageId": "coat-image",
+      "audioId": "coat-audio"
+    },
+    {
+      "id": "boots",
+      "text": "boots",
+      "spelling": "boots",
+      "translation": "ботинки",
+      "imageId": "boots-image",
+      "audioId": "boots-audio"
+    },
+    {
+      "id": "umbrella",
+      "text": "umbrella",
+      "spelling": "umbrella",
+      "translation": "зонт",
+      "imageId": "umbrella-image",
+      "audioId": "umbrella-audio"
+    },
+    {
+      "id": "sun",
+      "text": "sun",
+      "spelling": "sun",
+      "translation": "солнце",
+      "imageId": "sun-image",
+      "audioId": "sun-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "sunny-image",
+      "path": "/v1/media/6560d88507aa7d2551a85e8cb85ac47457ddf85ce7bfe28fb467b70c31c4b1c9.png",
+      "kind": "image"
+    },
+    {
+      "id": "sunny-audio",
+      "path": "/v1/media/ad0ba13695f8145ff7da2f3d120c371491062b7baf5ac226b3196aebd03cf484.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "rainy-image",
+      "path": "/v1/media/f779ffb8713f51f783084a6b0bce50422bcfadc62596a0602bacaa5533d49bd8.png",
+      "kind": "image"
+    },
+    {
+      "id": "rainy-audio",
+      "path": "/v1/media/af920601365b971eda00331319fbf1298b6b4635b14228ccd9f16a3fd44982ac.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "cold-image",
+      "path": "/v1/media/f1e752086df396aafcf93629e3a49f36eeebb51387ba978189abcaedbd23344e.png",
+      "kind": "image"
+    },
+    {
+      "id": "cold-audio",
+      "path": "/v1/media/1e8ceb66e72a18512e821b95f0d3295216155eb672f1ee5be05f38d579cd2168.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "hot-image",
+      "path": "/v1/media/3bdc51c440f8b6ebbc8b5a653aa110ad403fba453f417d1f8a06454ca9d86efc.png",
+      "kind": "image"
+    },
+    {
+      "id": "hot-audio",
+      "path": "/v1/media/d0f58fe574f1b1458697d7ed18ee8ad8a5ce470f206e14b4d323249ce8f04d37.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "hat-image",
+      "path": "/v1/media/e4c3b9d22ec261ccbac336ba31a1d80e8deee703e53893ca196bc6ff248fa14c.png",
+      "kind": "image"
+    },
+    {
+      "id": "hat-audio",
+      "path": "/v1/media/d1c35b2e4910f8132807237c1fe635c5c78e27eaad7fd044c8dbb57a71dabfe2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "coat-image",
+      "path": "/v1/media/d5dd323925b52e091f3d7970384f4fedc17f4aa4a182cc7a4266f330052bd5c0.png",
+      "kind": "image"
+    },
+    {
+      "id": "coat-audio",
+      "path": "/v1/media/cc0ff401a9d1946e856663b6740cbd8d1d87856cdb31f52f963c393e0d0eb888.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "boots-image",
+      "path": "/v1/media/9a15d6e93d8a3f3ded11a420c78d6dcc89ed62fddb1fcba2b2ee6ffd65df3b9c.png",
+      "kind": "image"
+    },
+    {
+      "id": "boots-audio",
+      "path": "/v1/media/b54fdbf9bc1cf77a64e9bf1a5be87c3873cd8e137a05397421e34fd4870a94f4.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "umbrella-image",
+      "path": "/v1/media/8151344ebabf4e5307e4e339a7b79744aea6fd56869d13b864ea847e9a8ab432.png",
+      "kind": "image"
+    },
+    {
+      "id": "umbrella-audio",
+      "path": "/v1/media/a8afc3989b4f258a93ed560a4364e2055ad2b063d76586e89064fbdccf8b6f16.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sun-image",
+      "path": "/v1/media/d2476debed4adb2fc48e179f6ddf9a6b1a1e3f94b665003f33863b1eede69b1c.png",
+      "kind": "image"
+    },
+    {
+      "id": "sun-audio",
+      "path": "/v1/media/09d7238f2b52783781cbcb529daa513dd3e234ef57c3dbd4326be536e1a3d987.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-1-audio",
+      "path": "/v1/media/4529cc99cd7bca1b05926f3153e2be3b641bfb43f4e5edeb1096c3754681285d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-2-audio",
+      "path": "/v1/media/be454c9a543a48704e6cc04a5546424696f70d3e3fea81a4d34b9907921e26de.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-3-audio",
+      "path": "/v1/media/c3b4d5f5b293d44878a7dcb174ebcb2aa8c642e9d4889caac414c779b957caa7.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-4-audio",
+      "path": "/v1/media/07f7fb1e7cdea6c063c2031debbfc0aebc0317731d61b5063d1cd2b3c30ff02c.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-5-audio",
+      "path": "/v1/media/580da7133a91d587bb7d9a9567994e0ea8fda282664b7c4888d89094effcc340.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-6-audio",
+      "path": "/v1/media/f664426f4af3e6595e9adce1fcbee1c5eff0cd4fbcd59fbd191f2d4571d7b58d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-7-audio",
+      "path": "/v1/media/b959dbb955e87e054f6293f08820a44ce4f485ab85ddfe0b882ec75f1f357a12.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-8-audio",
+      "path": "/v1/media/98bc9a8260f224f3557cf4288441cd3f11e3391b0710b07744c8512be9adafca.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Собери фразу: «Солнечно.»",
+      "hint": "Тим-лисёнок: здесь говорится о погоде, когда светит солнце.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w2",
+          "text": "is"
+        },
+        {
+          "id": "w1",
+          "text": "it"
+        },
+        {
+          "id": "w4",
+          "text": "hat",
+          "wordId": "hat"
+        },
+        {
+          "id": "w3",
+          "text": "sunny",
+          "wordId": "sunny"
+        }
+      ],
+      "answer": [
+        "it",
+        "is",
+        "sunny"
+      ],
+      "audioId": "sentence-1-audio"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Собери фразу: «Дождливо.»",
+      "hint": "Тим-лисёнок: здесь погода с дождём.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w3",
+          "text": "rainy",
+          "wordId": "rainy"
+        },
+        {
+          "id": "w4",
+          "text": "sun",
+          "wordId": "sun"
+        },
+        {
+          "id": "w1",
+          "text": "it"
+        },
+        {
+          "id": "w2",
+          "text": "is"
+        }
+      ],
+      "answer": [
+        "it",
+        "is",
+        "rainy"
+      ],
+      "audioId": "sentence-2-audio"
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери фразу: «Холодно.»",
+      "hint": "Тим-лисёнок: здесь погода, когда хочется утеплиться.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w3",
+          "text": "cold",
+          "wordId": "cold"
+        },
+        {
+          "id": "w1",
+          "text": "it"
+        },
+        {
+          "id": "w4",
+          "text": "hot",
+          "wordId": "hot"
+        },
+        {
+          "id": "w2",
+          "text": "is"
+        }
+      ],
+      "answer": [
+        "it",
+        "is",
+        "cold"
+      ],
+      "audioId": "sentence-3-audio"
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Собери фразу: «Я ношу ботинки.»",
+      "hint": "Тим-лисёнок: эту одежду надевают на ноги.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w4",
+          "text": "umbrella",
+          "wordId": "umbrella"
+        },
+        {
+          "id": "w3",
+          "text": "boots",
+          "wordId": "boots"
+        },
+        {
+          "id": "w2",
+          "text": "wear"
+        }
+      ],
+      "answer": [
+        "i",
+        "wear",
+        "boots"
+      ],
+      "audioId": "sentence-4-audio"
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Собери фразу: «Я ношу шапку.»",
+      "hint": "Тим-лисёнок: эта вещь согревает голову.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w3",
+          "text": "a"
+        },
+        {
+          "id": "w6",
+          "text": "rainy",
+          "wordId": "rainy"
+        },
+        {
+          "id": "w2",
+          "text": "wear"
+        },
+        {
+          "id": "w5",
+          "text": "coat",
+          "wordId": "coat"
+        },
+        {
+          "id": "w4",
+          "text": "hat",
+          "wordId": "hat"
+        }
+      ],
+      "answer": [
+        "i",
+        "wear",
+        "a",
+        "hat"
+      ],
+      "audioId": "sentence-5-audio"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери фразу: «Я ношу пальто.»",
+      "hint": "Тим-лисёнок: эту тёплую одежду носят на улице.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w4",
+          "text": "coat",
+          "wordId": "coat"
+        },
+        {
+          "id": "w6",
+          "text": "under"
+        },
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w3",
+          "text": "a"
+        },
+        {
+          "id": "w5",
+          "text": "hat",
+          "wordId": "hat"
+        },
+        {
+          "id": "w2",
+          "text": "wear"
+        }
+      ],
+      "answer": [
+        "i",
+        "wear",
+        "a",
+        "coat"
+      ],
+      "audioId": "sentence-6-audio"
+    },
+    {
+      "id": "ex-7",
+      "prompt": "Собери фразу: «Зонт красный.»",
+      "hint": "Тим-лисёнок: найди вещь от дождя и её цвет.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w2",
+          "text": "umbrella",
+          "wordId": "umbrella"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w4",
+          "text": "red"
+        },
+        {
+          "id": "w3",
+          "text": "is"
+        },
+        {
+          "id": "w6",
+          "text": "sunny",
+          "wordId": "sunny"
+        },
+        {
+          "id": "w5",
+          "text": "boots",
+          "wordId": "boots"
+        }
+      ],
+      "answer": [
+        "the",
+        "umbrella",
+        "is",
+        "red"
+      ],
+      "audioId": "sentence-7-audio"
+    },
+    {
+      "id": "ex-8",
+      "prompt": "Собери фразу: «Ботинки под пальто.»",
+      "hint": "Тим-лисёнок: ботинки находятся ниже пальто.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w7",
+          "text": "umbrella",
+          "wordId": "umbrella"
+        },
+        {
+          "id": "w2",
+          "text": "boots",
+          "wordId": "boots"
+        },
+        {
+          "id": "w5",
+          "text": "the"
+        },
+        {
+          "id": "w8",
+          "text": "hot",
+          "wordId": "hot"
+        },
+        {
+          "id": "w3",
+          "text": "are"
+        },
+        {
+          "id": "w4",
+          "text": "under"
+        },
+        {
+          "id": "w6",
+          "text": "coat",
+          "wordId": "coat"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        }
+      ],
+      "answer": [
+        "the",
+        "boots",
+        "are",
+        "under",
+        "the",
+        "coat"
+      ],
+      "audioId": "sentence-8-audio"
+    }
+  ]
+}

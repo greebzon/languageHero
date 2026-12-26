@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-skolko-01",
+  "version": 1,
+  "language": "en",
+  "title": "Считаем до четырёх",
+  "presentation": {
+    "intro": "Привет! Я Тим, лисёнок. Давай посчитаем весёлые точки и скажем числа по-английски!",
+    "completionTitle": "Числа звучат отлично!",
+    "completionMessage": "У тебя получилось считать от one до four. Теперь ты умеешь замечать, сколько предметов на картинке!"
+  },
+  "texts": {
+    "en": {
+      "title": "Let's Count to Four",
+      "presentation": {
+        "intro": "Hi! I'm Tim, a little fox. Let's count the fun dots and say the numbers in English!",
+        "completionTitle": "The numbers sound great!",
+        "completionMessage": "You counted from one to four. Now you can spot how many things are in a picture!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Choose the word for the gap.",
+          "hint": "Tim says: count the dogs and put in the number."
+        },
+        "ex-2": {
+          "prompt": "Answer Tim's question.",
+          "hint": "Tim asks how many dogs there are. Find the answer with the right number."
+        },
+        "ex-3": {
+          "prompt": "Listen and choose the picture.",
+          "hint": "Tim says: the right picture has only one dog."
+        },
+        "ex-4": {
+          "prompt": "Answer Tim's question.",
+          "hint": "Tim asks how many dogs there are. Choose the answer with the number."
+        },
+        "ex-5": {
+          "prompt": "Listen and choose the picture.",
+          "hint": "Tim says: count the dogs in each picture."
+        },
+        "ex-6": {
+          "prompt": "Choose the first letter of the word.",
+          "hint": "Tim says: listen to the start of the dog's name."
+        }
+      },
+      "words": {
+        "dog": {
+          "translation": "dog"
+        },
+        "one": {
+          "translation": "one"
+        },
+        "two": {
+          "translation": "two"
+        },
+        "four": {
+          "translation": "four"
+        },
+        "three": {
+          "translation": "three"
+        }
+      }
+    },
+    "he": {
+      "title": "סופרים עד ארבע",
+      "presentation": {
+        "intro": "שלום! אני טים, שועל קטן. בואו נספור נקודות כיפיות ונגיד את המספרים באנגלית!",
+        "completionTitle": "המספרים נשמעים נהדר!",
+        "completionMessage": "הצלחתם לספור מ-one עד four. עכשיו אפשר לראות כמה דברים יש בתמונה!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "לבחור את המילה לחסר.",
+          "hint": "טים מציע: לספור את הכלבים ולהוסיף את המספר."
+        },
+        "ex-2": {
+          "prompt": "לענות לשאלה של טים.",
+          "hint": "טים שואל כמה כלבים יש. למצוא את התשובה עם המספר הנכון."
+        },
+        "ex-3": {
+          "prompt": "להקשיב ולבחור תמונה.",
+          "hint": "טים מציע: בתמונה הנכונה יש רק כלב one."
+        },
+        "ex-4": {
+          "prompt": "לענות לשאלה של טים.",
+          "hint": "טים שואל כמה כלבים יש. לבחור את התשובה עם המספר."
+        },
+        "ex-5": {
+          "prompt": "להקשיב ולבחור תמונה.",
+          "hint": "טים מציע: לספור את הכלבים בכל תמונה."
+        },
+        "ex-6": {
+          "prompt": "לבחור את האות הראשונה של המילה.",
+          "hint": "טים מציע: להקשיב להתחלה של שם הכלב."
+        }
+      },
+      "words": {
+        "dog": {
+          "translation": "כלב"
+        },
+        "one": {
+          "translation": "אחד"
+        },
+        "two": {
+          "translation": "שניים"
+        },
+        "four": {
+          "translation": "ארבעה"
+        },
+        "three": {
+          "translation": "שלושה"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "one",
+      "text": "one",
+      "spelling": "one",
+      "translation": "один",
+      "imageId": "one-image",
+      "audioId": "one-audio"
+    },
+    {
+      "id": "two",
+      "text": "two",
+      "spelling": "two",
+      "translation": "два",
+      "imageId": "two-image",
+      "audioId": "two-audio"
+    },
+    {
+      "id": "three",
+      "text": "three",
+      "spelling": "three",
+      "translation": "три",
+      "imageId": "three-image",
+      "audioId": "three-audio"
+    },
+    {
+      "id": "four",
+      "text": "four",
+      "spelling": "four",
+      "translation": "четыре",
+      "imageId": "four-image",
+      "audioId": "four-audio"
+    },
+    {
+      "id": "dog",
+      "text": "dog",
+      "spelling": "dog",
+      "translation": "собака",
+      "imageId": "dog-image",
+      "audioId": "dog-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "one-image",
+      "path": "/v1/media/f50f44e7c1d406554bd33bdb851dcf7a5e52aa09a1b8d2f54159b428493e9002.png",
+      "kind": "image"
+    },
+    {
+      "id": "one-audio",
+      "path": "/v1/media/6d32730c4430e4636fdb0ccac5f4177c0b530659afc8537a89f1af8d94ac62d9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "two-image",
+      "path": "/v1/media/bda23a07eba53690085529d8b39fc27d5ec0e7d5ebf2cecdb930aa63704e7d59.png",
+      "kind": "image"
+    },
+    {
+      "id": "two-audio",
+      "path": "/v1/media/2e297c1569848cf588ded278b0b5ff51d5e8f117403467952f3c9a20932452a9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "three-image",
+      "path": "/v1/media/2951f2a2311e53a53441b08fb0b9a5ea9b9117aa83014aae3d2dcd449fa93e72.png",
+      "kind": "image"
+    },
+    {
+      "id": "three-audio",
+      "path": "/v1/media/767a9252f4cadbfdbf0307a6fa1c371edda7af9e90611708f11126eb6916aa59.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "four-image",
+      "path": "/v1/media/ec32877b635739fcd30fd95867289b676bd42636b0cccc7a55382393e78d9136.png",
+      "kind": "image"
+    },
+    {
+      "id": "four-audio",
+      "path": "/v1/media/29fdcd742aa581f43d5549809fe3c1f880669b5efd7f262d7b26c20a3b1ab5ab.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "dog-image",
+      "path": "/v1/media/9773d3db87b6ff2a382e3c8e02ed92934f7bfe05deb31a78f9b48ae76fb1e487.png",
+      "kind": "image"
+    },
+    {
+      "id": "dog-audio",
+      "path": "/v1/media/62c59635595b86e6c4b94f023f56bc2a3dec3d93672fe8bf6c9b0948bda89fd2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-1-audio",
+      "path": "/v1/media/4fdae7a3c53cf5ef81810fc2cc4b14f99de94dacf470215df1da20850df6a616.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-1-audio",
+      "path": "/v1/media/6ee6c1292478fb0b61cb85a5e9588f8ad8f9cc5a858c18cb47d9354ab0eb639b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-2-audio",
+      "path": "/v1/media/da0d9fda434b3305fc41405ee188eaa617708fc246ec2b8c40a82df8cd551c34.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-3-audio",
+      "path": "/v1/media/7cf8eac4d43601868374983c3acd714af39df1a3d5c71c5f19f93ac201e5cffb.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-4-audio",
+      "path": "/v1/media/d2ca7c3c9eb9251b42c1208623ea6e2f31b219b1b3bdf5ba5c21389aa1d7e583.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-3-line-1-audio",
+      "path": "/v1/media/b349394d9f99a8393306b3fdc1ae1f3f4d6622ef64f433a81bf1488ee2780004.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-1-audio",
+      "path": "/v1/media/1dbc99a186f496977bc253d8c030f0920dd08e0d44dd629211cf97badf7aaba2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-1-audio",
+      "path": "/v1/media/9157f4eab292ff5e419435e483f19e3eab2a8e5a1c05d7b7fe71cd6791b1d057.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-2-audio",
+      "path": "/v1/media/d65cd900c27a5326aa2810f92ec94f31985cfa93b50896d4dde72bdedc28074e.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-3-audio",
+      "path": "/v1/media/c924817d5d1276a7181c88a4b4ca830d99b450e93424eadc5fcfd43fba992037.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-4-audio",
+      "path": "/v1/media/d76452480c6fb3efe15728a516ef95773010cb3de62c15f8c19486b8aeaa431c.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-scene-1-image",
+      "path": "/v1/media/0e644f20af43992bb55aa4eb9454eecc2b33dffd1830bc4f54bfc40533687064.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-1-scene-2-image",
+      "path": "/v1/media/72ddca159c8481061d95e61e642ae1dabe24c8736c18afd5c86076d71c4a024c.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-1-scene-3-image",
+      "path": "/v1/media/6cebd5a450c4aa09ca2d90352c9620e3193e918bf5d693374d6b9dd4960e92e0.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-5-scene-1-image",
+      "path": "/v1/media/93e58eb7340222bdb25ab50006e66618a7def159cda194a781cde52386231b61.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-5-scene-2-image",
+      "path": "/v1/media/d85c75c99f32f61496dca4b6ccae1c1345b6bd64996b183a615769c7bcb32cf6.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-5-scene-3-image",
+      "path": "/v1/media/c0e2e63a5afacc10d750822f17be78d16690ff62751383ad5c2a32ff122bddb3.png",
+      "kind": "image"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Тим советует: посчитай собак и вставь число.",
+      "type": "fill-gap",
+      "before": "I see",
+      "after": "dogs.",
+      "options": [
+        {
+          "id": "one",
+          "text": "one",
+          "wordId": "one"
+        },
+        {
+          "id": "four",
+          "text": "four",
+          "wordId": "four"
+        },
+        {
+          "id": "two",
+          "text": "two",
+          "wordId": "two"
+        },
+        {
+          "id": "three",
+          "text": "three",
+          "wordId": "three"
+        }
+      ],
+      "answerId": "four",
+      "audioId": "ex-3-line-1-audio"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Ответь Тиму на вопрос.",
+      "hint": "Тим спрашивает, сколько собак. Найди ответ с нужным числом.",
+      "type": "dialogue",
+      "question": "How many dogs?",
+      "audioId": "ex-6-line-1-audio",
+      "replies": [
+        {
+          "id": "r1",
+          "text": "Four dogs.",
+          "audioId": "ex-6-line-2-audio"
+        },
+        {
+          "id": "r2",
+          "text": "I like dogs.",
+          "audioId": "ex-6-line-3-audio"
+        },
+        {
+          "id": "r3",
+          "text": "It is a dog.",
+          "audioId": "ex-6-line-4-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "four"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Послушай и выбери картинку.",
+      "hint": "Тим советует: на нужной картинке только одна собака.",
+      "type": "scene-choice",
+      "phrase": "one dog",
+      "audioId": "ex-5-line-1-audio",
+      "options": [
+        {
+          "id": "s1",
+          "imageId": "ex-5-scene-1-image"
+        },
+        {
+          "id": "s3",
+          "imageId": "ex-5-scene-3-image"
+        },
+        {
+          "id": "s2",
+          "imageId": "ex-5-scene-2-image"
+        }
+      ],
+      "answerId": "s1",
+      "wordIds": [
+        "one",
+        "dog"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Ответь Тиму на вопрос.",
+      "hint": "Тим спрашивает, сколько собак. Выбери ответ с числом.",
+      "type": "dialogue",
+      "question": "How many dogs?",
+      "audioId": "ex-2-line-1-audio",
+      "replies": [
+        {
+          "id": "r2",
+          "text": "I like dogs.",
+          "audioId": "ex-2-line-3-audio"
+        },
+        {
+          "id": "r3",
+          "text": "It is a dog.",
+          "audioId": "ex-2-line-4-audio"
+        },
+        {
+          "id": "r1",
+          "text": "Three dogs.",
+          "audioId": "ex-2-line-2-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "three"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Послушай и выбери картинку.",
+      "hint": "Тим советует: сосчитай собак на каждой картинке.",
+      "type": "scene-choice",
+      "phrase": "two dogs",
+      "audioId": "ex-1-line-1-audio",
+      "options": [
+        {
+          "id": "s3",
+          "imageId": "ex-1-scene-3-image"
+        },
+        {
+          "id": "s1",
+          "imageId": "ex-1-scene-1-image"
+        },
+        {
+          "id": "s2",
+          "imageId": "ex-1-scene-2-image"
+        }
+      ],
+      "answerId": "s1",
+      "wordIds": [
+        "two",
+        "dog"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Выбери первую букву слова.",
+      "hint": "Тим советует: послушай начало названия собаки.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "dog"
+        },
+        {
+          "view": "audio",
+          "wordId": "dog"
+        }
+      ],
+      "as": "letter",
+      "options": [
+        {
+          "id": "l3",
+          "letter": "t"
+        },
+        {
+          "id": "l1",
+          "letter": "d"
+        },
+        {
+          "id": "l2",
+          "letter": "a"
+        }
+      ],
+      "answerId": "l1"
+    }
+  ]
+}

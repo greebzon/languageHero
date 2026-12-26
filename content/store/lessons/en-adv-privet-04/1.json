@@ -1,0 +1,672 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-privet-04",
+  "version": 1,
+  "language": "en",
+  "title": "Собери фразы",
+  "presentation": {
+    "intro": "Из знакомых слов получаются целые фразы. Давай попробуем!",
+    "completionTitle": "Фразы собраны!",
+    "completionMessage": "Теперь у тебя получается говорить целыми фразами. Тим в восторге!"
+  },
+  "texts": {
+    "en": {
+      "title": "Build Sentences",
+      "presentation": {
+        "intro": "Words you know can make whole sentences. Let's try!",
+        "completionTitle": "Sentences Built!",
+        "completionMessage": "Now you can speak in whole sentences. Tim is thrilled!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Build the sentence: “I am happy.”",
+          "hint": "Tim says: tell about a cheerful mood."
+        },
+        "ex-2": {
+          "prompt": "Build the sentence: “I am hungry.”",
+          "hint": "Tim says: say that you want something to eat."
+        },
+        "ex-3": {
+          "prompt": "Build the sentence: “My friend is sad.”",
+          "hint": "Tim says: tell about your friend's mood."
+        },
+        "ex-4": {
+          "prompt": "Build the sentence: “My family is tired.”",
+          "hint": "Tim says: tell about your family's tiredness."
+        },
+        "ex-5": {
+          "prompt": "Build the sentence: “My friend is in my house.”",
+          "hint": "Tim says: show where your friend is."
+        },
+        "ex-6": {
+          "prompt": "Build the sentence: “A smile is on my face.”",
+          "hint": "Tim says: tell where you can see a smile."
+        },
+        "ex-7": {
+          "prompt": "Build the sentence: “My happy friend can smile.”",
+          "hint": "Tim says: your friend is in a good mood and can smile."
+        },
+        "ex-8": {
+          "prompt": "Build the sentence: “My family is happy.”",
+          "hint": "Tim says: tell about a cheerful family."
+        }
+      },
+      "words": {
+        "sad": {
+          "translation": "sad"
+        },
+        "happy": {
+          "translation": "happy, cheerful"
+        },
+        "smile": {
+          "translation": "smile"
+        },
+        "tired": {
+          "translation": "tired"
+        },
+        "family": {
+          "translation": "family"
+        },
+        "friend": {
+          "translation": "friend"
+        },
+        "hungry": {
+          "translation": "hungry"
+        }
+      }
+    },
+    "he": {
+      "title": "בונים משפטים",
+      "presentation": {
+        "intro": "ממילים מוכרות אפשר לבנות משפטים שלמים. בואו ננסה!",
+        "completionTitle": "המשפטים מוכנים!",
+        "completionMessage": "עכשיו אפשר לדבר במשפטים שלמים. טים מתלהב!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "לבנות את המשפט: “I am happy.”",
+          "hint": "טים אומר: לספר על מצב רוח שמח."
+        },
+        "ex-2": {
+          "prompt": "לבנות את המשפט: “I am hungry.”",
+          "hint": "טים אומר: לומר שרוצים לאכול."
+        },
+        "ex-3": {
+          "prompt": "לבנות את המשפט: “My friend is sad.”",
+          "hint": "טים אומר: לספר על מצב הרוח של חבר."
+        },
+        "ex-4": {
+          "prompt": "לבנות את המשפט: “My family is tired.”",
+          "hint": "טים אומר: לספר על העייפות של המשפחה."
+        },
+        "ex-5": {
+          "prompt": "לבנות את המשפט: “My friend is in my house.”",
+          "hint": "טים אומר: להראות איפה החבר נמצא."
+        },
+        "ex-6": {
+          "prompt": "לבנות את המשפט: “A smile is on my face.”",
+          "hint": "טים אומר: לספר איפה רואים חיוך."
+        },
+        "ex-7": {
+          "prompt": "לבנות את המשפט: “My happy friend can smile.”",
+          "hint": "טים אומר: לחבר יש מצב רוח טוב והוא יודע לחייך."
+        },
+        "ex-8": {
+          "prompt": "לבנות את המשפט: “My family is happy.”",
+          "hint": "טים אומר: לספר על משפחה שמחה."
+        }
+      },
+      "words": {
+        "sad": {
+          "translation": "עצוב"
+        },
+        "happy": {
+          "translation": "שמח, עליז"
+        },
+        "smile": {
+          "translation": "חיוך"
+        },
+        "tired": {
+          "translation": "עייף"
+        },
+        "family": {
+          "translation": "משפחה"
+        },
+        "friend": {
+          "translation": "חבר"
+        },
+        "hungry": {
+          "translation": "רעב"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "happy",
+      "text": "happy",
+      "spelling": "happy",
+      "translation": "счастливый, радостный",
+      "imageId": "happy-image",
+      "audioId": "happy-audio"
+    },
+    {
+      "id": "sad",
+      "text": "sad",
+      "spelling": "sad",
+      "translation": "грустный",
+      "imageId": "sad-image",
+      "audioId": "sad-audio"
+    },
+    {
+      "id": "tired",
+      "text": "tired",
+      "spelling": "tired",
+      "translation": "уставший",
+      "imageId": "tired-image",
+      "audioId": "tired-audio"
+    },
+    {
+      "id": "hungry",
+      "text": "hungry",
+      "spelling": "hungry",
+      "translation": "голодный",
+      "imageId": "hungry-image",
+      "audioId": "hungry-audio"
+    },
+    {
+      "id": "friend",
+      "text": "friend",
+      "spelling": "friend",
+      "translation": "друг",
+      "imageId": "friend-image",
+      "audioId": "friend-audio"
+    },
+    {
+      "id": "smile",
+      "text": "smile",
+      "spelling": "smile",
+      "translation": "улыбка",
+      "imageId": "smile-image",
+      "audioId": "smile-audio"
+    },
+    {
+      "id": "family",
+      "text": "family",
+      "spelling": "family",
+      "translation": "семья",
+      "imageId": "family-image",
+      "audioId": "family-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "happy-image",
+      "path": "/v1/media/bf5abe85e4f344f0558cf1fb31f9cdcce72fb3a67fe09eef4e6458c161041c25.png",
+      "kind": "image"
+    },
+    {
+      "id": "happy-audio",
+      "path": "/v1/media/e51947147e8129cf8f0845ec8f33ee971e4fa6ee55533b3e83c318a2b4790f97.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sad-image",
+      "path": "/v1/media/a4cbd96bdbdb4fdb87b576441ba71f20dc5cfc1106b5119329a5176135cdce2b.png",
+      "kind": "image"
+    },
+    {
+      "id": "sad-audio",
+      "path": "/v1/media/569a18c9d04fd49fb95155ff8e0ab2999ad739bf25b67b96ce27447ad121ab1a.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "tired-image",
+      "path": "/v1/media/5d1292cbc154de3461361d7e5c2112e21f74ddc145666cdb0ea480d4561f225a.png",
+      "kind": "image"
+    },
+    {
+      "id": "tired-audio",
+      "path": "/v1/media/d4b2088d84b44c456ed0ec872041fa6261663382dd559c80d6f45111246dcd91.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "hungry-image",
+      "path": "/v1/media/d13b50532dab536eb3ae935093bbc0c5c060e9a45e73e7ac3127a085093b5cef.png",
+      "kind": "image"
+    },
+    {
+      "id": "hungry-audio",
+      "path": "/v1/media/96e07bb4a43ee20e898dd8fd9e2f7f88c05b2c3263d7c777348b5871d055606c.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "friend-image",
+      "path": "/v1/media/f045cd24851603b945ee514b4e831a0926488c90f1eaff99e4cfd39772c395fe.png",
+      "kind": "image"
+    },
+    {
+      "id": "friend-audio",
+      "path": "/v1/media/4c01790b68f91335d2bc47443cc31d5477b5940a70614215cef1d12f330014c6.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "smile-image",
+      "path": "/v1/media/67410ce9bb09e5ee9a8b04b55cca6a6ab32310f8c693bc41865d472bcff988d6.png",
+      "kind": "image"
+    },
+    {
+      "id": "smile-audio",
+      "path": "/v1/media/efcc9f5617d7e871510bb80fe0a23e5874f2b476e2ddb137689fcd3f0956e0cc.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "family-image",
+      "path": "/v1/media/a48c30b794994123a90e59a4ee69019efbbce89a245b8afcbdf5b03f184e2662.png",
+      "kind": "image"
+    },
+    {
+      "id": "family-audio",
+      "path": "/v1/media/8a6424d74ec773a5fed22497f3330c0cb23b41dcac888d8b264613b9ecbb3479.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-1-audio",
+      "path": "/v1/media/2aaf9090ea0e9508c9feb014d2261125811a75d63f2c35cf4657eb3def35506b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-2-audio",
+      "path": "/v1/media/ce9df4a6e978f1a6d659509289e160eca1fdcd514f23da44733684d5728d0c85.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-3-audio",
+      "path": "/v1/media/faa1c13c79ffd3783648fc5d5c2d5957199b91b81a7423fec81271eae7062c21.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-4-audio",
+      "path": "/v1/media/3ee70de9c81d30e0fac0e58b53ae6d3bfde18fa55892af030f0c3c22fdc5d8af.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-5-audio",
+      "path": "/v1/media/8766232d85359d4faba9ed4082ecbf22069a7297aad2611e2aa262a8a2216cec.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-6-audio",
+      "path": "/v1/media/8d6fd085747be06fae284d6116e07f0dcfc1f3b0c35f9b1bd60f7696ef9e6a6b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-7-audio",
+      "path": "/v1/media/3d955085d878300f9a47b58e2ea3141574ed5b6e38cfdbf0b7016eab3c8006fc.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-8-audio",
+      "path": "/v1/media/9067ebb61dfa543ba62e48ee7103f1386fea8db4a44c3548daeb64ff0134ffd0.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Собери фразу: «Мне радостно.»",
+      "hint": "Тим говорит: расскажи о радостном настроении.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w2",
+          "text": "am"
+        },
+        {
+          "id": "w4",
+          "text": "sad",
+          "wordId": "sad"
+        },
+        {
+          "id": "w3",
+          "text": "happy",
+          "wordId": "happy"
+        }
+      ],
+      "answer": [
+        "i",
+        "am",
+        "happy"
+      ],
+      "audioId": "sentence-1-audio"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Собери фразу: «Мне хочется есть.»",
+      "hint": "Тим говорит: скажи, что хочется поесть.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w3",
+          "text": "hungry",
+          "wordId": "hungry"
+        },
+        {
+          "id": "w4",
+          "text": "tired",
+          "wordId": "tired"
+        },
+        {
+          "id": "w2",
+          "text": "am"
+        }
+      ],
+      "answer": [
+        "i",
+        "am",
+        "hungry"
+      ],
+      "audioId": "sentence-2-audio"
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери фразу: «Моему другу грустно.»",
+      "hint": "Тим говорит: расскажи о настроении друга.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w2",
+          "text": "friend",
+          "wordId": "friend"
+        },
+        {
+          "id": "w3",
+          "text": "is"
+        },
+        {
+          "id": "w1",
+          "text": "my"
+        },
+        {
+          "id": "w5",
+          "text": "happy",
+          "wordId": "happy"
+        },
+        {
+          "id": "w4",
+          "text": "sad",
+          "wordId": "sad"
+        }
+      ],
+      "answer": [
+        "my",
+        "friend",
+        "is",
+        "sad"
+      ],
+      "audioId": "sentence-3-audio"
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Собери фразу: «Моя семья чувствует усталость.»",
+      "hint": "Тим говорит: расскажи об усталости семьи.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w3",
+          "text": "is"
+        },
+        {
+          "id": "w2",
+          "text": "family",
+          "wordId": "family"
+        },
+        {
+          "id": "w4",
+          "text": "tired",
+          "wordId": "tired"
+        },
+        {
+          "id": "w1",
+          "text": "my"
+        },
+        {
+          "id": "w5",
+          "text": "hungry",
+          "wordId": "hungry"
+        }
+      ],
+      "answer": [
+        "my",
+        "family",
+        "is",
+        "tired"
+      ],
+      "audioId": "sentence-4-audio"
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Собери фразу: «Мой друг в моём доме.»",
+      "hint": "Тим говорит: покажи, где находится друг.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w6",
+          "text": "house"
+        },
+        {
+          "id": "w7",
+          "text": "family",
+          "wordId": "family"
+        },
+        {
+          "id": "w3",
+          "text": "is"
+        },
+        {
+          "id": "w1",
+          "text": "my"
+        },
+        {
+          "id": "w5",
+          "text": "my"
+        },
+        {
+          "id": "w4",
+          "text": "in"
+        },
+        {
+          "id": "w8",
+          "text": "on"
+        },
+        {
+          "id": "w2",
+          "text": "friend",
+          "wordId": "friend"
+        }
+      ],
+      "answer": [
+        "my",
+        "friend",
+        "is",
+        "in",
+        "my",
+        "house"
+      ],
+      "audioId": "sentence-5-audio"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери фразу: «Улыбка на моём лице.»",
+      "hint": "Тим говорит: расскажи, где видна улыбка.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w7",
+          "text": "sad",
+          "wordId": "sad"
+        },
+        {
+          "id": "w3",
+          "text": "is"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w8",
+          "text": "house"
+        },
+        {
+          "id": "w2",
+          "text": "smile",
+          "wordId": "smile"
+        },
+        {
+          "id": "w6",
+          "text": "face"
+        },
+        {
+          "id": "w4",
+          "text": "on"
+        },
+        {
+          "id": "w5",
+          "text": "my"
+        }
+      ],
+      "answer": [
+        "the",
+        "smile",
+        "is",
+        "on",
+        "my",
+        "face"
+      ],
+      "audioId": "sentence-6-audio"
+    },
+    {
+      "id": "ex-7",
+      "prompt": "Собери фразу: «Мой радостный друг умеет улыбаться.»",
+      "hint": "Тим говорит: у друга хорошее настроение и он умеет улыбаться.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w5",
+          "text": "smile",
+          "wordId": "smile"
+        },
+        {
+          "id": "w7",
+          "text": "in"
+        },
+        {
+          "id": "w6",
+          "text": "tired",
+          "wordId": "tired"
+        },
+        {
+          "id": "w1",
+          "text": "my"
+        },
+        {
+          "id": "w3",
+          "text": "friend",
+          "wordId": "friend"
+        },
+        {
+          "id": "w4",
+          "text": "can"
+        },
+        {
+          "id": "w2",
+          "text": "happy",
+          "wordId": "happy"
+        }
+      ],
+      "answer": [
+        "my",
+        "happy",
+        "friend",
+        "can",
+        "smile"
+      ],
+      "audioId": "sentence-7-audio"
+    },
+    {
+      "id": "ex-8",
+      "prompt": "Собери фразу: «Моя семья счастлива.»",
+      "hint": "Тим говорит: расскажи о радостной семье.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w2",
+          "text": "family",
+          "wordId": "family"
+        },
+        {
+          "id": "w4",
+          "text": "happy",
+          "wordId": "happy"
+        },
+        {
+          "id": "w3",
+          "text": "is"
+        },
+        {
+          "id": "w1",
+          "text": "my"
+        },
+        {
+          "id": "w6",
+          "text": "face"
+        },
+        {
+          "id": "w5",
+          "text": "friend",
+          "wordId": "friend"
+        }
+      ],
+      "answer": [
+        "my",
+        "family",
+        "is",
+        "happy"
+      ],
+      "audioId": "sentence-8-audio"
+    }
+  ]
+}

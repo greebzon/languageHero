@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 2,
+  "id": "he-kosmos-planety-i-zvezdy-w6bi-02",
+  "version": 1,
+  "language": "he",
+  "title": "Экипаж в космосе",
+  "presentation": {
+    "intro": "Тим говорит: «Соберём дружный экипаж и проверим, всё ли готово к полёту!»",
+    "completionTitle": "Экипаж готов!",
+    "completionMessage": "Здорово! Теперь ты знаешь, кто летит в космос и что нужно взять с собой."
+  },
+  "texts": {
+    "en": {
+      "title": "Space Crew",
+      "presentation": {
+        "intro": "Tim says: “Let’s make a friendly crew and check if everything is ready for the flight!”",
+        "completionTitle": "The Crew Is Ready!",
+        "completionMessage": "Great! Now you know who flies into space and what to take along."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim says: this is a person in a special suit for flying into space."
+        },
+        "ex-2": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim says: one hero came from far away, and one thing helps you look at stars."
+        },
+        "ex-3": {
+          "prompt": "Build the word from the letters.",
+          "hint": "Tim says: the crew flies among the stars in this big vehicle."
+        },
+        "ex-4": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim says: this protects an astronaut’s head."
+        },
+        "ex-5": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim says: find our blue home in space and the person in a space suit."
+        },
+        "ex-6": {
+          "prompt": "Build the word from the letters.",
+          "hint": "Tim says: this tool helps you look at faraway stars."
+        }
+      },
+      "words": {
+        "alien": {
+          "translation": "alien"
+        },
+        "earth": {
+          "translation": "Earth"
+        },
+        "helmet": {
+          "translation": "helmet"
+        },
+        "astronaut": {
+          "translation": "astronaut"
+        },
+        "spaceship": {
+          "translation": "spaceship"
+        },
+        "telescope": {
+          "translation": "telescope"
+        }
+      }
+    },
+    "he": {
+      "title": "צוות בחלל",
+      "presentation": {
+        "intro": "טים אומר: \"בואו נרכיב צוות חברי ונבדוק אם הכל מוכן לטיסה!\"",
+        "completionTitle": "הצוות מוכן!",
+        "completionMessage": "נהדר! עכשיו יודעים מי טס לחלל ומה צריך לקחת."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב ולבחור את התמונה הנכונה.",
+          "hint": "טים אומר: זה אדם בחליפה מיוחדת לטיסה בחלל."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים אומר: גיבור אחד הגיע מרחוק, וחפץ אחד עוזר לראות כוכבים."
+        },
+        "ex-3": {
+          "prompt": "לבנות את המילה מהאותיות.",
+          "hint": "טים אומר: הצוות טס בין הכוכבים בכלי התחבורה הגדול הזה."
+        },
+        "ex-4": {
+          "prompt": "להקשיב ולבחור את התמונה הנכונה.",
+          "hint": "טים אומר: זו הגנה לראש של אסטרונאוט."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים אומר: למצוא את הבית הכחול שלנו בחלל ואת האדם בחליפת חלל."
+        },
+        "ex-6": {
+          "prompt": "לבנות את המילה מהאותיות.",
+          "hint": "טים אומר: נוח להסתכל דרך המכשיר הזה על כוכבים רחוקים."
+        }
+      },
+      "words": {
+        "alien": {
+          "translation": "חייזר"
+        },
+        "earth": {
+          "translation": "כדור הארץ"
+        },
+        "helmet": {
+          "translation": "קסדה"
+        },
+        "astronaut": {
+          "translation": "אסטרונאוט"
+        },
+        "spaceship": {
+          "translation": "חללית"
+        },
+        "telescope": {
+          "translation": "טלסקופ"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "spaceship",
+      "text": "חללית",
+      "spelling": "חללית",
+      "translation": "космический корабль",
+      "imageId": "spaceship-image",
+      "audioId": "spaceship-audio"
+    },
+    {
+      "id": "astronaut",
+      "text": "אסטרונאוט",
+      "spelling": "אסטרונאוט",
+      "translation": "астронавт",
+      "imageId": "astronaut-image",
+      "audioId": "astronaut-audio"
+    },
+    {
+      "id": "alien",
+      "text": "חייזר",
+      "spelling": "חייזר",
+      "translation": "инопланетянин",
+      "imageId": "alien-image",
+      "audioId": "alien-audio"
+    },
+    {
+      "id": "telescope",
+      "text": "טלסקופ",
+      "spelling": "טלסקופ",
+      "translation": "телескоп",
+      "imageId": "telescope-image",
+      "audioId": "telescope-audio"
+    },
+    {
+      "id": "helmet",
+      "text": "קסדה",
+      "spelling": "קסדה",
+      "translation": "шлем",
+      "imageId": "helmet-image",
+      "audioId": "helmet-audio"
+    },
+    {
+      "id": "earth",
+      "text": "כדור הארץ",
+      "spelling": "כדורהארץ",
+      "translation": "Земля",
+      "imageId": "earth-image",
+      "audioId": "earth-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "spaceship-image",
+      "path": "/v1/media/1e3e2020c4da240a02dfbdf21b6ca2257c4619deb50b14e03d1aa74541c2a3a7.png",
+      "kind": "image"
+    },
+    {
+      "id": "spaceship-audio",
+      "path": "/v1/media/b2f53b399bc454572847bdbc60d4e480951304cc22bc699936e704337487a9e5.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "astronaut-image",
+      "path": "/v1/media/c6ada9104995b0310037c311d31004b5fd362b8f9ccee892b2560860c0bedc34.png",
+      "kind": "image"
+    },
+    {
+      "id": "astronaut-audio",
+      "path": "/v1/media/331424e3fc5e039dfec217e2cf2c9f5d1a10a3be8b245826d9faece8c9d70d82.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "alien-image",
+      "path": "/v1/media/6957d243b50ef1c20331760baaa704f04fc0676fd591b62e10be6b85b5745f98.png",
+      "kind": "image"
+    },
+    {
+      "id": "alien-audio",
+      "path": "/v1/media/d672b51114918014d4e16335cc49028d5edb36a788a416ee84d2d69d844c45ef.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "telescope-image",
+      "path": "/v1/media/7e36b276102d64094ecd43f9f1cf5b195cc54d58e9d014a68fbbfccf12613b8e.png",
+      "kind": "image"
+    },
+    {
+      "id": "telescope-audio",
+      "path": "/v1/media/b9c0891410ee7893f87a4cadc0a4004b3a8eaba89ef2a778b9afafb5154b7770.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "helmet-image",
+      "path": "/v1/media/ee9400216d1a4432838994a28c51c6dd72bde6530513002f2f189e33eb4c053e.png",
+      "kind": "image"
+    },
+    {
+      "id": "helmet-audio",
+      "path": "/v1/media/5a96d91e757b9e355e0a55cf82d39f6014ef6d044afb5b828f83711f5f8310bf.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "earth-image",
+      "path": "/v1/media/ed1a44c717151cce84ac243a0c4174dc98f2503e9a50d597958020a857fb75f2.png",
+      "kind": "image"
+    },
+    {
+      "id": "earth-audio",
+      "path": "/v1/media/5c9c9a70457b4065c80650b78d5f36750434ae74957f59e4fa76e0e9fb6b3ef2.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай и выбери правильную картинку.",
+      "hint": "Тим говорит: это человек в специальном костюме для полёта в космос.",
+      "type": "listen-and-select",
+      "wordId": "astronaut",
+      "choices": [
+        "helmet",
+        "alien",
+        "astronaut"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим говорит: один герой прилетел издалека, а предмет помогает смотреть на звёзды.",
+      "type": "match-pairs",
+      "wordIds": [
+        "alien",
+        "telescope"
+      ],
+      "imageOrder": [
+        "telescope",
+        "alien"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим говорит: на таком большом транспорте команда летит среди звёзд.",
+      "type": "build-word",
+      "wordId": "spaceship",
+      "tiles": [
+        {
+          "id": "t2",
+          "letter": "ל"
+        },
+        {
+          "id": "t5",
+          "letter": "ת"
+        },
+        {
+          "id": "t4",
+          "letter": "י"
+        },
+        {
+          "id": "t1",
+          "letter": "ח"
+        },
+        {
+          "id": "t3",
+          "letter": "ל"
+        },
+        {
+          "id": "t7",
+          "letter": "מ"
+        },
+        {
+          "id": "t6",
+          "letter": "ב"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай и выбери правильную картинку.",
+      "hint": "Тим говорит: это защита для головы космонавта.",
+      "type": "listen-and-select",
+      "wordId": "helmet",
+      "choices": [
+        "earth",
+        "telescope",
+        "helmet"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим говорит: найди наш голубой дом в космосе и человека в скафандре.",
+      "type": "match-pairs",
+      "wordIds": [
+        "earth",
+        "astronaut"
+      ],
+      "imageOrder": [
+        "astronaut",
+        "earth"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим говорит: через этот прибор удобно разглядывать далёкие звёзды.",
+      "type": "build-word",
+      "wordId": "telescope",
+      "tiles": [
+        {
+          "id": "t3",
+          "letter": "ס"
+        },
+        {
+          "id": "t1",
+          "letter": "ט"
+        },
+        {
+          "id": "t5",
+          "letter": "ו"
+        },
+        {
+          "id": "t7",
+          "letter": "ג"
+        },
+        {
+          "id": "t8",
+          "letter": "ר"
+        },
+        {
+          "id": "t4",
+          "letter": "ק"
+        },
+        {
+          "id": "t2",
+          "letter": "ל"
+        },
+        {
+          "id": "t6",
+          "letter": "פ"
+        }
+      ]
+    }
+  ]
+}

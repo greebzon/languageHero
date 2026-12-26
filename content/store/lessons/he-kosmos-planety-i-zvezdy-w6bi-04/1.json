@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "id": "he-kosmos-planety-i-zvezdy-w6bi-04",
+  "version": 1,
+  "language": "he",
+  "title": "Цвет и свет космоса",
+  "presentation": {
+    "intro": "Тим говорит: «Добавим в космос цвет, свет и волшебный луч!»",
+    "completionTitle": "Космический художник!",
+    "completionMessage": "Прекрасно! Ты повторяешь слова о космосе, цвете и свете. Продолжай исследовать иврит!"
+  },
+  "texts": {
+    "en": {
+      "title": "Color and Light in Space",
+      "presentation": {
+        "intro": "Tim says: “Let’s add color, light, and a magic ray to space!”",
+        "completionTitle": "Space Artist!",
+        "completionMessage": "Wonderful! You are repeating words about space, color, and light. Keep exploring Hebrew!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim the fox: Look for a visitor from another planet."
+        },
+        "ex-2": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim the fox: One is a color like a space cloud, and the other word is about strong light."
+        },
+        "ex-3": {
+          "prompt": "Build the word from the letters.",
+          "hint": "Tim the fox: It is the huge place around our planet."
+        },
+        "ex-4": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim the fox: Look for something that shines very brightly."
+        },
+        "ex-5": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim the fox: Find our planet and a thin ray of light."
+        },
+        "ex-6": {
+          "prompt": "Build the word from the letters.",
+          "hint": "Tim the fox: It is a color that faraway space clouds can be."
+        }
+      },
+      "words": {
+        "alien": {
+          "translation": "alien"
+        },
+        "earth": {
+          "translation": "Earth"
+        },
+        "laser": {
+          "translation": "laser"
+        },
+        "space": {
+          "translation": "space"
+        },
+        "bright": {
+          "translation": "bright"
+        },
+        "purple": {
+          "translation": "purple"
+        }
+      }
+    },
+    "he": {
+      "title": "צבע ואור בחלל",
+      "presentation": {
+        "intro": "טים אומר: \"נוסיף לחלל צבע, אור וקרן קסומה!\"",
+        "completionTitle": "אמן חלל!",
+        "completionMessage": "נהדר! חזרנו על מילים על חלל, צבע ואור. בואו נמשיך לחקור עברית!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב ולבחור את התמונה הנכונה.",
+          "hint": "טים השועל: לחפש אורח מכוכב אחר."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים השועל: מילה אחת היא צבע כמו ענן בחלל, והמילה השנייה היא על אור חזק."
+        },
+        "ex-3": {
+          "prompt": "לבנות את המילה מהאותיות.",
+          "hint": "טים השועל: זה המקום הגדול סביב כדור הארץ שלנו."
+        },
+        "ex-4": {
+          "prompt": "להקשיב ולבחור את התמונה הנכונה.",
+          "hint": "טים השועל: לחפש משהו שמאיר מאוד."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים השועל: למצוא את הכוכב שלנו וקרן אור דקה."
+        },
+        "ex-6": {
+          "prompt": "לבנות את המילה מהאותיות.",
+          "hint": "טים השועל: זה צבע שיכול להיות לערפילי חלל רחוקים."
+        }
+      },
+      "words": {
+        "alien": {
+          "translation": "חייזר"
+        },
+        "earth": {
+          "translation": "כדור הארץ"
+        },
+        "laser": {
+          "translation": "לייזר"
+        },
+        "space": {
+          "translation": "חלל"
+        },
+        "bright": {
+          "translation": "בהיר"
+        },
+        "purple": {
+          "translation": "סגול"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "space",
+      "text": "החלל",
+      "spelling": "חלל",
+      "translation": "космос",
+      "imageId": "space-image",
+      "audioId": "space-audio"
+    },
+    {
+      "id": "bright",
+      "text": "בהיר",
+      "spelling": "בהיר",
+      "translation": "яркий",
+      "imageId": "bright-image",
+      "audioId": "bright-audio"
+    },
+    {
+      "id": "alien",
+      "text": "חייזר",
+      "spelling": "חייזר",
+      "translation": "инопланетянин",
+      "imageId": "alien-image",
+      "audioId": "alien-audio"
+    },
+    {
+      "id": "earth",
+      "text": "כדור הארץ",
+      "spelling": "כדורהארץ",
+      "translation": "Земля",
+      "imageId": "earth-image",
+      "audioId": "earth-audio"
+    },
+    {
+      "id": "purple",
+      "text": "סגול",
+      "spelling": "סגול",
+      "translation": "фиолетовый",
+      "imageId": "purple-image",
+      "audioId": "purple-audio"
+    },
+    {
+      "id": "laser",
+      "text": "לייזר",
+      "spelling": "לייזר",
+      "translation": "лазер",
+      "imageId": "laser-image",
+      "audioId": "laser-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "space-image",
+      "path": "/v1/media/b8af898843bf75db38ee740809f61366643faa35146708f8a1a8e35f4a3fd3d1.png",
+      "kind": "image"
+    },
+    {
+      "id": "space-audio",
+      "path": "/v1/media/fa780425d65d53a41403d111774f678e79dc114d383c943c003ed5f3548a6453.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "bright-image",
+      "path": "/v1/media/30a24ec31021352712e93e262d917210b47460726bfc004e15ab48e084f6bc18.png",
+      "kind": "image"
+    },
+    {
+      "id": "bright-audio",
+      "path": "/v1/media/306137d11a6d63b2f477c44d37f427830db8e4135922e05fa52cd65f87f5ab65.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "alien-image",
+      "path": "/v1/media/6957d243b50ef1c20331760baaa704f04fc0676fd591b62e10be6b85b5745f98.png",
+      "kind": "image"
+    },
+    {
+      "id": "alien-audio",
+      "path": "/v1/media/d672b51114918014d4e16335cc49028d5edb36a788a416ee84d2d69d844c45ef.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "earth-image",
+      "path": "/v1/media/ed1a44c717151cce84ac243a0c4174dc98f2503e9a50d597958020a857fb75f2.png",
+      "kind": "image"
+    },
+    {
+      "id": "earth-audio",
+      "path": "/v1/media/5c9c9a70457b4065c80650b78d5f36750434ae74957f59e4fa76e0e9fb6b3ef2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "purple-image",
+      "path": "/v1/media/d2ea46d82384a602549434c65d6327fc71404a2e7616a46600cbacfd9242b293.png",
+      "kind": "image"
+    },
+    {
+      "id": "purple-audio",
+      "path": "/v1/media/7d2652ae80cd557f715179f582885becd735c033b650d4b9706d90679d99cff3.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "laser-image",
+      "path": "/v1/media/0607f88c1fccc83859fe8eb8cd38f22286e02dac030290ddb7b8033ad07c9a50.png",
+      "kind": "image"
+    },
+    {
+      "id": "laser-audio",
+      "path": "/v1/media/68dac18a0e5060a0fab3951127f30e4b64eaeb4f99399423172536194bfc6e21.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай и выбери правильную картинку.",
+      "hint": "Тим-лисёнок: ищи гостя с другой планеты.",
+      "type": "listen-and-select",
+      "wordId": "alien",
+      "choices": [
+        "laser",
+        "earth",
+        "alien"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим-лисёнок: один цвет как космическое облако, а другое слово — про сильный свет.",
+      "type": "match-pairs",
+      "wordIds": [
+        "purple",
+        "bright"
+      ],
+      "imageOrder": [
+        "purple",
+        "bright"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим-лисёнок: это огромное место вокруг нашей планеты.",
+      "type": "build-word",
+      "wordId": "space",
+      "tiles": [
+        {
+          "id": "t1",
+          "letter": "ח"
+        },
+        {
+          "id": "t4",
+          "letter": "א"
+        },
+        {
+          "id": "t3",
+          "letter": "ל"
+        },
+        {
+          "id": "t5",
+          "letter": "ב"
+        },
+        {
+          "id": "t2",
+          "letter": "ל"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай и выбери правильную картинку.",
+      "hint": "Тим-лисёнок: ищи то, что светит очень сильно.",
+      "type": "listen-and-select",
+      "wordId": "bright",
+      "choices": [
+        "laser",
+        "earth",
+        "bright",
+        "purple"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим-лисёнок: найди нашу планету и тонкий луч света.",
+      "type": "match-pairs",
+      "wordIds": [
+        "earth",
+        "laser"
+      ],
+      "imageOrder": [
+        "earth",
+        "laser"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим-лисёнок: это цвет, который бывает у далёких туманностей.",
+      "type": "build-word",
+      "wordId": "purple",
+      "tiles": [
+        {
+          "id": "t4",
+          "letter": "ל"
+        },
+        {
+          "id": "t5",
+          "letter": "א"
+        },
+        {
+          "id": "t2",
+          "letter": "ג"
+        },
+        {
+          "id": "t1",
+          "letter": "ס"
+        },
+        {
+          "id": "t3",
+          "letter": "ו"
+        },
+        {
+          "id": "t6",
+          "letter": "ב"
+        }
+      ]
+    }
+  ]
+}

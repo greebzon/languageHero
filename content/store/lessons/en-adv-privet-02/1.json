@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-privet-02",
+  "version": 1,
+  "language": "en",
+  "title": "Какое у тебя настроение?",
+  "presentation": {
+    "intro": "Тим-лисёнок говорит: «Лица подскажут, кто happy, а кто sad. Давай найдём ответы!»",
+    "completionTitle": "Настроения найдены!",
+    "completionMessage": "У тебя получилось! Ты умеешь спросить: “How are you?” и ответить: “I am happy” или “I am sad”."
+  },
+  "texts": {
+    "en": {
+      "title": "How do you feel?",
+      "presentation": {
+        "intro": "Tim the fox says: “Faces can show who is happy and who is sad. Let’s find the answers!”",
+        "completionTitle": "Feelings found!",
+        "completionMessage": "You did it! You can ask: “How are you?” and answer: “I am happy” or “I am sad”."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Find the picture for the word you hear."
+        },
+        "ex-2": {
+          "prompt": "Answer Tim’s question.",
+          "hint": "Tim wants to know how you feel now."
+        },
+        "ex-3": {
+          "prompt": "Choose a word for the gap.",
+          "hint": "The sentence is about feeling sad."
+        },
+        "ex-4": {
+          "prompt": "Answer Tim’s question.",
+          "hint": "Tim is asking about your feelings again."
+        },
+        "ex-5": {
+          "prompt": "Look at the picture and choose the word.",
+          "hint": "This word means someone you know and like."
+        },
+        "ex-6": {
+          "prompt": "Choose the first letter of the word.",
+          "hint": "Listen to the word and remember which letter it starts with."
+        }
+      },
+      "words": {
+        "sad": {
+          "translation": "sad"
+        },
+        "happy": {
+          "translation": "happy, joyful"
+        },
+        "smile": {
+          "translation": "smile"
+        },
+        "friend": {
+          "translation": "friend"
+        }
+      }
+    },
+    "he": {
+      "title": "איך מרגישים?",
+      "presentation": {
+        "intro": "טים השועל אומר: \"הפנים יגלו מי happy ומי sad. בואו נמצא את התשובות!\"",
+        "completionTitle": "הרגשות נמצאו!",
+        "completionMessage": "הצלחת! אפשר לשאול: “How are you?” ולענות: “I am happy” או “I am sad”."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב ולבחור את התמונה הנכונה.",
+          "hint": "למצוא את התמונה של המילה ששומעים."
+        },
+        "ex-2": {
+          "prompt": "לענות על השאלה של טים.",
+          "hint": "טים רוצה לדעת איך מרגישים עכשיו."
+        },
+        "ex-3": {
+          "prompt": "לבחור מילה למקום הריק.",
+          "hint": "במשפט מדברים על הרגשה עצובה."
+        },
+        "ex-4": {
+          "prompt": "לענות על השאלה של טים.",
+          "hint": "טים שוב שואל איך מרגישים."
+        },
+        "ex-5": {
+          "prompt": "להסתכל בתמונה ולבחור את המילה.",
+          "hint": "המילה הזאת מתארת חבר."
+        },
+        "ex-6": {
+          "prompt": "לבחור את האות הראשונה של המילה.",
+          "hint": "להקשיב למילה ולהיזכר באיזו אות היא מתחילה."
+        }
+      },
+      "words": {
+        "sad": {
+          "translation": "עצוב"
+        },
+        "happy": {
+          "translation": "שמח, עליז"
+        },
+        "smile": {
+          "translation": "חיוך"
+        },
+        "friend": {
+          "translation": "חבר"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "happy",
+      "text": "happy",
+      "spelling": "happy",
+      "translation": "счастливый, радостный",
+      "imageId": "happy-image",
+      "audioId": "happy-audio"
+    },
+    {
+      "id": "sad",
+      "text": "sad",
+      "spelling": "sad",
+      "translation": "грустный",
+      "imageId": "sad-image",
+      "audioId": "sad-audio"
+    },
+    {
+      "id": "friend",
+      "text": "friend",
+      "spelling": "friend",
+      "translation": "друг",
+      "imageId": "friend-image",
+      "audioId": "friend-audio"
+    },
+    {
+      "id": "smile",
+      "text": "smile",
+      "spelling": "smile",
+      "translation": "улыбка",
+      "imageId": "smile-image",
+      "audioId": "smile-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "happy-image",
+      "path": "/v1/media/bf5abe85e4f344f0558cf1fb31f9cdcce72fb3a67fe09eef4e6458c161041c25.png",
+      "kind": "image"
+    },
+    {
+      "id": "happy-audio",
+      "path": "/v1/media/e51947147e8129cf8f0845ec8f33ee971e4fa6ee55533b3e83c318a2b4790f97.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sad-image",
+      "path": "/v1/media/a4cbd96bdbdb4fdb87b576441ba71f20dc5cfc1106b5119329a5176135cdce2b.png",
+      "kind": "image"
+    },
+    {
+      "id": "sad-audio",
+      "path": "/v1/media/569a18c9d04fd49fb95155ff8e0ab2999ad739bf25b67b96ce27447ad121ab1a.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "friend-image",
+      "path": "/v1/media/f045cd24851603b945ee514b4e831a0926488c90f1eaff99e4cfd39772c395fe.png",
+      "kind": "image"
+    },
+    {
+      "id": "friend-audio",
+      "path": "/v1/media/4c01790b68f91335d2bc47443cc31d5477b5940a70614215cef1d12f330014c6.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "smile-image",
+      "path": "/v1/media/67410ce9bb09e5ee9a8b04b55cca6a6ab32310f8c693bc41865d472bcff988d6.png",
+      "kind": "image"
+    },
+    {
+      "id": "smile-audio",
+      "path": "/v1/media/efcc9f5617d7e871510bb80fe0a23e5874f2b476e2ddb137689fcd3f0956e0cc.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-1-audio",
+      "path": "/v1/media/036875d47f13828b984a05160dbcfa534054bb21cc87d7aad6abdbd7f0c665fc.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-2-audio",
+      "path": "/v1/media/020363a19ccd5be7c9c021ce402843e31975841b2bc0109e2a37f9fe8f00241e.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-3-audio",
+      "path": "/v1/media/7c512d362ba8bfbdc05ff2a1096e8cc63f5a21e45d094c2f2b084f07bd672ed7.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-4-audio",
+      "path": "/v1/media/fe79a323b1021e7f72087710adbb2670f1b92acbdb4b4f27d716e4dee91f2bc5.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-1-audio",
+      "path": "/v1/media/7378a7159fab8bde6314c305c708db2051b4ebd93e3fde611f93d22c8f24bf5f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-1-audio",
+      "path": "/v1/media/818b550306a0d688377a09e82c5b9118721362eec6f4e640fbdebf44405a9c15.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-2-audio",
+      "path": "/v1/media/67dc5d1d9c0b5c8e0f91457d75f2bfacf3d0cc10c533df950ec344f4ff14f881.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-3-audio",
+      "path": "/v1/media/b04a0474cb5a5d51d5c3a0367ff8853cde5d8b2a22be3533ab494cec87785f5f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-4-audio",
+      "path": "/v1/media/3d630f0b2a11511aee238bec37398c51c279e987f32d4b61a934cbed359e1900.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай и выбери нужную картинку.",
+      "hint": "Найди картинку к слову, которое звучит.",
+      "type": "listen-and-select",
+      "wordId": "smile",
+      "choices": [
+        "happy",
+        "sad",
+        "smile",
+        "friend"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Ответь Тиму на вопрос.",
+      "hint": "Тим хочет узнать, какое у тебя сейчас настроение.",
+      "type": "dialogue",
+      "question": "How are you?",
+      "audioId": "ex-1-line-1-audio",
+      "replies": [
+        {
+          "id": "r1",
+          "text": "I am happy.",
+          "audioId": "ex-1-line-2-audio"
+        },
+        {
+          "id": "r3",
+          "text": "I see a smile.",
+          "audioId": "ex-1-line-4-audio"
+        },
+        {
+          "id": "r2",
+          "text": "I see a friend.",
+          "audioId": "ex-1-line-3-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "happy"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "В предложении говорится о грустном настроении.",
+      "type": "fill-gap",
+      "before": "I am",
+      "after": "today.",
+      "options": [
+        {
+          "id": "happy",
+          "text": "happy",
+          "wordId": "happy"
+        },
+        {
+          "id": "friend",
+          "text": "friend",
+          "wordId": "friend"
+        },
+        {
+          "id": "smile",
+          "text": "smile",
+          "wordId": "smile"
+        },
+        {
+          "id": "sad",
+          "text": "sad",
+          "wordId": "sad"
+        }
+      ],
+      "answerId": "sad",
+      "audioId": "ex-2-line-1-audio"
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Ответь Тиму на вопрос.",
+      "hint": "Тим снова спрашивает о твоём настроении.",
+      "type": "dialogue",
+      "question": "How are you?",
+      "audioId": "ex-5-line-1-audio",
+      "replies": [
+        {
+          "id": "r3",
+          "text": "I see a friend.",
+          "audioId": "ex-5-line-4-audio"
+        },
+        {
+          "id": "r1",
+          "text": "I am sad.",
+          "audioId": "ex-5-line-2-audio"
+        },
+        {
+          "id": "r2",
+          "text": "My name is Tim.",
+          "audioId": "ex-5-line-3-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "sad"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Посмотри на картинку и выбери слово.",
+      "hint": "Это слово называют друга.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "friend"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "happy",
+          "wordId": "happy"
+        },
+        {
+          "id": "sad",
+          "wordId": "sad"
+        },
+        {
+          "id": "friend",
+          "wordId": "friend"
+        },
+        {
+          "id": "smile",
+          "wordId": "smile"
+        }
+      ],
+      "answerId": "friend"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Выбери первую букву слова.",
+      "hint": "Послушай слово и вспомни, с какой буквы оно начинается.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "happy"
+        },
+        {
+          "view": "audio",
+          "wordId": "happy"
+        }
+      ],
+      "as": "letter",
+      "options": [
+        {
+          "id": "l1",
+          "letter": "h"
+        },
+        {
+          "id": "l3",
+          "letter": "m"
+        },
+        {
+          "id": "l2",
+          "letter": "s"
+        }
+      ],
+      "answerId": "l1"
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 2,
+  "id": "he-tsveta-radugi-oxxf-01",
+  "version": 1,
+  "language": "he",
+  "title": "Яркие краски",
+  "presentation": {
+    "intro": "Привет! Я Тим. Нас ждут шесть весёлых игр с красками: смотри, слушай и выбирай нужный цвет!",
+    "completionTitle": "Краски сияют!",
+    "completionMessage": "Отлично! Ты умеешь называть яркие цвета на иврите. Ещё немного игры — и слова будут звучать легко!"
+  },
+  "texts": {
+    "en": {
+      "title": "Bright Colors",
+      "presentation": {
+        "intro": "Hi! I’m Tim. Six fun color games are waiting for us: look, listen, and pick the right color!",
+        "completionTitle": "Colors Shine!",
+        "completionMessage": "Great job! You can name bright colors in Hebrew. Play a little more, and the words will be easy to say!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen to the Hebrew word and pick the right picture.",
+          "hint": "Tim the fox says: it is the color of a ripe strawberry."
+        },
+        "ex-2": {
+          "prompt": "Match the Hebrew words to the pictures.",
+          "hint": "Tim the fox says: look at the color in each picture."
+        },
+        "ex-3": {
+          "prompt": "Build the Hebrew word from the letters.",
+          "hint": "Tim the fox says: it is the color of grass."
+        },
+        "ex-4": {
+          "prompt": "Listen to the Hebrew word and pick the right picture.",
+          "hint": "Tim the fox says: this can be the color of a violet."
+        },
+        "ex-5": {
+          "prompt": "Match the Hebrew words to the pictures.",
+          "hint": "Tim the fox says: find the colors of the sky and the sun."
+        },
+        "ex-6": {
+          "prompt": "Build the Hebrew word from the letters.",
+          "hint": "Tim the fox says: it is the color of an orange."
+        }
+      },
+      "words": {
+        "red": {
+          "translation": "red"
+        },
+        "blue": {
+          "translation": "blue"
+        },
+        "green": {
+          "translation": "green"
+        },
+        "orange": {
+          "translation": "orange"
+        },
+        "purple": {
+          "translation": "purple"
+        },
+        "yellow": {
+          "translation": "yellow"
+        }
+      }
+    },
+    "he": {
+      "title": "צבעים בהירים",
+      "presentation": {
+        "intro": "שלום! אני טים. מחכים לנו שישה משחקי צבעים כיפיים: להסתכל, להקשיב ולבחור את הצבע הנכון!",
+        "completionTitle": "הצבעים זוהרים!",
+        "completionMessage": "כל הכבוד! אפשר כבר להגיד צבעים בהירים בעברית. עוד קצת משחק, והמילים יישמעו בקלות!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב למילה בעברית ולבחור את התמונה הנכונה.",
+          "hint": "טים השועל רומז: זה הצבע של תות בשל."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים בעברית לתמונות.",
+          "hint": "טים השועל מציע: להסתכל על הצבע בכל תמונה."
+        },
+        "ex-3": {
+          "prompt": "לבנות את המילה בעברית מהאותיות.",
+          "hint": "טים השועל רומז: זה הצבע של הדשא."
+        },
+        "ex-4": {
+          "prompt": "להקשיב למילה בעברית ולבחור את התמונה הנכונה.",
+          "hint": "טים השועל רומז: זה יכול להיות הצבע של סיגלית."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים בעברית לתמונות.",
+          "hint": "טים השועל מציע: למצוא את הצבעים של השמיים והשמש."
+        },
+        "ex-6": {
+          "prompt": "לבנות את המילה בעברית מהאותיות.",
+          "hint": "טים השועל רומז: זה הצבע של תפוז."
+        }
+      },
+      "words": {
+        "red": {
+          "translation": "אדום"
+        },
+        "blue": {
+          "translation": "כחול"
+        },
+        "green": {
+          "translation": "ירוק"
+        },
+        "orange": {
+          "translation": "כתום"
+        },
+        "purple": {
+          "translation": "סגול"
+        },
+        "yellow": {
+          "translation": "צהוב"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "red",
+      "text": "אדום",
+      "spelling": "אדום",
+      "translation": "красный",
+      "imageId": "red-image",
+      "audioId": "red-audio"
+    },
+    {
+      "id": "blue",
+      "text": "כחול",
+      "spelling": "כחול",
+      "translation": "синий",
+      "imageId": "blue-image",
+      "audioId": "blue-audio"
+    },
+    {
+      "id": "green",
+      "text": "ירוק",
+      "spelling": "ירוק",
+      "translation": "зелёный",
+      "imageId": "green-image",
+      "audioId": "green-audio"
+    },
+    {
+      "id": "yellow",
+      "text": "צהוב",
+      "spelling": "צהוב",
+      "translation": "жёлтый",
+      "imageId": "yellow-image",
+      "audioId": "yellow-audio"
+    },
+    {
+      "id": "orange",
+      "text": "כתום",
+      "spelling": "כתום",
+      "translation": "оранжевый",
+      "imageId": "orange-image",
+      "audioId": "orange-audio"
+    },
+    {
+      "id": "purple",
+      "text": "סגול",
+      "spelling": "סגול",
+      "translation": "фиолетовый",
+      "imageId": "purple-image",
+      "audioId": "purple-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "red-image",
+      "path": "/v1/media/25ede5fb9ec901be1d48b587dcc310c0d828e1c606822252e0ec9193f780c888.png",
+      "kind": "image"
+    },
+    {
+      "id": "red-audio",
+      "path": "/v1/media/3dbce9b64963ed66933507db428ad7d8f01a715ebaf8217ba06dcb64b33163bc.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "blue-image",
+      "path": "/v1/media/d22a8115d03583f1e8834558b111c0b50d043fa92dbca30768512aa01580a8c8.png",
+      "kind": "image"
+    },
+    {
+      "id": "blue-audio",
+      "path": "/v1/media/c224952220a64e401cd916cb75c90cafd6a3a02bd58aec143b4d21c84f4be97f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "green-image",
+      "path": "/v1/media/da10e4d6e57690f85dcb1d70fab94e80514fe663b638e6be018695409c9a67f5.png",
+      "kind": "image"
+    },
+    {
+      "id": "green-audio",
+      "path": "/v1/media/531ad68024d6e94040ec61b65a74b22fb6fd63196a391cce5d604a1d80ebafe2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "yellow-image",
+      "path": "/v1/media/3ce5524e11b42315531b203dac774bd7474923f76dc3153ee9c6e6794f082510.png",
+      "kind": "image"
+    },
+    {
+      "id": "yellow-audio",
+      "path": "/v1/media/fbaaef218c6455e64d494c4bad3fdb144d2dcbf60e8e660be4cf3048639f1a0e.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "orange-image",
+      "path": "/v1/media/262b581e4bb47a4d3673f6276f966029c580cfbf967b0378d4907cd46f958216.png",
+      "kind": "image"
+    },
+    {
+      "id": "orange-audio",
+      "path": "/v1/media/e3a803f80833a979580ca46d0bc26386901d33fbee845bf42cf03113c81f0aaa.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "purple-image",
+      "path": "/v1/media/2a2d3b4ba6e04a2f75f3a44cdde65487e9dbba38e617535fc4f3376371118ed8.png",
+      "kind": "image"
+    },
+    {
+      "id": "purple-audio",
+      "path": "/v1/media/7d2652ae80cd557f715179f582885becd735c033b650d4b9706d90679d99cff3.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай слово на иврите и выбери нужную картинку.",
+      "hint": "Тим-лисёнок подсказывает: это цвет спелой клубники.",
+      "type": "listen-and-select",
+      "wordId": "red",
+      "choices": [
+        "green",
+        "blue",
+        "red"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова на иврите с картинками.",
+      "hint": "Тим-лисёнок советует: смотри на цвет каждой картинки.",
+      "type": "match-pairs",
+      "wordIds": [
+        "blue",
+        "yellow",
+        "orange"
+      ],
+      "imageOrder": [
+        "yellow",
+        "blue",
+        "orange"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово на иврите из букв.",
+      "hint": "Тим-лисёнок подсказывает: это цвет травы.",
+      "type": "build-word",
+      "wordId": "green",
+      "tiles": [
+        {
+          "id": "t4",
+          "letter": "ק"
+        },
+        {
+          "id": "t5",
+          "letter": "ב"
+        },
+        {
+          "id": "t2",
+          "letter": "ר"
+        },
+        {
+          "id": "t3",
+          "letter": "ו"
+        },
+        {
+          "id": "t6",
+          "letter": "מ"
+        },
+        {
+          "id": "t1",
+          "letter": "י"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай слово на иврите и выбери нужную картинку.",
+      "hint": "Тим-лисёнок подсказывает: этот цвет бывает у фиалки.",
+      "type": "listen-and-select",
+      "wordId": "purple",
+      "choices": [
+        "purple",
+        "orange",
+        "red",
+        "yellow"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова на иврите с картинками.",
+      "hint": "Тим-лисёнок советует: найди цвета неба и солнца.",
+      "type": "match-pairs",
+      "wordIds": [
+        "red",
+        "blue",
+        "yellow",
+        "purple"
+      ],
+      "imageOrder": [
+        "red",
+        "yellow",
+        "purple",
+        "blue"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово на иврите из букв.",
+      "hint": "Тим-лисёнок подсказывает: это цвет апельсина.",
+      "type": "build-word",
+      "wordId": "orange",
+      "tiles": [
+        {
+          "id": "t5",
+          "letter": "נ"
+        },
+        {
+          "id": "t6",
+          "letter": "ל"
+        },
+        {
+          "id": "t4",
+          "letter": "ם"
+        },
+        {
+          "id": "t3",
+          "letter": "ו"
+        },
+        {
+          "id": "t1",
+          "letter": "כ"
+        },
+        {
+          "id": "t2",
+          "letter": "ת"
+        }
+      ]
+    }
+  ]
+}

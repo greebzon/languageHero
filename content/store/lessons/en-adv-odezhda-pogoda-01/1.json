@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-odezhda-pogoda-01",
+  "version": 1,
+  "language": "en",
+  "title": "Солнечная прогулка",
+  "presentation": {
+    "intro": "Тим-лисёнок говорит: «Солнце светит — давай найдём слова для тёплой прогулки!»",
+    "completionTitle": "Солнечные слова найдены!",
+    "completionMessage": "Отлично! Ты различаешь sunny и hot, а ещё знаешь shorts и sun. Теперь можно собрать летний наряд!"
+  },
+  "texts": {
+    "en": {
+      "title": "Sunny Walk",
+      "presentation": {
+        "intro": "Tim the fox says: “The sun is shining—let’s find words for a warm walk!”",
+        "completionTitle": "Sunny Words Found!",
+        "completionMessage": "Great! You know the difference between sunny and hot, and you also know shorts and sun. Now you can put together a summer outfit!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Answer Tim.",
+          "hint": "Tim is asking about clothes. Choose the right answer."
+        },
+        "ex-2": {
+          "prompt": "Listen and choose the picture.",
+          "hint": "Tim is looking at the weather. Find the right picture."
+        },
+        "ex-3": {
+          "prompt": "Answer Tim.",
+          "hint": "Tim is asking what you see in the sky."
+        },
+        "ex-5": {
+          "prompt": "Choose a word for the gap.",
+          "hint": "Tim is pointing at the clear sky."
+        },
+        "ex-6": {
+          "prompt": "Look at the picture and choose the word.",
+          "hint": "Tim is pointing at clothes for warm weather."
+        }
+      },
+      "words": {
+        "hot": {
+          "translation": "hot"
+        },
+        "sun": {
+          "translation": "sun"
+        },
+        "sunny": {
+          "translation": "sunny"
+        },
+        "shorts": {
+          "translation": "shorts"
+        }
+      }
+    },
+    "he": {
+      "title": "טיול שמשי",
+      "presentation": {
+        "intro": "טים השועל אומר: ״השמש זורחת — בואו נמצא מילים לטיול חמים!״",
+        "completionTitle": "מצאנו מילים של שמש!",
+        "completionMessage": "כל הכבוד! עכשיו אפשר להבדיל בין sunny ל-hot, וגם להכיר את shorts ואת sun. עכשיו אפשר להרכיב בגד קיץ!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "לענות לטים.",
+          "hint": "טים שואל על בגדים. לבחור את התשובה המתאימה."
+        },
+        "ex-2": {
+          "prompt": "להקשיב ולבחור תמונה.",
+          "hint": "טים מסתכל על מזג האוויר. למצוא את התמונה המתאימה."
+        },
+        "ex-3": {
+          "prompt": "לענות לטים.",
+          "hint": "טים שואל מה רואים בשמיים."
+        },
+        "ex-5": {
+          "prompt": "לבחור מילה לחסר.",
+          "hint": "טים מצביע על השמיים הבהירים."
+        },
+        "ex-6": {
+          "prompt": "להסתכל על התמונה ולבחור מילה.",
+          "hint": "טים מצביע על בגדים למזג אוויר חם."
+        }
+      },
+      "words": {
+        "hot": {
+          "translation": "חם"
+        },
+        "sun": {
+          "translation": "שמש"
+        },
+        "sunny": {
+          "translation": "שמשי"
+        },
+        "shorts": {
+          "translation": "מכנסיים קצרים"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "sunny",
+      "text": "sunny",
+      "spelling": "sunny",
+      "translation": "солнечно",
+      "imageId": "sunny-image",
+      "audioId": "sunny-audio"
+    },
+    {
+      "id": "hot",
+      "text": "hot",
+      "spelling": "hot",
+      "translation": "жарко",
+      "imageId": "hot-image",
+      "audioId": "hot-audio"
+    },
+    {
+      "id": "shorts",
+      "text": "shorts",
+      "spelling": "shorts",
+      "translation": "шорты",
+      "imageId": "shorts-image",
+      "audioId": "shorts-audio"
+    },
+    {
+      "id": "sun",
+      "text": "sun",
+      "spelling": "sun",
+      "translation": "солнце",
+      "imageId": "sun-image",
+      "audioId": "sun-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "sunny-image",
+      "path": "/v1/media/6560d88507aa7d2551a85e8cb85ac47457ddf85ce7bfe28fb467b70c31c4b1c9.png",
+      "kind": "image"
+    },
+    {
+      "id": "sunny-audio",
+      "path": "/v1/media/ad0ba13695f8145ff7da2f3d120c371491062b7baf5ac226b3196aebd03cf484.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "hot-image",
+      "path": "/v1/media/3bdc51c440f8b6ebbc8b5a653aa110ad403fba453f417d1f8a06454ca9d86efc.png",
+      "kind": "image"
+    },
+    {
+      "id": "hot-audio",
+      "path": "/v1/media/d0f58fe574f1b1458697d7ed18ee8ad8a5ce470f206e14b4d323249ce8f04d37.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "shorts-image",
+      "path": "/v1/media/6e28276f95ac3564acb7e3d208cc19a7a7127a06d13febb2e06c58be987dc9e2.png",
+      "kind": "image"
+    },
+    {
+      "id": "shorts-audio",
+      "path": "/v1/media/b46907d36634231264b57160fe605f84959c917c54f517e4ac9bfa377d5680bb.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sun-image",
+      "path": "/v1/media/d2476debed4adb2fc48e179f6ddf9a6b1a1e3f94b665003f33863b1eede69b1c.png",
+      "kind": "image"
+    },
+    {
+      "id": "sun-audio",
+      "path": "/v1/media/09d7238f2b52783781cbcb529daa513dd3e234ef57c3dbd4326be536e1a3d987.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-1-audio",
+      "path": "/v1/media/914db20149807b6e236eed3580414532d512b1f7060fed7a369d04d3c54a1478.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-1-audio",
+      "path": "/v1/media/5bc870196ad6b93f2219f408a888f452964a338d19e7281ec8ed213ba98f4d02.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-2-audio",
+      "path": "/v1/media/581134036031349a2ce2967dbc6a0204162fb20d69b123809320c3aefa12f610.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-3-audio",
+      "path": "/v1/media/1c42062b5a360f4ae0d38445468ac1fd25f86dd57cf880db202baeb7354b2368.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-4-audio",
+      "path": "/v1/media/bf1b881835a339e962fac74dba4efbed2313f6cd15570ef0379229d3cc22e00e.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-3-line-1-audio",
+      "path": "/v1/media/8053e9d6efbbecabb760d925f3b4ce994a71502607543154ad4c771e2b4b2dcf.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-1-audio",
+      "path": "/v1/media/a498c362976f0b1e09b5bd867f9dabe9cc0c868826b8e00ddff3659be64b3e83.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-1-audio",
+      "path": "/v1/media/4895c279cfb8839029930e27e57cbd16d6f3b4171f902db25215cfe46d8edbdd.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-2-audio",
+      "path": "/v1/media/8bdfdff0472543f5ebdcf8d38e1347014ba15bfdd071b0c61bd99e31f334788e.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-3-audio",
+      "path": "/v1/media/860992c5b9df486ad32bebe4b6dff55654a5676920279dbc1e234cba550f5058.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-4-audio",
+      "path": "/v1/media/402fe1a97324efd66d7d686d4ca50b42c950ec8da96143a101dce9b008371add.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-scene-1-image",
+      "path": "/v1/media/9e36b29adbf0057b291210bf7fe6b7fa196ebe226fbe8a603edc2acbc82f74a9.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-1-scene-2-image",
+      "path": "/v1/media/8b22ae4b4f3239745a98ce46b23977478fec6ef142522947555395ea2633c7ea.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-1-scene-3-image",
+      "path": "/v1/media/db3e97e2490e54b886bb5049072b5fbea019bb1a6142fcdebf26845f663921f7.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-5-scene-1-image",
+      "path": "/v1/media/1299489abd7e5387c129cf9c948566711e09d66fb3606e515d85dcf51ffc14b7.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-5-scene-2-image",
+      "path": "/v1/media/e6c3542de3aa980743060ffa5657498e7d163f6d43a004f917c3d3d44da3a536.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-5-scene-3-image",
+      "path": "/v1/media/7661aef704ffc3a31dfd22b44646cbd38f402fc708488cd3f6ab797404523ec8.png",
+      "kind": "image"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Ответь Тиму.",
+      "hint": "Тим спрашивает про одежду. Выбери подходящий ответ.",
+      "type": "dialogue",
+      "question": "What do you wear?",
+      "audioId": "ex-2-line-1-audio",
+      "replies": [
+        {
+          "id": "r3",
+          "text": "It is sunny.",
+          "audioId": "ex-2-line-4-audio"
+        },
+        {
+          "id": "r2",
+          "text": "The sun is hot.",
+          "audioId": "ex-2-line-3-audio"
+        },
+        {
+          "id": "r1",
+          "text": "I wear shorts.",
+          "audioId": "ex-2-line-2-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "shorts"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Послушай и выбери картинку.",
+      "hint": "Тим смотрит на погоду. Найди подходящую картинку.",
+      "type": "scene-choice",
+      "phrase": "It is hot.",
+      "audioId": "ex-1-line-1-audio",
+      "options": [
+        {
+          "id": "s1",
+          "imageId": "ex-1-scene-1-image"
+        },
+        {
+          "id": "s3",
+          "imageId": "ex-1-scene-3-image"
+        }
+      ],
+      "answerId": "s1",
+      "wordIds": [
+        "hot"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Ответь Тиму.",
+      "hint": "Тим спрашивает, что ты видишь в небе.",
+      "type": "dialogue",
+      "question": "What can you see?",
+      "audioId": "ex-6-line-1-audio",
+      "replies": [
+        {
+          "id": "r2",
+          "text": "I wear shorts.",
+          "audioId": "ex-6-line-3-audio"
+        },
+        {
+          "id": "r3",
+          "text": "It is hot.",
+          "audioId": "ex-6-line-4-audio"
+        },
+        {
+          "id": "r1",
+          "text": "I see the sun.",
+          "audioId": "ex-6-line-2-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "sun"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Тим показывает на ясное небо.",
+      "type": "fill-gap",
+      "before": "It is",
+      "after": "today.",
+      "options": [
+        {
+          "id": "sunny",
+          "text": "sunny",
+          "wordId": "sunny"
+        },
+        {
+          "id": "sun",
+          "text": "sun",
+          "wordId": "sun"
+        },
+        {
+          "id": "hot",
+          "text": "hot",
+          "wordId": "hot"
+        },
+        {
+          "id": "shorts",
+          "text": "shorts",
+          "wordId": "shorts"
+        }
+      ],
+      "answerId": "sunny",
+      "audioId": "ex-3-line-1-audio"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Посмотри на картинку и выбери слово.",
+      "hint": "Тим показывает одежду для тёплой погоды.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "shorts"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "shorts",
+          "wordId": "shorts"
+        },
+        {
+          "id": "sun",
+          "wordId": "sun"
+        },
+        {
+          "id": "sunny",
+          "wordId": "sunny"
+        },
+        {
+          "id": "hot",
+          "wordId": "hot"
+        }
+      ],
+      "answerId": "shorts"
+    }
+  ]
+}

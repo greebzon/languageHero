@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-kakoy-on-01",
+  "version": 1,
+  "language": "en",
+  "title": "Большой или маленький?",
+  "presentation": {
+    "intro": "Тим говорит: «Посмотри на размер: что здесь big, а что small?»",
+    "completionTitle": "Размер найден!",
+    "completionMessage": "Отлично! Ты умеешь замечать большой и маленький предмет и называть его по-английски."
+  },
+  "texts": {
+    "en": {
+      "title": "Big or small?",
+      "presentation": {
+        "intro": "Tim says: “Look at the size: what is big and what is small?”",
+        "completionTitle": "Size found!",
+        "completionMessage": "Great! You can notice a big and small thing and name it in English."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Choose the word for the gap.",
+          "hint": "Tim the fox says: think about the cat’s size."
+        },
+        "ex-2": {
+          "prompt": "Answer Tim’s question.",
+          "hint": "Tim the fox says: the question is about the ball’s size."
+        },
+        "ex-3": {
+          "prompt": "Listen to the sentence and choose the picture.",
+          "hint": "Tim the fox says: compare the ball with the toy block next to it."
+        },
+        "ex-4": {
+          "prompt": "Answer Tim’s question.",
+          "hint": "Tim the fox says: the question is about the apple’s size."
+        },
+        "ex-5": {
+          "prompt": "Listen to the sentence and choose the picture.",
+          "hint": "Tim the fox says: listen carefully and compare the apple’s size."
+        },
+        "ex-6": {
+          "prompt": "Look at the picture and choose the word.",
+          "hint": "Tim the fox says: find the animal’s name in the picture."
+        }
+      },
+      "words": {
+        "big": {
+          "translation": "big"
+        },
+        "cat": {
+          "translation": "cat"
+        },
+        "ball": {
+          "translation": "ball"
+        },
+        "apple": {
+          "translation": "apple"
+        },
+        "small": {
+          "translation": "small"
+        }
+      }
+    },
+    "he": {
+      "title": "גדול או קטן?",
+      "presentation": {
+        "intro": "טים אומר: ״להסתכל על הגודל: מה כאן big ומה small?״",
+        "completionTitle": "מצאנו את הגודל!",
+        "completionMessage": "כל הכבוד! עכשיו אפשר לזהות דבר גדול ודבר קטן ולקרוא לו באנגלית."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "לבחור את המילה החסרה.",
+          "hint": "טים השועל רומז: לחשוב מה הגודל של החתול."
+        },
+        "ex-2": {
+          "prompt": "לענות לשאלה של טים.",
+          "hint": "טים השועל רומז: השאלה היא על הגודל של הכדור."
+        },
+        "ex-3": {
+          "prompt": "להקשיב למשפט ולבחור את התמונה.",
+          "hint": "טים השועל רומז: להשוות את הכדור לקוביית הצעצוע שלידו."
+        },
+        "ex-4": {
+          "prompt": "לענות לשאלה של טים.",
+          "hint": "טים השועל רומז: השאלה היא על הגודל של התפוח."
+        },
+        "ex-5": {
+          "prompt": "להקשיב למשפט ולבחור את התמונה.",
+          "hint": "טים השועל רומז: להקשיב היטב ולהשוות את הגודל של התפוח."
+        },
+        "ex-6": {
+          "prompt": "להסתכל על התמונה ולבחור את המילה.",
+          "hint": "טים השועל רומז: למצוא את השם של החיה בתמונה."
+        }
+      },
+      "words": {
+        "big": {
+          "translation": "גדול"
+        },
+        "cat": {
+          "translation": "חתול"
+        },
+        "ball": {
+          "translation": "כדור"
+        },
+        "apple": {
+          "translation": "תפוח"
+        },
+        "small": {
+          "translation": "קטן"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "big",
+      "text": "big",
+      "spelling": "big",
+      "translation": "большой",
+      "imageId": "big-image",
+      "audioId": "big-audio"
+    },
+    {
+      "id": "small",
+      "text": "small",
+      "spelling": "small",
+      "translation": "маленький",
+      "imageId": "small-image",
+      "audioId": "small-audio"
+    },
+    {
+      "id": "apple",
+      "text": "apple",
+      "spelling": "apple",
+      "translation": "яблоко",
+      "imageId": "apple-image",
+      "audioId": "apple-audio"
+    },
+    {
+      "id": "ball",
+      "text": "ball",
+      "spelling": "ball",
+      "translation": "мяч",
+      "imageId": "ball-image",
+      "audioId": "ball-audio"
+    },
+    {
+      "id": "cat",
+      "text": "cat",
+      "spelling": "cat",
+      "translation": "кот",
+      "imageId": "cat-image",
+      "audioId": "cat-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "big-image",
+      "path": "/v1/media/474e38f29422a941a483d041b1e41bfeb1d57473f17d2cfb5f043562aa981caf.png",
+      "kind": "image"
+    },
+    {
+      "id": "big-audio",
+      "path": "/v1/media/fa86bdf14cc726acbc526220ce3d50b40647075a65dd2711a45d0f3e3382dd99.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "small-image",
+      "path": "/v1/media/994015062a66f859a3d49bf75467ed1c4c87cff55f8438ebcd9091bf4f5acd00.png",
+      "kind": "image"
+    },
+    {
+      "id": "small-audio",
+      "path": "/v1/media/aaac9a3a5bac1d188ed151e7bff22ec38503e5644bb6db8ec56ad21ef6a6003f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "apple-image",
+      "path": "/v1/media/d42d3d747ac7c9696f0c36a15fe80fd7a668dd2afb37b98594114ce29bafdc8d.png",
+      "kind": "image"
+    },
+    {
+      "id": "apple-audio",
+      "path": "/v1/media/4d8847c3a3520a72ad2eb4e2a452d52bc9e1c28c339988783af9da63b48525f7.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ball-image",
+      "path": "/v1/media/2f82a21301d58dde382000d216b04c455276c517c7642de311b8cdac20e83a30.png",
+      "kind": "image"
+    },
+    {
+      "id": "ball-audio",
+      "path": "/v1/media/33442c5e28d780104610e5de3140f6bdae0d03cff79879e788e459a9e657d6b8.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "cat-image",
+      "path": "/v1/media/fee548f2a009fb6618baf2aabb1145c3d139d5a547b0f1f0ec4c387df7179629.png",
+      "kind": "image"
+    },
+    {
+      "id": "cat-audio",
+      "path": "/v1/media/bbe910295fe419aa0ed89e700c92e6c862484e2d27ee8849a8c5025157fc0034.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-1-audio",
+      "path": "/v1/media/6a45ff49bd3eb0f0db237fb3f245f5e61f6a14208aafc090bb1839d8e61a286f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-1-audio",
+      "path": "/v1/media/ec90f684c3796ae825b4af96d835c83d9278883bcb7b9af97deae6b6547b453a.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-2-audio",
+      "path": "/v1/media/14238ded74d4622d1b8cba46bbaff5e886843ab3f3cfd8732c33551907718963.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-3-audio",
+      "path": "/v1/media/b7c35a57adabf12ccf094838684a5bdc4a82a33fc0004b59b191f380a1dd7fa0.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-4-audio",
+      "path": "/v1/media/1ad583342694a9e518d460ae4233854029a22456c4b7fc83c4cd7761007be417.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-3-line-1-audio",
+      "path": "/v1/media/1af449ffa026d27826f36864228edeffb2c539c68afb1774122c3794f371623f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-1-audio",
+      "path": "/v1/media/795791a35896bf8d16cb3985a2c1f392c264c130334864a18ac155fdfe9d2ae0.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-1-audio",
+      "path": "/v1/media/1a74575605463d669ef29765302e9b1bccab5963b56d786853ea3c7e51262644.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-2-audio",
+      "path": "/v1/media/d120fda607c309e0e01040d0a9e36f54ac7878e64a622b3f8236ae2454c3a80d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-3-audio",
+      "path": "/v1/media/4d22dc3bc11bfe537217d7ed9bf353195b2292985a8c4b567d581af72f92c89b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-4-audio",
+      "path": "/v1/media/314ae9f0acf996f88da2d91de6570fc8622cadadfa3a0bd592f586c46746e898.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-scene-1-image",
+      "path": "/v1/media/f2e718bf5e622b30a6de097a4967c4b912336c0b0ed58eb290bd0a4f4565c19b.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-1-scene-2-image",
+      "path": "/v1/media/7a1e059bf39847705de3aeb7803ff5a9aef3660d676ab5b77b0bda8c90c6975b.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-1-scene-3-image",
+      "path": "/v1/media/9bf80620a3d079a2a5aa3792625df0c0c976a3bc032a9ae7373b13c2df728474.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-5-scene-1-image",
+      "path": "/v1/media/2c473ebf0f4e574fd426a9c8a059f3866ded585be4848feb48839170043c680b.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-5-scene-2-image",
+      "path": "/v1/media/76a6bd88be8e47b9b88e24b5d7a88753c44ccbee4f0e543a37906b5bdde6933d.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-5-scene-3-image",
+      "path": "/v1/media/9944583e55e8b7967041dbb3495aafbab83f6ac4d7bc7f9c5af25466878688ca.png",
+      "kind": "image"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Тим-лисёнок подсказывает: подумай, какой кот по размеру.",
+      "type": "fill-gap",
+      "before": "The cat is",
+      "after": ".",
+      "options": [
+        {
+          "id": "apple",
+          "text": "apple",
+          "wordId": "apple"
+        },
+        {
+          "id": "big",
+          "text": "big",
+          "wordId": "big"
+        },
+        {
+          "id": "ball",
+          "text": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "small",
+          "text": "small",
+          "wordId": "small"
+        }
+      ],
+      "answerId": "small",
+      "audioId": "ex-3-line-1-audio"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Ответь Тиму на вопрос.",
+      "hint": "Тим-лисёнок подсказывает: вопрос про размер мяча.",
+      "type": "dialogue",
+      "question": "What size is the ball?",
+      "audioId": "ex-2-line-1-audio",
+      "replies": [
+        {
+          "id": "r3",
+          "text": "It is an apple.",
+          "audioId": "ex-2-line-4-audio"
+        },
+        {
+          "id": "r1",
+          "text": "It is big.",
+          "audioId": "ex-2-line-2-audio"
+        },
+        {
+          "id": "r2",
+          "text": "It is a cat.",
+          "audioId": "ex-2-line-3-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "ball"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Послушай фразу и выбери картинку.",
+      "hint": "Тим-лисёнок подсказывает: сравни мяч с игрушечным кубиком рядом.",
+      "type": "scene-choice",
+      "phrase": "a small ball",
+      "audioId": "ex-5-line-1-audio",
+      "options": [
+        {
+          "id": "s2",
+          "imageId": "ex-5-scene-2-image"
+        },
+        {
+          "id": "s1",
+          "imageId": "ex-5-scene-1-image"
+        },
+        {
+          "id": "s3",
+          "imageId": "ex-5-scene-3-image"
+        }
+      ],
+      "answerId": "s1",
+      "wordIds": [
+        "small",
+        "ball"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Ответь Тиму на вопрос.",
+      "hint": "Тим-лисёнок подсказывает: вопрос про размер яблока.",
+      "type": "dialogue",
+      "question": "What size is the apple?",
+      "audioId": "ex-6-line-1-audio",
+      "replies": [
+        {
+          "id": "r1",
+          "text": "It is small.",
+          "audioId": "ex-6-line-2-audio"
+        },
+        {
+          "id": "r3",
+          "text": "It is a cat.",
+          "audioId": "ex-6-line-4-audio"
+        },
+        {
+          "id": "r2",
+          "text": "It is a ball.",
+          "audioId": "ex-6-line-3-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "apple"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Послушай фразу и выбери картинку.",
+      "hint": "Тим-лисёнок подсказывает: послушай внимательно и сравни размер яблока.",
+      "type": "scene-choice",
+      "phrase": "a big apple",
+      "audioId": "ex-1-line-1-audio",
+      "options": [
+        {
+          "id": "s2",
+          "imageId": "ex-1-scene-2-image"
+        },
+        {
+          "id": "s1",
+          "imageId": "ex-1-scene-1-image"
+        }
+      ],
+      "answerId": "s1",
+      "wordIds": [
+        "big",
+        "apple"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Посмотри на картинку и выбери слово.",
+      "hint": "Тим-лисёнок подсказывает: найди название зверя на картинке.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "cat"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "cat",
+          "wordId": "cat"
+        },
+        {
+          "id": "apple",
+          "wordId": "apple"
+        },
+        {
+          "id": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "small",
+          "wordId": "small"
+        }
+      ],
+      "answerId": "cat"
+    }
+  ]
+}

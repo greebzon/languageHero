@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 2,
+  "id": "he-podvodnyy-mir-morskie-obitateli-k0dv-02",
+  "version": 1,
+  "language": "he",
+  "title": "Плывём и играем",
+  "presentation": {
+    "intro": "Тим-лисёнок зовёт в морскую прогулку. Смотри внимательно и повторяй слова на иврите!",
+    "completionTitle": "Отличное плавание!",
+    "completionMessage": "Ты уверенно называешь черепаху, тюленя, акулу и морского конька на иврите."
+  },
+  "texts": {
+    "en": {
+      "title": "Let’s Swim and Play",
+      "presentation": {
+        "intro": "Tim the fox invites you on a sea trip. Look carefully and repeat the Hebrew words!",
+        "completionTitle": "Great Swim!",
+        "completionMessage": "You can confidently name a turtle, seal, shark, and seahorse in Hebrew."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen to the word and tap the right picture.",
+          "hint": "Tim: This animal carries a hard house on its back."
+        },
+        "ex-2": {
+          "prompt": "Match the words כלב ים, סוסון ים, and כריש to the right pictures.",
+          "hint": "Tim: Look at the animals. Each has its own shape."
+        },
+        "ex-3": {
+          "prompt": "Build the word צב from the letters.",
+          "hint": "Tim: This sea animal has a hard shell."
+        },
+        "ex-4": {
+          "prompt": "Listen to the word סוסון ים and tap the right picture.",
+          "hint": "Tim: This small sea animal looks like a little horse."
+        },
+        "ex-5": {
+          "prompt": "Match the words צב, כלב ים, כריש, and סוסון ים to the right pictures.",
+          "hint": "Tim: Find the animal with fins and the animal with whiskers."
+        },
+        "ex-6": {
+          "prompt": "Build the word כריש from the letters.",
+          "hint": "Tim: This is a big fish that hunts, with sharp teeth."
+        }
+      },
+      "words": {
+        "seal": {
+          "translation": "seal"
+        },
+        "shark": {
+          "translation": "shark"
+        },
+        "turtle": {
+          "translation": "turtle"
+        },
+        "seahorse": {
+          "translation": "seahorse"
+        }
+      }
+    },
+    "he": {
+      "title": "שטים ומשחקים",
+      "presentation": {
+        "intro": "טים השועל מזמין לטיול בים. להסתכל טוב ולחזור על המילים בעברית!",
+        "completionTitle": "שחייה נהדרת!",
+        "completionMessage": "אפשר כבר לומר בביטחון צב, כלב ים, כריש וסוסון ים בעברית."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב למילה וללחוץ על התמונה המתאימה.",
+          "hint": "טים: לחיה הזאת יש בית קשה על הגב."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים כלב ים, סוסון ים וכריש לתמונות המתאימות.",
+          "hint": "טים: להסתכל על החיות: לכל אחת יש צורה משלה."
+        },
+        "ex-3": {
+          "prompt": "לבנות את המילה צב מהאותיות.",
+          "hint": "טים: זו חיית ים עם שריון קשה."
+        },
+        "ex-4": {
+          "prompt": "להקשיב למילה סוסון ים וללחוץ על התמונה המתאימה.",
+          "hint": "טים: זו חיית ים קטנה שנראית כמו סוס קטן."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים צב, כלב ים, כריש וסוסון ים לתמונות המתאימות.",
+          "hint": "טים: למצוא את החיה עם הסנפירים ואת החיה עם השפם."
+        },
+        "ex-6": {
+          "prompt": "לבנות את המילה כריש מהאותיות.",
+          "hint": "טים: זה דג גדול וטורף עם שיניים חדות."
+        }
+      },
+      "words": {
+        "seal": {
+          "translation": "כלב ים"
+        },
+        "shark": {
+          "translation": "כריש"
+        },
+        "turtle": {
+          "translation": "צב"
+        },
+        "seahorse": {
+          "translation": "סוסון ים"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "turtle",
+      "text": "צב",
+      "spelling": "צב",
+      "translation": "черепаха",
+      "imageId": "turtle-image",
+      "audioId": "turtle-audio"
+    },
+    {
+      "id": "seal",
+      "text": "כלב ים",
+      "spelling": "כלבים",
+      "translation": "тюлень",
+      "imageId": "seal-image",
+      "audioId": "seal-audio"
+    },
+    {
+      "id": "shark",
+      "text": "כריש",
+      "spelling": "כריש",
+      "translation": "акула",
+      "imageId": "shark-image",
+      "audioId": "shark-audio"
+    },
+    {
+      "id": "seahorse",
+      "text": "סוסון ים",
+      "spelling": "סוסוןים",
+      "translation": "морской конёк",
+      "imageId": "seahorse-image",
+      "audioId": "seahorse-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "turtle-image",
+      "path": "/v1/media/d25e14414b771e5389c4bba05db6f9924d3ea89f24c72186f9420b7f3cf919aa.png",
+      "kind": "image"
+    },
+    {
+      "id": "turtle-audio",
+      "path": "/v1/media/fa665996f9a801aabfc1b5804a62015de7d40f0fc884e293b9a56bc84343b388.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "seal-image",
+      "path": "/v1/media/385c6dd943b5a69c414902d51905e9d0f7d4fc3abcdd8f707638e881a57dd411.png",
+      "kind": "image"
+    },
+    {
+      "id": "seal-audio",
+      "path": "/v1/media/2626829f6a181ef2ad36e9d648785c53c6cbf79617402fcb98536e7e41acb93d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "shark-image",
+      "path": "/v1/media/4b05c4bb20eb03aef4a00b77f387ee776afedc2a070faa175a327e3f1bf82583.png",
+      "kind": "image"
+    },
+    {
+      "id": "shark-audio",
+      "path": "/v1/media/0376c2ea6bd15cfb522a83899913d55d43fed9ff09f7286a1fffccbf4799284e.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "seahorse-image",
+      "path": "/v1/media/5c61ec5f4e545c7772ed22a38188b09ff28c2698a7695c5b0c9e4c44011102cf.png",
+      "kind": "image"
+    },
+    {
+      "id": "seahorse-audio",
+      "path": "/v1/media/cc88a854636976e654580a9467b590a163cb6c48ba2e26786d1b255600ae2e8e.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай слово и нажми на нужную картинку.",
+      "hint": "Тим: Это животное носит твёрдый домик на спине.",
+      "type": "listen-and-select",
+      "wordId": "turtle",
+      "choices": [
+        "seal",
+        "shark",
+        "turtle"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова כלב ים, סוסון ים и כריש с подходящими картинками.",
+      "hint": "Тим: Рассмотри животных: у каждого свой силуэт.",
+      "type": "match-pairs",
+      "wordIds": [
+        "seal",
+        "seahorse",
+        "shark"
+      ],
+      "imageOrder": [
+        "shark",
+        "seal",
+        "seahorse"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово צב из букв.",
+      "hint": "Тим: Это морское животное с твёрдым панцирем.",
+      "type": "build-word",
+      "wordId": "turtle",
+      "tiles": [
+        {
+          "id": "t4",
+          "letter": "ד"
+        },
+        {
+          "id": "t2",
+          "letter": "ב"
+        },
+        {
+          "id": "t1",
+          "letter": "צ"
+        },
+        {
+          "id": "t3",
+          "letter": "מ"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай слово סוסון ים и нажми на нужную картинку.",
+      "hint": "Тим: Это маленький житель моря, похожий на лошадку.",
+      "type": "listen-and-select",
+      "wordId": "seahorse",
+      "choices": [
+        "seal",
+        "turtle",
+        "seahorse",
+        "shark"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова צב, כלב ים, כריש и סוסון ים с подходящими картинками.",
+      "hint": "Тим: Найди животное с плавниками и животное с усами.",
+      "type": "match-pairs",
+      "wordIds": [
+        "turtle",
+        "seal",
+        "shark",
+        "seahorse"
+      ],
+      "imageOrder": [
+        "seal",
+        "seahorse",
+        "turtle",
+        "shark"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово כריש из букв.",
+      "hint": "Тим: Это большая хищная рыба с острыми зубами.",
+      "type": "build-word",
+      "wordId": "shark",
+      "tiles": [
+        {
+          "id": "t4",
+          "letter": "ש"
+        },
+        {
+          "id": "t1",
+          "letter": "כ"
+        },
+        {
+          "id": "t6",
+          "letter": "ד"
+        },
+        {
+          "id": "t3",
+          "letter": "י"
+        },
+        {
+          "id": "t2",
+          "letter": "ר"
+        },
+        {
+          "id": "t5",
+          "letter": "ל"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 2,
+  "id": "he-tsveta-radugi-oxxf-02",
+  "version": 1,
+  "language": "he",
+  "title": "Нежные и спокойные цвета",
+  "presentation": {
+    "intro": "Тим предлагает шесть игр: найди нужную краску, послушай слово и повтори его вместе со мной!",
+    "completionTitle": "Отличная палитра!",
+    "completionMessage": "У тебя получилось! Теперь ты умеешь узнавать ещё пять цветов на иврите и выбирать их на картинке."
+  },
+  "texts": {
+    "en": {
+      "title": "Soft and Calm Colors",
+      "presentation": {
+        "intro": "Tim has six games for you: find the right paint, listen to the word, and say it with me!",
+        "completionTitle": "Great Palette!",
+        "completionMessage": "You did it! Now you can recognize five more colors in Hebrew and choose them in a picture."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen to the word ורוד and choose the right picture.",
+          "hint": "Tim the fox: listen carefully and find the color you hear in the word."
+        },
+        "ex-2": {
+          "prompt": "Match the words חום, לבן, and אפור to the right pictures.",
+          "hint": "Tim the fox: read the words and find the color for each one."
+        },
+        "ex-3": {
+          "prompt": "Build the word ורוד from the letters.",
+          "hint": "Tim the fox: this is a soft color. Put the letters in order."
+        },
+        "ex-4": {
+          "prompt": "Listen to the word שחור and choose the right picture.",
+          "hint": "Tim the fox: choose the picture with the dark color."
+        },
+        "ex-5": {
+          "prompt": "Match the words ורוד, שחור, לבן, and חום to the right pictures.",
+          "hint": "Tim the fox: each word has a picture with the same color."
+        },
+        "ex-6": {
+          "prompt": "Build the word חום from the letters.",
+          "hint": "Tim the fox: this is the warm color of chocolate and wood. Find the right letters."
+        }
+      },
+      "words": {
+        "grey": {
+          "translation": "grey"
+        },
+        "pink": {
+          "translation": "pink"
+        },
+        "black": {
+          "translation": "black"
+        },
+        "brown": {
+          "translation": "brown"
+        },
+        "white": {
+          "translation": "white"
+        }
+      }
+    },
+    "he": {
+      "title": "צבעים עדינים ורגועים",
+      "presentation": {
+        "intro": "טים מציע שש משחקים: למצוא את הצבע הנכון, להקשיב למילה ולומר אותה יחד איתי!",
+        "completionTitle": "פלטה נהדרת!",
+        "completionMessage": "הצלחת! עכשיו אפשר לזהות עוד חמישה צבעים בעברית ולבחור אותם בתמונה."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב למילה ורוד ולבחור את התמונה הנכונה.",
+          "hint": "טים השועל: להקשיב היטב ולמצוא את הצבע ששומעים במילה."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים חום, לבן ואפור לתמונות המתאימות.",
+          "hint": "טים השועל: לקרוא את המילים ולמצוא לכל מילה את הצבע שלה."
+        },
+        "ex-3": {
+          "prompt": "להרכיב את המילה ורוד מהאותיות.",
+          "hint": "טים השועל: זה צבע עדין. לסדר את האותיות לפי הסדר."
+        },
+        "ex-4": {
+          "prompt": "להקשיב למילה שחור ולבחור את התמונה הנכונה.",
+          "hint": "טים השועל: לבחור את התמונה עם הצבע הכהה."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים ורוד, שחור, לבן וחום לתמונות המתאימות.",
+          "hint": "טים השועל: לכל מילה יש תמונה באותו צבע."
+        },
+        "ex-6": {
+          "prompt": "להרכיב את המילה חום מהאותיות.",
+          "hint": "טים השועל: זה הצבע החם של שוקולד ועץ. למצוא את האותיות הנכונות."
+        }
+      },
+      "words": {
+        "grey": {
+          "translation": "אפור"
+        },
+        "pink": {
+          "translation": "ורוד"
+        },
+        "black": {
+          "translation": "שחור"
+        },
+        "brown": {
+          "translation": "חום"
+        },
+        "white": {
+          "translation": "לבן"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "pink",
+      "text": "ורוד",
+      "spelling": "ורוד",
+      "translation": "розовый",
+      "imageId": "pink-image",
+      "audioId": "pink-audio"
+    },
+    {
+      "id": "brown",
+      "text": "חום",
+      "spelling": "חום",
+      "translation": "коричневый",
+      "imageId": "brown-image",
+      "audioId": "brown-audio"
+    },
+    {
+      "id": "black",
+      "text": "שחור",
+      "spelling": "שחור",
+      "translation": "чёрный",
+      "imageId": "black-image",
+      "audioId": "black-audio"
+    },
+    {
+      "id": "white",
+      "text": "לבן",
+      "spelling": "לבן",
+      "translation": "белый",
+      "imageId": "white-image",
+      "audioId": "white-audio"
+    },
+    {
+      "id": "grey",
+      "text": "אפור",
+      "spelling": "אפור",
+      "translation": "серый",
+      "imageId": "grey-image",
+      "audioId": "grey-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "pink-image",
+      "path": "/v1/media/be3a7b2b2520ca34417bf5e9b96c04a6e5c6d572120b5dcfc4884e12f6777bed.png",
+      "kind": "image"
+    },
+    {
+      "id": "pink-audio",
+      "path": "/v1/media/66808f93fb6787952677beaabdfa517702e57c9b5128398f92fde2d638fa3b27.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "brown-image",
+      "path": "/v1/media/1ccb672179ad31d7f69309f4d2812a583e9f0b12edf71d36b4ca9d56f0a7b4b4.png",
+      "kind": "image"
+    },
+    {
+      "id": "brown-audio",
+      "path": "/v1/media/911d9dfe303b8f7635408b6c8e59b7d3b0cfa340c91d4e516268d002ecb41ffe.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "black-image",
+      "path": "/v1/media/71898a0a1ddc00cba3e44ad4d344928de95564c23ecd58574d4c37b10e432a9d.png",
+      "kind": "image"
+    },
+    {
+      "id": "black-audio",
+      "path": "/v1/media/4f91205b2aaf2ddf161c992ae9b60c043e2d19a4c8399bf7caef0f7d463e123b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "white-image",
+      "path": "/v1/media/aceef16b8bf859bc748ebbb1ba19440e1a0593149890fc4a311280460b846bca.png",
+      "kind": "image"
+    },
+    {
+      "id": "white-audio",
+      "path": "/v1/media/b0c78f75730e446d4dafc2d50234c211e40546b5719a3ae778b38b867f87e780.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "grey-image",
+      "path": "/v1/media/e561839a953f494158b7c3fd85e63a2bd204aba1b469a415837f255e209f85ca.png",
+      "kind": "image"
+    },
+    {
+      "id": "grey-audio",
+      "path": "/v1/media/aadbcac9081e433063ee311711f3de24840c714343088e228bbbd2a593cc2058.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай слово ורוד и выбери нужную картинку.",
+      "hint": "Тим-лисёнок: слушай внимательно и найди цвет, который звучит в слове.",
+      "type": "listen-and-select",
+      "wordId": "pink",
+      "choices": [
+        "black",
+        "grey",
+        "pink"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова חום, לבן и אפור с подходящими картинками.",
+      "hint": "Тим-лисёнок: прочитай слова и найди для каждого свой цвет.",
+      "type": "match-pairs",
+      "wordIds": [
+        "brown",
+        "white",
+        "grey"
+      ],
+      "imageOrder": [
+        "white",
+        "brown",
+        "grey"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово ורוד из букв.",
+      "hint": "Тим-лисёнок: это нежный цвет. Поставь буквы по порядку.",
+      "type": "build-word",
+      "wordId": "pink",
+      "tiles": [
+        {
+          "id": "t2",
+          "letter": "ר"
+        },
+        {
+          "id": "t3",
+          "letter": "ו"
+        },
+        {
+          "id": "t6",
+          "letter": "א"
+        },
+        {
+          "id": "t5",
+          "letter": "ב"
+        },
+        {
+          "id": "t1",
+          "letter": "ו"
+        },
+        {
+          "id": "t4",
+          "letter": "ד"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай слово שחור и выбери нужную картинку.",
+      "hint": "Тим-лисёнок: выбери картинку с тёмным цветом.",
+      "type": "listen-and-select",
+      "wordId": "black",
+      "choices": [
+        "brown",
+        "black",
+        "white",
+        "pink"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова ורוד, שחור, לבן и חום с подходящими картинками.",
+      "hint": "Тим-лисёнок: у каждого слова есть картинка такого же цвета.",
+      "type": "match-pairs",
+      "wordIds": [
+        "pink",
+        "black",
+        "white",
+        "brown"
+      ],
+      "imageOrder": [
+        "black",
+        "pink",
+        "brown",
+        "white"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово חום из букв.",
+      "hint": "Тим-лисёнок: это тёплый цвет шоколада и дерева. Найди нужные буквы.",
+      "type": "build-word",
+      "wordId": "brown",
+      "tiles": [
+        {
+          "id": "t5",
+          "letter": "ד"
+        },
+        {
+          "id": "t4",
+          "letter": "א"
+        },
+        {
+          "id": "t2",
+          "letter": "ו"
+        },
+        {
+          "id": "t3",
+          "letter": "ם"
+        },
+        {
+          "id": "t1",
+          "letter": "ח"
+        }
+      ]
+    }
+  ]
+}

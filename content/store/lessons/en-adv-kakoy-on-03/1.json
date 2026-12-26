@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-kakoy-on-03",
+  "version": 1,
+  "language": "en",
+  "title": "Собираем описания",
+  "presentation": {
+    "intro": "Тим говорит: «Давай соберём словечки вместе: big red apple и small green fish!»",
+    "completionTitle": "Фразы готовы!",
+    "completionMessage": "Отлично! Ты соединяешь слова в описания: размер, цвет и предмет. Так английские фразы становятся понятными и яркими."
+  },
+  "texts": {
+    "en": {
+      "title": "Build Descriptions",
+      "presentation": {
+        "intro": "Tim says: “Let’s put words together: big red apple and small green fish!”",
+        "completionTitle": "Phrases Are Ready!",
+        "completionMessage": "Great! You put words together to make descriptions: size, color, and thing. This makes English phrases clear and bright."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Hear the word and tap the right picture.",
+          "hint": "Tim the fox listens with you. Say the word quietly."
+        },
+        "ex-2": {
+          "prompt": "Read the phrase and choose a word for the blank.",
+          "hint": "Tim shows you: the right word tells the duckling’s color."
+        },
+        "ex-3": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim says: first read the word, then find its picture."
+        },
+        "ex-4": {
+          "prompt": "Read the phrase and choose a word for the blank.",
+          "hint": "Tim hints: the color comes before the animal’s name."
+        },
+        "ex-5": {
+          "prompt": "Listen to the word and choose its first letter.",
+          "hint": "Tim whispers: stretch the first sound and find the right letter."
+        },
+        "ex-6": {
+          "prompt": "Look at the picture and find its English word.",
+          "hint": "Tim says: read all the words and choose the best one."
+        }
+      },
+      "words": {
+        "big": {
+          "translation": "big"
+        },
+        "red": {
+          "translation": "red"
+        },
+        "blue": {
+          "translation": "blue"
+        },
+        "green": {
+          "translation": "green"
+        },
+        "small": {
+          "translation": "small"
+        },
+        "yellow": {
+          "translation": "yellow"
+        }
+      }
+    },
+    "he": {
+      "title": "מרכיבים תיאורים",
+      "presentation": {
+        "intro": "טים אומר: ״בואו נחבר מילים יחד: big red apple ו-small green fish!״",
+        "completionTitle": "הביטויים מוכנים!",
+        "completionMessage": "כל הכבוד! מחברים מילים לתיאורים: גודל, צבע ודבר. כך ביטויים באנגלית נעשים ברורים וצבעוניים."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב למילה וללחוץ על התמונה הנכונה.",
+          "hint": "טים השועל מקשיב יחד איתך. לחזור על המילה בשקט."
+        },
+        "ex-2": {
+          "prompt": "לקרוא את הביטוי ולבחור מילה לחלון.",
+          "hint": "טים מראה: המילה הנכונה מתארת את צבע הברווזון."
+        },
+        "ex-3": {
+          "prompt": "לחבר את המילים לתמונות המתאימות.",
+          "hint": "טים מציע: קודם לקרוא את המילה, ואז למצוא את התמונה שלה."
+        },
+        "ex-4": {
+          "prompt": "לקרוא את הביטוי ולבחור מילה לחלון.",
+          "hint": "טים רומז: הצבע בא לפני שם החיה."
+        },
+        "ex-5": {
+          "prompt": "להקשיב למילה ולבחור את האות הראשונה שלה.",
+          "hint": "טים לוחש: למתוח את הצליל הראשון ולמצוא את האות הנכונה."
+        },
+        "ex-6": {
+          "prompt": "להסתכל על התמונה ולמצוא את המילה שלה באנגלית.",
+          "hint": "טים אומר: לקרוא את כל המילים ולבחור את המתאימה ביותר."
+        }
+      },
+      "words": {
+        "big": {
+          "translation": "גדול"
+        },
+        "red": {
+          "translation": "אדום"
+        },
+        "blue": {
+          "translation": "כחול"
+        },
+        "green": {
+          "translation": "ירוק"
+        },
+        "small": {
+          "translation": "קטן"
+        },
+        "yellow": {
+          "translation": "צהוב"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "big",
+      "text": "big",
+      "spelling": "big",
+      "translation": "большой",
+      "imageId": "big-image",
+      "audioId": "big-audio"
+    },
+    {
+      "id": "small",
+      "text": "small",
+      "spelling": "small",
+      "translation": "маленький",
+      "imageId": "small-image",
+      "audioId": "small-audio"
+    },
+    {
+      "id": "red",
+      "text": "red",
+      "spelling": "red",
+      "translation": "красный",
+      "imageId": "red-image",
+      "audioId": "red-audio"
+    },
+    {
+      "id": "green",
+      "text": "green",
+      "spelling": "green",
+      "translation": "зелёный",
+      "imageId": "green-image",
+      "audioId": "green-audio"
+    },
+    {
+      "id": "yellow",
+      "text": "yellow",
+      "spelling": "yellow",
+      "translation": "жёлтый",
+      "imageId": "yellow-image",
+      "audioId": "yellow-audio"
+    },
+    {
+      "id": "blue",
+      "text": "blue",
+      "spelling": "blue",
+      "translation": "синий",
+      "imageId": "blue-image",
+      "audioId": "blue-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "big-image",
+      "path": "/v1/media/474e38f29422a941a483d041b1e41bfeb1d57473f17d2cfb5f043562aa981caf.png",
+      "kind": "image"
+    },
+    {
+      "id": "big-audio",
+      "path": "/v1/media/fa86bdf14cc726acbc526220ce3d50b40647075a65dd2711a45d0f3e3382dd99.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "small-image",
+      "path": "/v1/media/994015062a66f859a3d49bf75467ed1c4c87cff55f8438ebcd9091bf4f5acd00.png",
+      "kind": "image"
+    },
+    {
+      "id": "small-audio",
+      "path": "/v1/media/aaac9a3a5bac1d188ed151e7bff22ec38503e5644bb6db8ec56ad21ef6a6003f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "red-image",
+      "path": "/v1/media/25ede5fb9ec901be1d48b587dcc310c0d828e1c606822252e0ec9193f780c888.png",
+      "kind": "image"
+    },
+    {
+      "id": "red-audio",
+      "path": "/v1/media/9e7acf5d6618fcc270ae66f43069678193bb710b4d85b6c100faba0cd1408c6e.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "green-image",
+      "path": "/v1/media/da10e4d6e57690f85dcb1d70fab94e80514fe663b638e6be018695409c9a67f5.png",
+      "kind": "image"
+    },
+    {
+      "id": "green-audio",
+      "path": "/v1/media/247ab4e0eba9c48a6d022061321a6f0a1f333c2755fc8538aa11b53fa5e5999d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "yellow-image",
+      "path": "/v1/media/3ce5524e11b42315531b203dac774bd7474923f76dc3153ee9c6e6794f082510.png",
+      "kind": "image"
+    },
+    {
+      "id": "yellow-audio",
+      "path": "/v1/media/348bb02534a84bc813835629016a52733d28fcaa2f788ddc02e87a9db191364c.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "blue-image",
+      "path": "/v1/media/d22a8115d03583f1e8834558b111c0b50d043fa92dbca30768512aa01580a8c8.png",
+      "kind": "image"
+    },
+    {
+      "id": "blue-audio",
+      "path": "/v1/media/080af5533b73bdd57f425d4b813ad59df9f0ae79bc5270b4005c8d60c639b4d5.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-4-line-1-audio",
+      "path": "/v1/media/0c204e7689b2c893a798e93c491cd1777064665f9ad9cbb992d09ce11fd1cb7e.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-1-audio",
+      "path": "/v1/media/4648064a712071ce69bcb0e25f84e24b30a51342f4aec80d86e50627efca9c86.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Услышь слово и нажми на нужную картинку.",
+      "hint": "Тим лисёнок слушает вместе с тобой. Повтори слово тихо.",
+      "type": "listen-and-select",
+      "wordId": "red",
+      "choices": [
+        "small",
+        "big",
+        "yellow",
+        "red"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Прочитай фразу и выбери слово для окошка.",
+      "hint": "Тим показывает: нужное слово описывает цвет утёнка.",
+      "type": "fill-gap",
+      "before": "I see a",
+      "after": "duck.",
+      "options": [
+        {
+          "id": "yellow",
+          "text": "yellow",
+          "wordId": "yellow"
+        },
+        {
+          "id": "blue",
+          "text": "blue",
+          "wordId": "blue"
+        },
+        {
+          "id": "red",
+          "text": "red",
+          "wordId": "red"
+        },
+        {
+          "id": "green",
+          "text": "green",
+          "wordId": "green"
+        }
+      ],
+      "answerId": "yellow",
+      "audioId": "ex-6-line-1-audio"
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Соедини слова с подходящими картинками.",
+      "hint": "Тим советует: сначала прочитай слово, потом найди его картинку.",
+      "type": "match-pairs",
+      "wordIds": [
+        "big",
+        "small",
+        "green",
+        "yellow"
+      ],
+      "imageOrder": [
+        "big",
+        "green",
+        "small",
+        "yellow"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Прочитай фразу и выбери слово для окошка.",
+      "hint": "Тим подсказывает: цвет стоит перед названием зверя.",
+      "type": "fill-gap",
+      "before": "I see a big",
+      "after": "frog.",
+      "options": [
+        {
+          "id": "red",
+          "text": "red",
+          "wordId": "red"
+        },
+        {
+          "id": "blue",
+          "text": "blue",
+          "wordId": "blue"
+        },
+        {
+          "id": "yellow",
+          "text": "yellow",
+          "wordId": "yellow"
+        },
+        {
+          "id": "green",
+          "text": "green",
+          "wordId": "green"
+        }
+      ],
+      "answerId": "green",
+      "audioId": "ex-4-line-1-audio"
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Послушай слово и выбери его первую букву.",
+      "hint": "Тим шепчет: протяни первый звук и найди нужную букву.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "small"
+        },
+        {
+          "view": "audio",
+          "wordId": "small"
+        }
+      ],
+      "as": "letter",
+      "options": [
+        {
+          "id": "l3",
+          "letter": "r"
+        },
+        {
+          "id": "l2",
+          "letter": "b"
+        },
+        {
+          "id": "l1",
+          "letter": "s"
+        }
+      ],
+      "answerId": "l1"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Посмотри на картинку и найди её английское слово.",
+      "hint": "Тим говорит: прочитай все слова и выбери самое подходящее.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "blue"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "blue",
+          "wordId": "blue"
+        },
+        {
+          "id": "green",
+          "wordId": "green"
+        },
+        {
+          "id": "red",
+          "wordId": "red"
+        },
+        {
+          "id": "yellow",
+          "wordId": "yellow"
+        }
+      ],
+      "answerId": "blue"
+    }
+  ]
+}

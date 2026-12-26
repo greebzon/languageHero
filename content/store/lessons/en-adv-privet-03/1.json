@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-privet-03",
+  "version": 1,
+  "language": "en",
+  "title": "Чувства и семья",
+  "presentation": {
+    "intro": "Тим-лисёнок говорит: «Посмотри на семью: кто tired, кто hungry и кто улыбается?»",
+    "completionTitle": "Ты говоришь о чувствах!",
+    "completionMessage": "Отлично! Теперь ты умеешь сказать: “I am tired”, “I am hungry” и “My family”. Английские фразы уже звучат уверенно!"
+  },
+  "texts": {
+    "en": {
+      "title": "Feelings and Family",
+      "presentation": {
+        "intro": "Tim the fox says: “Look at the family: who is tired, who is hungry, and who is smiling?”",
+        "completionTitle": "You can talk about feelings!",
+        "completionMessage": "Great! Now you can say: “I am tired”, “I am hungry” and “My family”. Your English phrases sound confident already!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Read the translation and choose the English word.",
+          "hint": "Tim is smiling and jumping with joy."
+        },
+        "ex-2": {
+          "prompt": "Choose the word for the gap.",
+          "hint": "Tim is standing with his family, and everyone is very happy."
+        },
+        "ex-3": {
+          "prompt": "Match the words with the right pictures.",
+          "hint": "First find the picture, then read the word."
+        },
+        "ex-4": {
+          "prompt": "Choose the word for the gap.",
+          "hint": "Tim points to his tummy: it is time for a snack!"
+        },
+        "ex-5": {
+          "prompt": "Look at the picture and choose the word.",
+          "hint": "In the picture, Tim is with his mum, dad, brothers, or sisters."
+        },
+        "ex-6": {
+          "prompt": "Listen to the word and choose the picture.",
+          "hint": "Tim yawns after a long walk."
+        }
+      },
+      "words": {
+        "happy": {
+          "translation": "happy"
+        },
+        "tired": {
+          "translation": "tired"
+        },
+        "family": {
+          "translation": "family"
+        },
+        "hungry": {
+          "translation": "hungry"
+        }
+      }
+    },
+    "he": {
+      "title": "רגשות ומשפחה",
+      "presentation": {
+        "intro": "טים השועל אומר: ״להסתכל על המשפחה: מי tired, מי hungry ומי מחייך?״",
+        "completionTitle": "אפשר לדבר על רגשות!",
+        "completionMessage": "מצוין! עכשיו אפשר לומר: “I am tired”, “I am hungry” ו־“My family”. המשפטים באנגלית כבר נשמעים בטוחים!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "לקרוא את התרגום ולבחור את המילה באנגלית.",
+          "hint": "טים מחייך וקופץ משמחה."
+        },
+        "ex-2": {
+          "prompt": "לבחור מילה למקום הריק.",
+          "hint": "טים עומד ליד המשפחה, וכולם שמחים מאוד."
+        },
+        "ex-3": {
+          "prompt": "לחבר את המילים לתמונות המתאימות.",
+          "hint": "קודם למצוא את התמונה, ואז לקרוא את המילה."
+        },
+        "ex-4": {
+          "prompt": "לבחור מילה למקום הריק.",
+          "hint": "טים מצביע על הבטן: הגיע זמן לנשנוש!"
+        },
+        "ex-5": {
+          "prompt": "להסתכל על התמונה ולבחור את המילה.",
+          "hint": "בתמונה טים עם אמא, אבא, אחים או אחיות."
+        },
+        "ex-6": {
+          "prompt": "להקשיב למילה ולבחור את התמונה.",
+          "hint": "טים מפהק אחרי טיול ארוך."
+        }
+      },
+      "words": {
+        "happy": {
+          "translation": "שמח, מאושר"
+        },
+        "tired": {
+          "translation": "עייף"
+        },
+        "family": {
+          "translation": "משפחה"
+        },
+        "hungry": {
+          "translation": "רעב"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "happy",
+      "text": "happy",
+      "spelling": "happy",
+      "translation": "счастливый, радостный",
+      "imageId": "happy-image",
+      "audioId": "happy-audio"
+    },
+    {
+      "id": "tired",
+      "text": "tired",
+      "spelling": "tired",
+      "translation": "уставший",
+      "imageId": "tired-image",
+      "audioId": "tired-audio"
+    },
+    {
+      "id": "hungry",
+      "text": "hungry",
+      "spelling": "hungry",
+      "translation": "голодный",
+      "imageId": "hungry-image",
+      "audioId": "hungry-audio"
+    },
+    {
+      "id": "family",
+      "text": "family",
+      "spelling": "family",
+      "translation": "семья",
+      "imageId": "family-image",
+      "audioId": "family-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "happy-image",
+      "path": "/v1/media/bf5abe85e4f344f0558cf1fb31f9cdcce72fb3a67fe09eef4e6458c161041c25.png",
+      "kind": "image"
+    },
+    {
+      "id": "happy-audio",
+      "path": "/v1/media/e51947147e8129cf8f0845ec8f33ee971e4fa6ee55533b3e83c318a2b4790f97.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "tired-image",
+      "path": "/v1/media/5d1292cbc154de3461361d7e5c2112e21f74ddc145666cdb0ea480d4561f225a.png",
+      "kind": "image"
+    },
+    {
+      "id": "tired-audio",
+      "path": "/v1/media/d4b2088d84b44c456ed0ec872041fa6261663382dd559c80d6f45111246dcd91.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "hungry-image",
+      "path": "/v1/media/d13b50532dab536eb3ae935093bbc0c5c060e9a45e73e7ac3127a085093b5cef.png",
+      "kind": "image"
+    },
+    {
+      "id": "hungry-audio",
+      "path": "/v1/media/96e07bb4a43ee20e898dd8fd9e2f7f88c05b2c3263d7c777348b5871d055606c.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "family-image",
+      "path": "/v1/media/a48c30b794994123a90e59a4ee69019efbbce89a245b8afcbdf5b03f184e2662.png",
+      "kind": "image"
+    },
+    {
+      "id": "family-audio",
+      "path": "/v1/media/8a6424d74ec773a5fed22497f3330c0cb23b41dcac888d8b264613b9ecbb3479.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-1-audio",
+      "path": "/v1/media/305c4a4cb988c08ac5d9eb41c059e4e48ddab886fe455197286cdaf73146d262.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-1-audio",
+      "path": "/v1/media/694d8a76afe5671dada4033c82fcd8e2a14ef33504817dcaf398410b26ab7f19.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Прочитай перевод и выбери английское слово.",
+      "hint": "Тим улыбается и прыгает от радости.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "translation",
+          "wordId": "happy"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "tired",
+          "wordId": "tired"
+        },
+        {
+          "id": "happy",
+          "wordId": "happy"
+        },
+        {
+          "id": "hungry",
+          "wordId": "hungry"
+        },
+        {
+          "id": "family",
+          "wordId": "family"
+        }
+      ],
+      "answerId": "happy"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Тим стоит рядом с родными и всем очень радостно.",
+      "type": "fill-gap",
+      "before": "My family is",
+      "after": ".",
+      "options": [
+        {
+          "id": "tired",
+          "text": "tired",
+          "wordId": "tired"
+        },
+        {
+          "id": "family",
+          "text": "family",
+          "wordId": "family"
+        },
+        {
+          "id": "happy",
+          "text": "happy",
+          "wordId": "happy"
+        },
+        {
+          "id": "hungry",
+          "text": "hungry",
+          "wordId": "hungry"
+        }
+      ],
+      "answerId": "happy",
+      "audioId": "ex-5-line-1-audio"
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Соедини слова с подходящими картинками.",
+      "hint": "Сначала найди картинку, потом прочитай слово.",
+      "type": "match-pairs",
+      "wordIds": [
+        "happy",
+        "tired",
+        "hungry",
+        "family"
+      ],
+      "imageOrder": [
+        "family",
+        "tired",
+        "happy",
+        "hungry"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Тим показывает на живот: пора перекусить!",
+      "type": "fill-gap",
+      "before": "I am very",
+      "after": ".",
+      "options": [
+        {
+          "id": "happy",
+          "text": "happy",
+          "wordId": "happy"
+        },
+        {
+          "id": "hungry",
+          "text": "hungry",
+          "wordId": "hungry"
+        },
+        {
+          "id": "tired",
+          "text": "tired",
+          "wordId": "tired"
+        },
+        {
+          "id": "family",
+          "text": "family",
+          "wordId": "family"
+        }
+      ],
+      "answerId": "hungry",
+      "audioId": "ex-1-line-1-audio"
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Посмотри на картинку и выбери слово.",
+      "hint": "На картинке Тим вместе с мамой, папой, братьями или сёстрами.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "family"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "hungry",
+          "wordId": "hungry"
+        },
+        {
+          "id": "tired",
+          "wordId": "tired"
+        },
+        {
+          "id": "family",
+          "wordId": "family"
+        },
+        {
+          "id": "happy",
+          "wordId": "happy"
+        }
+      ],
+      "answerId": "family"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Послушай слово и выбери картинку.",
+      "hint": "Тим зевает после долгой прогулки.",
+      "type": "listen-and-select",
+      "wordId": "tired",
+      "choices": [
+        "happy",
+        "family",
+        "tired",
+        "hungry"
+      ]
+    }
+  ]
+}

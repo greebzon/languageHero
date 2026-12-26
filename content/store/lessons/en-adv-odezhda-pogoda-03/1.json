@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-odezhda-pogoda-03",
+  "version": 1,
+  "language": "en",
+  "title": "Холодный день",
+  "presentation": {
+    "intro": "Тим-лисёнок говорит: «На улице прохладно. Давай найдём тёплые вещи!»",
+    "completionTitle": "Тёплый наряд готово!",
+    "completionMessage": "Отлично! Ты умеешь назвать cold, hat, coat и boots. Теперь ты подберёшь одежду для холодного дня."
+  },
+  "texts": {
+    "en": {
+      "title": "A Cold Day",
+      "presentation": {
+        "intro": "Tim the fox says: “It is chilly outside. Let’s find warm clothes!”",
+        "completionTitle": "Your warm outfit is ready!",
+        "completionMessage": "Great! You can name cold, hat, coat, and boots. Now you can choose clothes for a cold day."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen and choose the picture.",
+          "hint": "Tim says: You wear this thing on your head."
+        },
+        "ex-2": {
+          "prompt": "Choose the word for the gap.",
+          "hint": "Tim says: You wear this long, warm thing on top."
+        },
+        "ex-3": {
+          "prompt": "Match the words to the pictures.",
+          "hint": "Tim says: Find clothes for a cold day."
+        },
+        "ex-4": {
+          "prompt": "Choose the word for the gap.",
+          "hint": "Tim says: On a day like this, you want to get warm outside."
+        },
+        "ex-5": {
+          "prompt": "Listen to the word and choose the first letter.",
+          "hint": "Tim says: Listen to the very start of the word."
+        },
+        "ex-6": {
+          "prompt": "Read the word and choose its picture.",
+          "hint": "Tim says: This word is about very cold weather."
+        }
+      },
+      "words": {
+        "hat": {
+          "translation": "hat"
+        },
+        "coat": {
+          "translation": "coat"
+        },
+        "cold": {
+          "translation": "cold"
+        },
+        "boots": {
+          "translation": "boots"
+        }
+      }
+    },
+    "he": {
+      "title": "יום קר",
+      "presentation": {
+        "intro": "טים השועל אומר: ״קריר בחוץ. בואו נמצא בגדים חמים!״",
+        "completionTitle": "הבגד החם מוכן!",
+        "completionMessage": "כל הכבוד! אפשר להגיד cold, hat, coat ו-boots. עכשיו אפשר לבחור בגדים ליום קר."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב ולבחור את התמונה.",
+          "hint": "טים אומר: את הדבר הזה שמים על הראש."
+        },
+        "ex-2": {
+          "prompt": "לבחור מילה למקום הריק.",
+          "hint": "טים אומר: את הדבר הארוך והחם הזה לובשים מעל."
+        },
+        "ex-3": {
+          "prompt": "לחבר את המילים לתמונות.",
+          "hint": "טים אומר: למצוא בגדים ליום קר."
+        },
+        "ex-4": {
+          "prompt": "לבחור מילה למקום הריק.",
+          "hint": "טים מזכיר: ביום כזה רוצים להתחמם בחוץ."
+        },
+        "ex-5": {
+          "prompt": "להקשיב למילה ולבחור את האות הראשונה.",
+          "hint": "טים אומר: להקשיב ממש להתחלה של המילה."
+        },
+        "ex-6": {
+          "prompt": "לקרוא את המילה ולבחור את התמונה שלה.",
+          "hint": "טים אומר: המילה הזאת היא על מזג אוויר קר מאוד."
+        }
+      },
+      "words": {
+        "hat": {
+          "translation": "כובע"
+        },
+        "coat": {
+          "translation": "מעיל"
+        },
+        "cold": {
+          "translation": "קר"
+        },
+        "boots": {
+          "translation": "מגפיים"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "cold",
+      "text": "cold",
+      "spelling": "cold",
+      "translation": "холодно",
+      "imageId": "cold-image",
+      "audioId": "cold-audio"
+    },
+    {
+      "id": "hat",
+      "text": "hat",
+      "spelling": "hat",
+      "translation": "шапка",
+      "imageId": "hat-image",
+      "audioId": "hat-audio"
+    },
+    {
+      "id": "coat",
+      "text": "coat",
+      "spelling": "coat",
+      "translation": "пальто",
+      "imageId": "coat-image",
+      "audioId": "coat-audio"
+    },
+    {
+      "id": "boots",
+      "text": "boots",
+      "spelling": "boots",
+      "translation": "ботинки",
+      "imageId": "boots-image",
+      "audioId": "boots-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "cold-image",
+      "path": "/v1/media/f1e752086df396aafcf93629e3a49f36eeebb51387ba978189abcaedbd23344e.png",
+      "kind": "image"
+    },
+    {
+      "id": "cold-audio",
+      "path": "/v1/media/1e8ceb66e72a18512e821b95f0d3295216155eb672f1ee5be05f38d579cd2168.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "hat-image",
+      "path": "/v1/media/e4c3b9d22ec261ccbac336ba31a1d80e8deee703e53893ca196bc6ff248fa14c.png",
+      "kind": "image"
+    },
+    {
+      "id": "hat-audio",
+      "path": "/v1/media/d1c35b2e4910f8132807237c1fe635c5c78e27eaad7fd044c8dbb57a71dabfe2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "coat-image",
+      "path": "/v1/media/d5dd323925b52e091f3d7970384f4fedc17f4aa4a182cc7a4266f330052bd5c0.png",
+      "kind": "image"
+    },
+    {
+      "id": "coat-audio",
+      "path": "/v1/media/cc0ff401a9d1946e856663b6740cbd8d1d87856cdb31f52f963c393e0d0eb888.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "boots-image",
+      "path": "/v1/media/9a15d6e93d8a3f3ded11a420c78d6dcc89ed62fddb1fcba2b2ee6ffd65df3b9c.png",
+      "kind": "image"
+    },
+    {
+      "id": "boots-audio",
+      "path": "/v1/media/b54fdbf9bc1cf77a64e9bf1a5be87c3873cd8e137a05397421e34fd4870a94f4.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-1-audio",
+      "path": "/v1/media/6142d397046ba99c66b53e241241003e75b6ca58dcfdc4b4b4a47bd0e4552591.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-1-audio",
+      "path": "/v1/media/91e80e0b6e7003f1cec2bdbad16c3991c0ca0afaa8f49852cf628d15f2c59faf.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай и выбери картинку.",
+      "hint": "Тим советует: эту вещь надевают на голову.",
+      "type": "listen-and-select",
+      "wordId": "hat",
+      "choices": [
+        "cold",
+        "boots",
+        "coat",
+        "hat"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Тим говорит: эту длинную тёплую вещь надевают сверху.",
+      "type": "fill-gap",
+      "before": "Put on your",
+      "after": ".",
+      "options": [
+        {
+          "id": "cold",
+          "text": "cold",
+          "wordId": "cold"
+        },
+        {
+          "id": "hat",
+          "text": "hat",
+          "wordId": "hat"
+        },
+        {
+          "id": "coat",
+          "text": "coat",
+          "wordId": "coat"
+        },
+        {
+          "id": "boots",
+          "text": "boots",
+          "wordId": "boots"
+        }
+      ],
+      "answerId": "coat",
+      "audioId": "ex-6-line-1-audio"
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Соедини слова с картинками.",
+      "hint": "Тим говорит: найди одежду для холодного дня.",
+      "type": "match-pairs",
+      "wordIds": [
+        "hat",
+        "coat",
+        "boots"
+      ],
+      "imageOrder": [
+        "hat",
+        "coat",
+        "boots"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Тим напоминает: в такой день на улице хочется согреться.",
+      "type": "fill-gap",
+      "before": "It is",
+      "after": "today.",
+      "options": [
+        {
+          "id": "hat",
+          "text": "hat",
+          "wordId": "hat"
+        },
+        {
+          "id": "cold",
+          "text": "cold",
+          "wordId": "cold"
+        },
+        {
+          "id": "coat",
+          "text": "coat",
+          "wordId": "coat"
+        },
+        {
+          "id": "boots",
+          "text": "boots",
+          "wordId": "boots"
+        }
+      ],
+      "answerId": "cold",
+      "audioId": "ex-2-line-1-audio"
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Послушай слово и выбери первую букву.",
+      "hint": "Тим подсказывает: прислушайся к самому началу слова.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "boots"
+        },
+        {
+          "view": "audio",
+          "wordId": "boots"
+        }
+      ],
+      "as": "letter",
+      "options": [
+        {
+          "id": "l2",
+          "letter": "c"
+        },
+        {
+          "id": "l3",
+          "letter": "h"
+        },
+        {
+          "id": "l1",
+          "letter": "b"
+        }
+      ],
+      "answerId": "l1"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Прочитай слово и выбери его картинку.",
+      "hint": "Тим говорит: это слово про очень холодную погоду.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "text",
+          "wordId": "cold"
+        }
+      ],
+      "as": "image",
+      "options": [
+        {
+          "id": "coat",
+          "wordId": "coat"
+        },
+        {
+          "id": "cold",
+          "wordId": "cold"
+        },
+        {
+          "id": "hat",
+          "wordId": "hat"
+        },
+        {
+          "id": "boots",
+          "wordId": "boots"
+        }
+      ],
+      "answerId": "cold"
+    }
+  ]
+}

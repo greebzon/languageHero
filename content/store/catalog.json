@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": 15,
+  "revision": 16,
   "languages": [
     {
       "code": "en",
@@ -29,7 +29,7 @@
       "description": "Слушаем, играем и учим слова",
       "cover": {
         "id": "forest-cover",
-        "path": "/v1/media/8ec735ed253cb35bcff391345345c802a749edceb1b349308297a2838fc2870b.png",
+        "path": "/v1/media/86db2d0423479fc455c3c9c716e8fa4a9733e5f512d7c59871441d5db3301810.png",
         "kind": "image"
       },
       "texts": {
@@ -50,7 +50,7 @@
       "lessons": [
         {
           "id": "en-animals-01",
-          "version": 2,
+          "version": 3,
           "title": "Лесные друзья",
           "titles": {
             "en": "Forest Friends",
@@ -63,7 +63,7 @@
         },
         {
           "id": "en-animals-02",
-          "version": 2,
+          "version": 3,
           "title": "Кто спрятался?",
           "titles": {
             "en": "Who Is Hiding?",
@@ -76,7 +76,7 @@
         },
         {
           "id": "en-animals-03",
-          "version": 2,
+          "version": 3,
           "title": "Найди пары",
           "titles": {
             "en": "Find the Pairs",
@@ -89,7 +89,7 @@
         },
         {
           "id": "en-animals-04",
-          "version": 2,
+          "version": 3,
           "title": "Собери слова",
           "titles": {
             "en": "Build the Words",
@@ -102,7 +102,7 @@
         },
         {
           "id": "en-animals-05",
-          "version": 3,
+          "version": 4,
           "title": "Праздник в лесу",
           "titles": {
             "en": "A Party in the Forest",
@@ -123,7 +123,7 @@
       "description": "Слушаем, играем и учим слова",
       "cover": {
         "id": "zagadochnyy-les-x8yl-cover",
-        "path": "/v1/media/8ec735ed253cb35bcff391345345c802a749edceb1b349308297a2838fc2870b.png",
+        "path": "/v1/media/86db2d0423479fc455c3c9c716e8fa4a9733e5f512d7c59871441d5db3301810.png",
         "kind": "image"
       },
       "texts": {
@@ -144,7 +144,7 @@
       "lessons": [
         {
           "id": "he-zagadochnyy-les-x8yl-01",
-          "version": 1,
+          "version": 2,
           "title": "Лесные друзья",
           "titles": {
             "en": "Forest Friends",
@@ -157,7 +157,7 @@
         },
         {
           "id": "he-zagadochnyy-les-x8yl-02",
-          "version": 1,
+          "version": 2,
           "title": "Кто спрятался?",
           "titles": {
             "en": "Who Is Hiding?",
@@ -170,7 +170,7 @@
         },
         {
           "id": "he-zagadochnyy-les-x8yl-03",
-          "version": 1,
+          "version": 2,
           "title": "Найди пары",
           "titles": {
             "en": "Find the Pairs",
@@ -183,7 +183,7 @@
         },
         {
           "id": "he-zagadochnyy-les-x8yl-04",
-          "version": 1,
+          "version": 2,
           "title": "Собери слова",
           "titles": {
             "en": "Build Words",
@@ -196,7 +196,7 @@
         },
         {
           "id": "he-zagadochnyy-les-x8yl-05",
-          "version": 1,
+          "version": 2,
           "title": "Праздник в лесу",
           "titles": {
             "en": "Forest Party",
@@ -217,7 +217,7 @@
       "description": "Красный, синий, жёлтый — раскрашиваем мир вместе с Тимом",
       "cover": {
         "id": "colors-cover",
-        "path": "/v1/media/3db46ff69cd39d9e9d7894161143bec1e10a9b78360cde7c0e0b2294ab6cf8e9.png",
+        "path": "/v1/media/efb666c192c98f0fd82695384fcc684d2072a44188a1d24d9d43e7e4a757e528.png",
         "kind": "image"
       },
       "texts": {
@@ -238,7 +238,7 @@
       "lessons": [
         {
           "id": "en-colors-01",
-          "version": 2,
+          "version": 3,
           "title": "Яркие краски",
           "titles": {
             "en": "Bright Colors",
@@ -253,7 +253,7 @@
         },
         {
           "id": "en-colors-02",
-          "version": 2,
+          "version": 3,
           "title": "Нежные и спокойные цвета",
           "titles": {
             "en": "Soft and Calm Colors",
@@ -268,7 +268,80 @@
         },
         {
           "id": "en-colors-03",
-          "version": 2,
+          "version": 3,
+          "title": "Радужная мастерская",
+          "titles": {
+            "en": "Rainbow Workshop",
+            "he": "סדנת הקשת"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "he-tsveta-radugi-oxxf",
+      "language": "he",
+      "title": "Цвета радуги",
+      "description": "Красный, синий, жёлтый — раскрашиваем мир вместе с Тимом",
+      "cover": {
+        "id": "tsveta-radugi-oxxf-cover",
+        "path": "/v1/media/efb666c192c98f0fd82695384fcc684d2072a44188a1d24d9d43e7e4a757e528.png",
+        "kind": "image"
+      },
+      "texts": {
+        "en": {
+          "title": "Rainbow Colors",
+          "description": "Red, blue, yellow — color the world with Tim!"
+        },
+        "he": {
+          "title": "צבעי הקשת",
+          "description": "אדום, כחול, צהוב — צובעים את העולם עם טים!"
+        }
+      },
+      "locales": [
+        "ru",
+        "en",
+        "he"
+      ],
+      "lessons": [
+        {
+          "id": "he-tsveta-radugi-oxxf-01",
+          "version": 1,
+          "title": "Яркие краски",
+          "titles": {
+            "en": "Bright Colors",
+            "he": "צבעים בהירים"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-tsveta-radugi-oxxf-02",
+          "version": 1,
+          "title": "Нежные и спокойные цвета",
+          "titles": {
+            "en": "Soft and Calm Colors",
+            "he": "צבעים עדינים ורגועים"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-tsveta-radugi-oxxf-03",
+          "version": 1,
           "title": "Радужная мастерская",
           "titles": {
             "en": "Rainbow Workshop",
@@ -290,7 +363,7 @@
       "description": "Один, два, три — считаем игрушки, яблоки и звёзды",
       "cover": {
         "id": "numbers-cover",
-        "path": "/v1/media/71315ac24663a2174485751bd70fa208bf1102b5aa6ec2a319a218b8108d8d87.png",
+        "path": "/v1/media/7b063e90a2e7f9881235e52a5a58c567c22be25d11cc8e337846ea75869421a9.png",
         "kind": "image"
       },
       "texts": {
@@ -311,7 +384,7 @@
       "lessons": [
         {
           "id": "en-numbers-01",
-          "version": 2,
+          "version": 3,
           "title": "Считаем до четырёх",
           "titles": {
             "en": "Count to Four",
@@ -326,7 +399,7 @@
         },
         {
           "id": "en-numbers-02",
-          "version": 2,
+          "version": 3,
           "title": "Считаем до семи",
           "titles": {
             "en": "Counting to Seven",
@@ -341,7 +414,80 @@
         },
         {
           "id": "en-numbers-03",
-          "version": 2,
+          "version": 3,
+          "title": "Считаем до десяти",
+          "titles": {
+            "en": "Counting to Ten",
+            "he": "סופרים עד עשר"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "he-schitaem-do-desyati-cx0s",
+      "language": "he",
+      "title": "Считаем до десяти",
+      "description": "Один, два, три — считаем игрушки, яблоки и звёзды",
+      "cover": {
+        "id": "schitaem-do-desyati-cx0s-cover",
+        "path": "/v1/media/7b063e90a2e7f9881235e52a5a58c567c22be25d11cc8e337846ea75869421a9.png",
+        "kind": "image"
+      },
+      "texts": {
+        "en": {
+          "title": "Count to Ten",
+          "description": "One, two, three — count toys, apples, and stars"
+        },
+        "he": {
+          "title": "סופרים עד עשר",
+          "description": "אחת, שתיים, שלוש — סופרים צעצועים, תפוחים וכוכבים"
+        }
+      },
+      "locales": [
+        "ru",
+        "en",
+        "he"
+      ],
+      "lessons": [
+        {
+          "id": "he-schitaem-do-desyati-cx0s-01",
+          "version": 1,
+          "title": "Считаем до четырёх",
+          "titles": {
+            "en": "Counting to Four",
+            "he": "סופרים עד ארבע"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-schitaem-do-desyati-cx0s-02",
+          "version": 1,
+          "title": "Считаем до семи",
+          "titles": {
+            "en": "Counting to Seven",
+            "he": "סופרים עד שבע"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-schitaem-do-desyati-cx0s-03",
+          "version": 1,
           "title": "Считаем до десяти",
           "titles": {
             "en": "Counting to Ten",
@@ -363,7 +509,7 @@
       "description": "Мама, папа, бабушка — знакомимся с семьёй Тима",
       "cover": {
         "id": "family-cover",
-        "path": "/v1/media/2e0b6fdc2a35b9c5b83ac3801bd7449c2dc4d45286c18c79677323ebc35bd0a4.png",
+        "path": "/v1/media/45652209c79b0db90306b1b34ca356107b0c45692125a80696bb37b196531652.png",
         "kind": "image"
       },
       "texts": {
@@ -384,7 +530,7 @@
       "lessons": [
         {
           "id": "en-family-01",
-          "version": 2,
+          "version": 3,
           "title": "Мама, папа и малыш",
           "titles": {
             "en": "Mom, Dad and Baby",
@@ -399,7 +545,7 @@
         },
         {
           "id": "en-family-02",
-          "version": 2,
+          "version": 3,
           "title": "Брат и старшие родные",
           "titles": {
             "en": "Brother and Older Family Members",
@@ -414,7 +560,7 @@
         },
         {
           "id": "en-family-03",
-          "version": 2,
+          "version": 3,
           "title": "Тётя, дядя и друзья",
           "titles": {
             "en": "Aunt, Uncle and Friends",
@@ -429,7 +575,95 @@
         },
         {
           "id": "en-family-04",
-          "version": 2,
+          "version": 3,
+          "title": "Дом, родитель и улыбка",
+          "titles": {
+            "en": "Home, Parent, and Smile",
+            "he": "בית, הורה וחיוך"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "he-moya-semya-71o1",
+      "language": "he",
+      "title": "Моя семья",
+      "description": "Мама, папа, бабушка — знакомимся с семьёй Тима",
+      "cover": {
+        "id": "moya-semya-71o1-cover",
+        "path": "/v1/media/45652209c79b0db90306b1b34ca356107b0c45692125a80696bb37b196531652.png",
+        "kind": "image"
+      },
+      "texts": {
+        "en": {
+          "title": "My Family",
+          "description": "Mom, Dad, Grandma — meet Tim's family"
+        },
+        "he": {
+          "title": "המשפחה שלי",
+          "description": "אמא, אבא, סבתא — להכיר את המשפחה של טים"
+        }
+      },
+      "locales": [
+        "ru",
+        "en",
+        "he"
+      ],
+      "lessons": [
+        {
+          "id": "he-moya-semya-71o1-01",
+          "version": 1,
+          "title": "Мама, папа и малыш",
+          "titles": {
+            "en": "Mom, Dad, and Baby",
+            "he": "אמא, אבא ותינוק"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-moya-semya-71o1-02",
+          "version": 1,
+          "title": "Брат и старшие родные",
+          "titles": {
+            "en": "Brother and Older Family Members",
+            "he": "אח וקרובי משפחה מבוגרים"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-moya-semya-71o1-03",
+          "version": 1,
+          "title": "Тётя, дядя и друзья",
+          "titles": {
+            "en": "Aunt, Uncle, and Friends",
+            "he": "דודה, דוד וחברים"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-moya-semya-71o1-04",
+          "version": 1,
           "title": "Дом, родитель и улыбка",
           "titles": {
             "en": "Home, Parent, and Smile",
@@ -451,7 +685,7 @@
       "description": "Яблоко, хлеб, молоко — собираем вкусный обед",
       "cover": {
         "id": "food-cover",
-        "path": "/v1/media/01f1adae56c296196fe469c80a7f9ae03b69f25b7a212f81a79eba7cc7dc1887.png",
+        "path": "/v1/media/db50b7488fa3392735e9daca4ac991d6c99b78190ac5144cfaec9c62fc072373.png",
         "kind": "image"
       },
       "texts": {
@@ -472,7 +706,7 @@
       "lessons": [
         {
           "id": "en-food-01",
-          "version": 2,
+          "version": 3,
           "title": "Фрукты и хлеб",
           "titles": {
             "en": "Fruit and Bread",
@@ -487,7 +721,7 @@
         },
         {
           "id": "en-food-02",
-          "version": 2,
+          "version": 3,
           "title": "Угощение на обед",
           "titles": {
             "en": "Lunch Treats",
@@ -502,7 +736,7 @@
         },
         {
           "id": "en-food-03",
-          "version": 2,
+          "version": 3,
           "title": "Яркое меню",
           "titles": {
             "en": "Bright Menu",
@@ -517,11 +751,111 @@
         },
         {
           "id": "en-food-04",
-          "version": 2,
+          "version": 3,
           "title": "Напитки и перекус",
           "titles": {
             "en": "Drinks and Snacks",
             "he": "שתייה ונשנוש"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "he-ferma-zizo",
+      "language": "he",
+      "title": "Ферма",
+      "cover": {
+        "id": "ferma-zizo-cover",
+        "path": "/v1/media/3d0bb36b13dfc783c3734f35dfdd6f776a0b2ea1f8d3862557635a98cd254463.png",
+        "kind": "image"
+      },
+      "texts": {
+        "en": {
+          "title": "Farm"
+        },
+        "he": {
+          "title": "חווה"
+        }
+      },
+      "locales": [
+        "ru",
+        "en",
+        "he"
+      ],
+      "lessons": [
+        {
+          "id": "he-ferma-zizo-01",
+          "version": 1,
+          "title": "Урок 1: Ферма",
+          "titles": {
+            "en": "Lesson 1: Farm",
+            "he": "שיעור 1: חווה"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-ferma-zizo-02",
+          "version": 1,
+          "title": "Урок 2: Ферма",
+          "titles": {
+            "en": "Lesson 2: Farm",
+            "he": "שיעור 2: חווה"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-ferma-zizo-03",
+          "version": 1,
+          "title": "Что есть на ферме",
+          "titles": {
+            "en": "What Is on the Farm",
+            "he": "מה יש בחווה"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-ferma-zizo-04",
+          "version": 1,
+          "title": "Вкусный урожай",
+          "titles": {
+            "en": "Tasty Harvest",
+            "he": "יבול טעים"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-ferma-zizo-05",
+          "version": 1,
+          "title": "Цвета и фермерский день",
+          "titles": {
+            "en": "Colors and a Farm Day",
+            "he": "צבעים ויום בחווה"
           },
           "exerciseCount": 6,
           "requiredTypes": [
@@ -538,7 +872,7 @@
       "title": "Ферма",
       "cover": {
         "id": "farm-demo-cover",
-        "path": "/v1/media/68932bc27331380b3c1e51d95c7b25b0a85f0267bd8f09813cb10023b237f41e.png",
+        "path": "/v1/media/3d0bb36b13dfc783c3734f35dfdd6f776a0b2ea1f8d3862557635a98cd254463.png",
         "kind": "image"
       },
       "texts": {
@@ -557,7 +891,7 @@
       "lessons": [
         {
           "id": "en-farm-demo-01",
-          "version": 2,
+          "version": 3,
           "title": "Урок 1: Ферма",
           "titles": {
             "en": "Lesson 1: Farm",
@@ -572,7 +906,7 @@
         },
         {
           "id": "en-farm-demo-02",
-          "version": 2,
+          "version": 3,
           "title": "Урок 2: Ферма",
           "titles": {
             "en": "Lesson 2: Farm",
@@ -587,7 +921,7 @@
         },
         {
           "id": "en-farm-demo-03",
-          "version": 2,
+          "version": 3,
           "title": "Что есть на ферме",
           "titles": {
             "en": "What Is on the Farm",
@@ -602,7 +936,7 @@
         },
         {
           "id": "en-farm-demo-04",
-          "version": 3,
+          "version": 4,
           "title": "Вкусный урожай",
           "titles": {
             "en": "Tasty Harvest",
@@ -617,11 +951,99 @@
         },
         {
           "id": "en-farm-demo-05",
-          "version": 2,
+          "version": 3,
           "title": "Цвета и фермерский день",
           "titles": {
             "en": "Colors and a Farm Day",
             "he": "צבעים ויום בחווה"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "he-podvodnyy-mir-morskie-obitateli-k0dv",
+      "language": "he",
+      "title": "Подводный мир: Морские обитатели",
+      "description": "Глубоководные тайны и новые слова",
+      "cover": {
+        "id": "podvodnyy-mir-morskie-obitateli-k0dv-cover",
+        "path": "/v1/media/575d3b6dcb796db10093ecac6e145d31276df4f596b4485860db462500ff7fc6.png",
+        "kind": "image"
+      },
+      "texts": {
+        "en": {
+          "title": "Underwater World: Sea Friends",
+          "description": "Deep-sea secrets and new words"
+        },
+        "he": {
+          "title": "עולם המים: חיות ים",
+          "description": "סודות מהים ומילים חדשות"
+        }
+      },
+      "locales": [
+        "ru",
+        "en",
+        "he"
+      ],
+      "lessons": [
+        {
+          "id": "he-podvodnyy-mir-morskie-obitateli-k0dv-01",
+          "version": 1,
+          "title": "Друзья в волнах",
+          "titles": {
+            "en": "Friends in the Waves",
+            "he": "חברים בגלים"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-podvodnyy-mir-morskie-obitateli-k0dv-02",
+          "version": 1,
+          "title": "Плывём и играем",
+          "titles": {
+            "en": "Let’s Swim and Play",
+            "he": "שטים ומשחקים"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-podvodnyy-mir-morskie-obitateli-k0dv-03",
+          "version": 1,
+          "title": "Морские формы",
+          "titles": {
+            "en": "Sea Shapes",
+            "he": "צורות בים"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-podvodnyy-mir-morskie-obitateli-k0dv-04",
+          "version": 1,
+          "title": "Секреты морского дна",
+          "titles": {
+            "en": "Secrets of the Sea Floor",
+            "he": "סודות קרקעית הים"
           },
           "exerciseCount": 6,
           "requiredTypes": [
@@ -639,7 +1061,7 @@
       "description": "Глубоководные тайны и новые слова",
       "cover": {
         "id": "underwater-cover",
-        "path": "/v1/media/25030d3fa02b3d86fe9c6a469638dba08b0e5fd91b2f14c3e2b69c4dee07a1a0.png",
+        "path": "/v1/media/575d3b6dcb796db10093ecac6e145d31276df4f596b4485860db462500ff7fc6.png",
         "kind": "image"
       },
       "texts": {
@@ -660,7 +1082,7 @@
       "lessons": [
         {
           "id": "en-underwater-01",
-          "version": 2,
+          "version": 3,
           "title": "Друзья в волнах",
           "titles": {
             "en": "Friends in the Waves",
@@ -675,7 +1097,7 @@
         },
         {
           "id": "en-underwater-02",
-          "version": 2,
+          "version": 3,
           "title": "Плывём и играем",
           "titles": {
             "en": "Swim and Play",
@@ -690,7 +1112,7 @@
         },
         {
           "id": "en-underwater-03",
-          "version": 2,
+          "version": 3,
           "title": "Морские формы",
           "titles": {
             "en": "Sea Shapes",
@@ -705,11 +1127,99 @@
         },
         {
           "id": "en-underwater-04",
-          "version": 2,
+          "version": 3,
           "title": "Секреты морского дна",
           "titles": {
             "en": "Secrets of the Seabed",
             "he": "סודות קרקעית הים"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "he-kosmos-planety-i-zvezdy-w6bi",
+      "language": "he",
+      "title": "Космос: Планеты и звёзды",
+      "description": "Галактические приключения на английском",
+      "cover": {
+        "id": "kosmos-planety-i-zvezdy-w6bi-cover",
+        "path": "/v1/media/2ef6ac73b8007cceb58031f234a2df3f6c167080f715974873aa3976c4d97e25.png",
+        "kind": "image"
+      },
+      "texts": {
+        "en": {
+          "title": "Space: Planets and Stars",
+          "description": "Galaxy adventures in English"
+        },
+        "he": {
+          "title": "חלל: כוכבים וכוכבי לכת",
+          "description": "הרפתקאות בגלקסיה באנגלית"
+        }
+      },
+      "locales": [
+        "ru",
+        "en",
+        "he"
+      ],
+      "lessons": [
+        {
+          "id": "he-kosmos-planety-i-zvezdy-w6bi-01",
+          "version": 1,
+          "title": "Солнечная прогулка",
+          "titles": {
+            "en": "Sunny Walk",
+            "he": "טיול שמשי"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-kosmos-planety-i-zvezdy-w6bi-02",
+          "version": 1,
+          "title": "Экипаж в космосе",
+          "titles": {
+            "en": "Space Crew",
+            "he": "צוות בחלל"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-kosmos-planety-i-zvezdy-w6bi-03",
+          "version": 1,
+          "title": "Небесные находки",
+          "titles": {
+            "en": "Sky Finds",
+            "he": "מציאות בשמים"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "build-word",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "he-kosmos-planety-i-zvezdy-w6bi-04",
+          "version": 1,
+          "title": "Цвет и свет космоса",
+          "titles": {
+            "en": "Color and Light in Space",
+            "he": "צבע ואור בחלל"
           },
           "exerciseCount": 6,
           "requiredTypes": [
@@ -727,7 +1237,7 @@
       "description": "Галактические приключения на английском",
       "cover": {
         "id": "space-cover",
-        "path": "/v1/media/befd9f7683d461ad69dd4fc0bcf067c22f60b8b1f0f06470a22d30d8d239885e.png",
+        "path": "/v1/media/2ef6ac73b8007cceb58031f234a2df3f6c167080f715974873aa3976c4d97e25.png",
         "kind": "image"
       },
       "texts": {
@@ -748,7 +1258,7 @@
       "lessons": [
         {
           "id": "en-space-01",
-          "version": 2,
+          "version": 3,
           "title": "Солнечная прогулка",
           "titles": {
             "en": "Sunny Walk",
@@ -763,7 +1273,7 @@
         },
         {
           "id": "en-space-02",
-          "version": 2,
+          "version": 3,
           "title": "Экипаж в космосе",
           "titles": {
             "en": "Space Crew",
@@ -778,7 +1288,7 @@
         },
         {
           "id": "en-space-03",
-          "version": 2,
+          "version": 3,
           "title": "Небесные находки",
           "titles": {
             "en": "Sky Finds",
@@ -793,7 +1303,7 @@
         },
         {
           "id": "en-space-04",
-          "version": 2,
+          "version": 3,
           "title": "Цвет и свет космоса",
           "titles": {
             "en": "Color and Light in Space",
@@ -815,7 +1325,7 @@
       "description": "Анатомия человека",
       "cover": {
         "id": "anatomiya-598y-cover",
-        "path": "/v1/media/3fb2201735495a6d0c202ebbe78f75875da6e724a304504f021c505b31e72e30.png",
+        "path": "/v1/media/92910c2a66d6ea5a4271477b46c862eaf06839b1acf2a876c3f588c032771c47.png",
         "kind": "image"
       },
       "texts": {
@@ -836,7 +1346,7 @@
       "lessons": [
         {
           "id": "en-anatomiya-598y-01",
-          "version": 2,
+          "version": 3,
           "title": "Личико Тима",
           "titles": {
             "en": "Tim's Face",
@@ -851,7 +1361,7 @@
         },
         {
           "id": "en-anatomiya-598y-02",
-          "version": 2,
+          "version": 3,
           "title": "Улыбка и волосы",
           "titles": {
             "en": "Smile and Hair",
@@ -866,7 +1376,7 @@
         },
         {
           "id": "en-anatomiya-598y-03",
-          "version": 2,
+          "version": 3,
           "title": "Руки-помощники",
           "titles": {
             "en": "Helpful Hands",
@@ -881,7 +1391,7 @@
         },
         {
           "id": "en-anatomiya-598y-04",
-          "version": 2,
+          "version": 3,
           "title": "Шагаем вместе",
           "titles": {
             "en": "Let's Walk Together",
@@ -896,7 +1406,7 @@
         },
         {
           "id": "en-anatomiya-598y-05",
-          "version": 2,
+          "version": 3,
           "title": "Что внутри?",
           "titles": {
             "en": "What's Inside?",
@@ -907,6 +1417,663 @@
             "build-word",
             "listen-and-select",
             "match-pairs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-adv-kakoy-on",
+      "language": "en",
+      "title": "Какой он?",
+      "description": "Большой и маленький, красный и зелёный: описываем знакомых зверей и вещи",
+      "cover": {
+        "id": "adv-kakoy-on-cover",
+        "path": "/v1/media/b0b3991549ac5f54f0d1793dee47bf31f66740991831a46c797ce938633888ac.png",
+        "kind": "image"
+      },
+      "texts": {
+        "en": {
+          "title": "What is it like?",
+          "description": "Big and small, red and green: you describe animals and things you know."
+        },
+        "he": {
+          "title": "איך זה?",
+          "description": "גדול וקטן, אדום וירוק: מתארים חיות ודברים מוכרים."
+        }
+      },
+      "locales": [
+        "ru",
+        "en",
+        "he"
+      ],
+      "tier": "advanced",
+      "lessons": [
+        {
+          "id": "en-adv-kakoy-on-01",
+          "version": 1,
+          "title": "Большой или маленький?",
+          "titles": {
+            "en": "Big or small?",
+            "he": "גדול או קטן?"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "dialogue",
+            "fill-gap",
+            "scene-choice"
+          ]
+        },
+        {
+          "id": "en-adv-kakoy-on-02",
+          "version": 1,
+          "title": "Играем с цветами",
+          "titles": {
+            "en": "Let's Play with Colors",
+            "he": "משחקים עם צבעים"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "dialogue",
+            "fill-gap",
+            "listen-and-select"
+          ]
+        },
+        {
+          "id": "en-adv-kakoy-on-03",
+          "version": 1,
+          "title": "Собираем описания",
+          "titles": {
+            "en": "Build Descriptions",
+            "he": "מרכיבים תיאורים"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "fill-gap",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "en-adv-kakoy-on-04",
+          "version": 1,
+          "title": "Собери фразы",
+          "titles": {
+            "en": "Build Sentences",
+            "he": "לבנות משפטים"
+          },
+          "exerciseCount": 8,
+          "exerciseCounts": {
+            "6-7": 4,
+            "8-9": 4
+          },
+          "requiredTypes": [
+            "build-sentence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-adv-chto-ya-umeyu",
+      "language": "en",
+      "title": "Что я умею",
+      "description": "Я умею прыгать, плавать и летать. А кто ещё что умеет?",
+      "cover": {
+        "id": "adv-chto-ya-umeyu-cover",
+        "path": "/v1/media/0ff8aeee9e881d29a5a044d1ae5d3f29c129fead0cb65bc9ea93a036ddd11c98.png",
+        "kind": "image"
+      },
+      "texts": {
+        "en": {
+          "title": "What You Can Do",
+          "description": "You can jump, swim, and fly. What can others do?"
+        },
+        "he": {
+          "title": "מה אפשר לעשות",
+          "description": "אפשר לקפוץ, לשחות ולעוף. מה עוד אפשר לעשות?"
+        }
+      },
+      "locales": [
+        "ru",
+        "en",
+        "he"
+      ],
+      "tier": "advanced",
+      "lessons": [
+        {
+          "id": "en-adv-chto-ya-umeyu-01",
+          "version": 1,
+          "title": "Кто как движется?",
+          "titles": {
+            "en": "Who Moves How?",
+            "he": "מי זז איך?"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "dialogue",
+            "fill-gap",
+            "scene-choice"
+          ]
+        },
+        {
+          "id": "en-adv-chto-ya-umeyu-02",
+          "version": 1,
+          "title": "Фраза с can",
+          "titles": {
+            "en": "A sentence with can",
+            "he": "משפט עם can"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "dialogue",
+            "fill-gap",
+            "listen-and-select"
+          ]
+        },
+        {
+          "id": "en-adv-chto-ya-umeyu-03",
+          "version": 1,
+          "title": "Движения звериного клуба",
+          "titles": {
+            "en": "Animal Club Moves",
+            "he": "תנועות במועדון החיות"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "fill-gap",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "en-adv-chto-ya-umeyu-04",
+          "version": 1,
+          "title": "Собери фразы",
+          "titles": {
+            "en": "Build Phrases",
+            "he": "לבנות משפטים"
+          },
+          "exerciseCount": 8,
+          "exerciseCounts": {
+            "6-7": 4,
+            "8-9": 4
+          },
+          "requiredTypes": [
+            "build-sentence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-adv-gde-spryatalsya",
+      "language": "en",
+      "title": "Где спрятался?",
+      "description": "In, on, under, next to: ищем, куда спрятались игрушки и зверята",
+      "cover": {
+        "id": "adv-gde-spryatalsya-cover",
+        "path": "/v1/media/5324607db98029b83b620789b54665edb6574a1fd577d6ec3cacfe9c1048cea5.png",
+        "kind": "image"
+      },
+      "texts": {
+        "en": {
+          "title": "Where Is It?",
+          "description": "In, on, under, next to: find where toys and animals are hiding"
+        },
+        "he": {
+          "title": "איפה זה?",
+          "description": "בתוך, על, מתחת, ליד: למצוא איפה צעצועים וחיות מתחבאים"
+        }
+      },
+      "locales": [
+        "ru",
+        "en",
+        "he"
+      ],
+      "tier": "advanced",
+      "lessons": [
+        {
+          "id": "en-adv-gde-spryatalsya-01",
+          "version": 1,
+          "title": "Комната и новые вещи",
+          "titles": {
+            "en": "The Room and New Things",
+            "he": "החדר ודברים חדשים"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "dialogue",
+            "fill-gap",
+            "place-it",
+            "scene-choice"
+          ]
+        },
+        {
+          "id": "en-adv-gde-spryatalsya-02",
+          "version": 1,
+          "title": "Кто где сидит?",
+          "titles": {
+            "en": "Who Is Sitting Where?",
+            "he": "מי יושב איפה?"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "dialogue",
+            "fill-gap",
+            "listen-and-select"
+          ]
+        },
+        {
+          "id": "en-adv-gde-spryatalsya-03",
+          "version": 1,
+          "title": "Найди мяч и корзину",
+          "titles": {
+            "en": "Find the Ball and the Basket",
+            "he": "למצוא את הכדור ואת הסל"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "listen-and-select",
+            "match-pairs",
+            "place-it"
+          ]
+        },
+        {
+          "id": "en-adv-gde-spryatalsya-04",
+          "version": 1,
+          "title": "Собери фразы",
+          "titles": {
+            "en": "Build Phrases",
+            "he": "לבנות משפטים"
+          },
+          "exerciseCount": 8,
+          "exerciseCounts": {
+            "6-7": 4,
+            "8-9": 4
+          },
+          "requiredTypes": [
+            "build-sentence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-adv-skolko",
+      "language": "en",
+      "title": "Сколько?",
+      "description": "Один кот, две рыбки, три мяча: считаем и говорим, сколько",
+      "cover": {
+        "id": "adv-skolko-cover",
+        "path": "/v1/media/4e2804cee127562eb8cd5240b0b86a2a816587e34f24b0369b458929b10d819d.png",
+        "kind": "image"
+      },
+      "texts": {
+        "en": {
+          "title": "How Many?",
+          "description": "One cat, two fish, three balls: count and say how many"
+        },
+        "he": {
+          "title": "כמה?",
+          "description": "חתול אחד, שני דגים, שלושה כדורים: לספור ולומר כמה"
+        }
+      },
+      "locales": [
+        "ru",
+        "en",
+        "he"
+      ],
+      "tier": "advanced",
+      "lessons": [
+        {
+          "id": "en-adv-skolko-01",
+          "version": 1,
+          "title": "Считаем до четырёх",
+          "titles": {
+            "en": "Let's Count to Four",
+            "he": "סופרים עד ארבע"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "dialogue",
+            "fill-gap",
+            "scene-choice"
+          ]
+        },
+        {
+          "id": "en-adv-skolko-02",
+          "version": 1,
+          "title": "Пять и знакомые вещи",
+          "titles": {
+            "en": "Five and Familiar Things",
+            "he": "חמש ודברים מוכרים"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "dialogue",
+            "fill-gap",
+            "listen-and-select"
+          ]
+        },
+        {
+          "id": "en-adv-skolko-03",
+          "version": 1,
+          "title": "Сколько рыб и собак?",
+          "titles": {
+            "en": "How Many Fish and Dogs?",
+            "he": "כמה דגים וכלבים?"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "fill-gap",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "en-adv-skolko-04",
+          "version": 1,
+          "title": "Собери фразы",
+          "titles": {
+            "en": "Build Phrases",
+            "he": "לבנות משפטים"
+          },
+          "exerciseCount": 8,
+          "exerciseCounts": {
+            "6-7": 4,
+            "8-9": 4
+          },
+          "requiredTypes": [
+            "build-sentence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-adv-privet",
+      "language": "en",
+      "title": "Привет!",
+      "description": "Как тебя зовут? Как дела? Учимся отвечать Тиму",
+      "cover": {
+        "id": "adv-privet-cover",
+        "path": "/v1/media/78750edbcdb9200b84583c13726fab825b249c5cea07faa18e82f50fe93595a2.png",
+        "kind": "image"
+      },
+      "texts": {
+        "en": {
+          "title": "Hi!",
+          "description": "What’s your name? How are you? Learn to answer Tim."
+        },
+        "he": {
+          "title": "היי!",
+          "description": "איך קוראים לך? מה שלומך? בואו נלמד לענות לטים."
+        }
+      },
+      "locales": [
+        "ru",
+        "en",
+        "he"
+      ],
+      "tier": "advanced",
+      "lessons": [
+        {
+          "id": "en-adv-privet-01",
+          "version": 1,
+          "title": "Как тебя зовут?",
+          "titles": {
+            "en": "What is your name?",
+            "he": "איך קוראים לך?"
+          },
+          "exerciseCount": 4,
+          "requiredTypes": [
+            "choice",
+            "dialogue",
+            "fill-gap"
+          ]
+        },
+        {
+          "id": "en-adv-privet-02",
+          "version": 1,
+          "title": "Какое у тебя настроение?",
+          "titles": {
+            "en": "How do you feel?",
+            "he": "איך מרגישים?"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "dialogue",
+            "fill-gap",
+            "listen-and-select"
+          ]
+        },
+        {
+          "id": "en-adv-privet-03",
+          "version": 1,
+          "title": "Чувства и семья",
+          "titles": {
+            "en": "Feelings and Family",
+            "he": "רגשות ומשפחה"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "fill-gap",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "en-adv-privet-04",
+          "version": 1,
+          "title": "Собери фразы",
+          "titles": {
+            "en": "Build Sentences",
+            "he": "בונים משפטים"
+          },
+          "exerciseCount": 8,
+          "exerciseCounts": {
+            "6-7": 4,
+            "8-9": 4
+          },
+          "requiredTypes": [
+            "build-sentence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-adv-moy-den",
+      "language": "en",
+      "title": "Мой день",
+      "description": "Просыпаемся, едим, играем и ложимся спать",
+      "cover": {
+        "id": "adv-moy-den-cover",
+        "path": "/v1/media/a1fd44ab3c34a13a6645973dd26a5ef72ddc55111cabc340277145eb5498b839.png",
+        "kind": "image"
+      },
+      "texts": {
+        "en": {
+          "title": "My Day",
+          "description": "You wake up, eat, play, and go to bed"
+        },
+        "he": {
+          "title": "היום שלי",
+          "description": "קמים, אוכלים, משחקים והולכים לישון"
+        }
+      },
+      "locales": [
+        "ru",
+        "en",
+        "he"
+      ],
+      "tier": "advanced",
+      "lessons": [
+        {
+          "id": "en-adv-moy-den-01",
+          "version": 1,
+          "title": "Завтрак для Тима",
+          "titles": {
+            "en": "Tim's Breakfast",
+            "he": "ארוחת הבוקר של טים"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "dialogue",
+            "fill-gap",
+            "scene-choice"
+          ]
+        },
+        {
+          "id": "en-adv-moy-den-02",
+          "version": 1,
+          "title": "Игра с мячом",
+          "titles": {
+            "en": "Ball Game",
+            "he": "משחק בכדור"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "dialogue",
+            "fill-gap",
+            "listen-and-select"
+          ]
+        },
+        {
+          "id": "en-adv-moy-den-03",
+          "version": 1,
+          "title": "Тихий вечер",
+          "titles": {
+            "en": "Quiet Evening",
+            "he": "ערב שקט"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "fill-gap",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "en-adv-moy-den-04",
+          "version": 1,
+          "title": "Собери фразы",
+          "titles": {
+            "en": "Build Phrases",
+            "he": "מרכיבים משפטים"
+          },
+          "exerciseCount": 8,
+          "exerciseCounts": {
+            "6-7": 4,
+            "8-9": 4
+          },
+          "requiredTypes": [
+            "build-sentence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-adv-odezhda-pogoda",
+      "language": "en",
+      "title": "Одежда и погода",
+      "description": "Солнечно или дождливо? Надеваем шапку, куртку или шорты",
+      "cover": {
+        "id": "adv-odezhda-pogoda-cover",
+        "path": "/v1/media/987a656ce1f9abdc51973cd623424c0eed509b4514d25f3649f7c39c0df57a68.png",
+        "kind": "image"
+      },
+      "texts": {
+        "en": {
+          "title": "Clothes & Weather",
+          "description": "Sunny or rainy? Put on a hat, jacket, or shorts."
+        },
+        "he": {
+          "title": "בגדים ומזג אוויר",
+          "description": "שמש או גשם? לבחור כובע, מעיל או מכנסיים קצרים."
+        }
+      },
+      "locales": [
+        "ru",
+        "en",
+        "he"
+      ],
+      "tier": "advanced",
+      "lessons": [
+        {
+          "id": "en-adv-odezhda-pogoda-01",
+          "version": 1,
+          "title": "Солнечная прогулка",
+          "titles": {
+            "en": "Sunny Walk",
+            "he": "טיול שמשי"
+          },
+          "exerciseCount": 5,
+          "requiredTypes": [
+            "choice",
+            "dialogue",
+            "fill-gap",
+            "scene-choice"
+          ]
+        },
+        {
+          "id": "en-adv-odezhda-pogoda-02",
+          "version": 1,
+          "title": "Дождик и зонт",
+          "titles": {
+            "en": "Rain and an Umbrella",
+            "he": "גשם ומטרייה"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "dialogue",
+            "fill-gap",
+            "listen-and-select"
+          ]
+        },
+        {
+          "id": "en-adv-odezhda-pogoda-03",
+          "version": 1,
+          "title": "Холодный день",
+          "titles": {
+            "en": "A Cold Day",
+            "he": "יום קר"
+          },
+          "exerciseCount": 6,
+          "requiredTypes": [
+            "choice",
+            "fill-gap",
+            "listen-and-select",
+            "match-pairs"
+          ]
+        },
+        {
+          "id": "en-adv-odezhda-pogoda-04",
+          "version": 1,
+          "title": "Собери фразы",
+          "titles": {
+            "en": "Build Phrases",
+            "he": "לבנות משפטים"
+          },
+          "exerciseCount": 8,
+          "exerciseCounts": {
+            "6-7": 4,
+            "8-9": 4
+          },
+          "requiredTypes": [
+            "build-sentence"
           ]
         }
       ]

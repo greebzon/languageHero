@@ -1,0 +1,649 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-skolko-04",
+  "version": 1,
+  "language": "en",
+  "title": "Собери фразы",
+  "presentation": {
+    "intro": "Из знакомых слов получаются целые фразы. Давай попробуем!",
+    "completionTitle": "Фразы собраны!",
+    "completionMessage": "Теперь у тебя получается говорить целыми фразами. Тим в восторге!"
+  },
+  "texts": {
+    "en": {
+      "title": "Build Phrases",
+      "presentation": {
+        "intro": "You can make whole phrases from words you know. Let's try!",
+        "completionTitle": "Phrases Built!",
+        "completionMessage": "Now you can speak in whole phrases. Tim is excited!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Build the phrase: “I see two cats.”",
+          "hint": "Tim the fox: find the number, the cats, and the words that say you see them."
+        },
+        "ex-2": {
+          "prompt": "Build the phrase: “I see three apples.”",
+          "hint": "Tim the fox: there is a number and tasty apples here."
+        },
+        "ex-3": {
+          "prompt": "Build the phrase: “I see four fish.”",
+          "hint": "Tim the fox: find the number and the fish."
+        },
+        "ex-4": {
+          "prompt": "Build the phrase: “I see five dogs.”",
+          "hint": "Tim the fox: there is a number and dogs here."
+        },
+        "ex-5": {
+          "prompt": "Build the phrase: “The ball is under two cats.”",
+          "hint": "Tim the fox: the ball is hiding below, and there are two cats nearby."
+        },
+        "ex-6": {
+          "prompt": "Build the phrase: “Three apples are under the ball.”",
+          "hint": "Tim the fox: there are three apples, and they are below the ball."
+        },
+        "ex-7": {
+          "prompt": "Build the phrase: “How many fish?”",
+          "hint": "Tim the fox: this is a question about the number of fish."
+        },
+        "ex-8": {
+          "prompt": "Build the phrase: “The dogs are under the ball.”",
+          "hint": "Tim the fox: the dogs are below, and the ball is above them."
+        }
+      },
+      "words": {
+        "two": {
+          "translation": "two"
+        },
+        "ball": {
+          "translation": "ball"
+        },
+        "fish": {
+          "translation": "fish"
+        },
+        "five": {
+          "translation": "five"
+        },
+        "four": {
+          "translation": "four"
+        },
+        "three": {
+          "translation": "three"
+        }
+      }
+    },
+    "he": {
+      "title": "לבנות משפטים",
+      "presentation": {
+        "intro": "ממילים מוכרות אפשר לבנות משפטים שלמים. בואו ננסה!",
+        "completionTitle": "המשפטים מוכנים!",
+        "completionMessage": "עכשיו אפשר לדבר במשפטים שלמים. טים ממש מתלהב!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "לבנות את המשפט: ״אני רואה שני חתולים.״",
+          "hint": "טים השועל: למצוא את המספר, את החתולים ואת המילים שאומרות שרואים אותם."
+        },
+        "ex-2": {
+          "prompt": "לבנות את המשפט: ״אני רואה שלושה תפוחים.״",
+          "hint": "טים השועל: יש כאן מספר ותפוחים טעימים."
+        },
+        "ex-3": {
+          "prompt": "לבנות את המשפט: ״אני רואה ארבעה דגים.״",
+          "hint": "טים השועל: למצוא את המספר ואת הדגים."
+        },
+        "ex-4": {
+          "prompt": "לבנות את המשפט: ״אני רואה חמישה כלבים.״",
+          "hint": "טים השועל: יש כאן מספר וכלבים."
+        },
+        "ex-5": {
+          "prompt": "לבנות את המשפט: ״הכדור נמצא מתחת לשני חתולים.״",
+          "hint": "טים השועל: הכדור מתחבא למטה, ולידו יש שני חתולים."
+        },
+        "ex-6": {
+          "prompt": "לבנות את המשפט: ״שלושה תפוחים נמצאים מתחת לכדור.״",
+          "hint": "טים השועל: יש שלושה תפוחים, והם למטה ליד הכדור."
+        },
+        "ex-7": {
+          "prompt": "לבנות את המשפט: ״כמה דגים?״",
+          "hint": "טים השועל: זו שאלה על מספר הדגים."
+        },
+        "ex-8": {
+          "prompt": "לבנות את המשפט: ״הכלבים נמצאים מתחת לכדור.״",
+          "hint": "טים השועל: הכלבים למטה, והכדור מעליהם."
+        }
+      },
+      "words": {
+        "two": {
+          "translation": "שניים"
+        },
+        "ball": {
+          "translation": "כדור"
+        },
+        "fish": {
+          "translation": "דג"
+        },
+        "five": {
+          "translation": "חמישה"
+        },
+        "four": {
+          "translation": "ארבעה"
+        },
+        "three": {
+          "translation": "שלושה"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "two",
+      "text": "two",
+      "spelling": "two",
+      "translation": "два",
+      "imageId": "two-image",
+      "audioId": "two-audio"
+    },
+    {
+      "id": "three",
+      "text": "three",
+      "spelling": "three",
+      "translation": "три",
+      "imageId": "three-image",
+      "audioId": "three-audio"
+    },
+    {
+      "id": "four",
+      "text": "four",
+      "spelling": "four",
+      "translation": "четыре",
+      "imageId": "four-image",
+      "audioId": "four-audio"
+    },
+    {
+      "id": "five",
+      "text": "five",
+      "spelling": "five",
+      "translation": "пять",
+      "imageId": "five-image",
+      "audioId": "five-audio"
+    },
+    {
+      "id": "ball",
+      "text": "ball",
+      "spelling": "ball",
+      "translation": "мяч",
+      "imageId": "ball-image",
+      "audioId": "ball-audio"
+    },
+    {
+      "id": "fish",
+      "text": "fish",
+      "spelling": "fish",
+      "translation": "рыба",
+      "imageId": "fish-image",
+      "audioId": "fish-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "two-image",
+      "path": "/v1/media/bda23a07eba53690085529d8b39fc27d5ec0e7d5ebf2cecdb930aa63704e7d59.png",
+      "kind": "image"
+    },
+    {
+      "id": "two-audio",
+      "path": "/v1/media/2e297c1569848cf588ded278b0b5ff51d5e8f117403467952f3c9a20932452a9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "three-image",
+      "path": "/v1/media/2951f2a2311e53a53441b08fb0b9a5ea9b9117aa83014aae3d2dcd449fa93e72.png",
+      "kind": "image"
+    },
+    {
+      "id": "three-audio",
+      "path": "/v1/media/767a9252f4cadbfdbf0307a6fa1c371edda7af9e90611708f11126eb6916aa59.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "four-image",
+      "path": "/v1/media/ec32877b635739fcd30fd95867289b676bd42636b0cccc7a55382393e78d9136.png",
+      "kind": "image"
+    },
+    {
+      "id": "four-audio",
+      "path": "/v1/media/29fdcd742aa581f43d5549809fe3c1f880669b5efd7f262d7b26c20a3b1ab5ab.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "five-image",
+      "path": "/v1/media/bf867904838b459ea12ac10169be9fb95d33f9c93fa4ec5dc90d54bf6b388c8b.png",
+      "kind": "image"
+    },
+    {
+      "id": "five-audio",
+      "path": "/v1/media/28c83ce111db7d1233b4a1df78b1d28aed42af024b2e30ada2bc15879ce6ec92.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ball-image",
+      "path": "/v1/media/2f82a21301d58dde382000d216b04c455276c517c7642de311b8cdac20e83a30.png",
+      "kind": "image"
+    },
+    {
+      "id": "ball-audio",
+      "path": "/v1/media/33442c5e28d780104610e5de3140f6bdae0d03cff79879e788e459a9e657d6b8.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "fish-image",
+      "path": "/v1/media/0913401706aca51c9865d2b4b1ad31d19a4f665f1c7f60954b6dfee0dd973c6f.png",
+      "kind": "image"
+    },
+    {
+      "id": "fish-audio",
+      "path": "/v1/media/5874895137bab683097569f46a68dc170eaf214136c926a20ce9a440e3ae6a56.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-1-audio",
+      "path": "/v1/media/07b4e7c47c69bf97f866f117c7c11b9b0a497d66596b5f674a541ef8b0a4a14f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-2-audio",
+      "path": "/v1/media/da6985f53fbab551e3b34e6bbabc1e5dd43ad501d7e581cbb45c438fa49fe0bb.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-3-audio",
+      "path": "/v1/media/3b06b6dab242fa175e3f4e9bb4e06f4b54a6d5f69635f774a38eef719b3cca38.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-4-audio",
+      "path": "/v1/media/578e8a84cd4dbddf63d429c8296821d3becd8c2a1586b292287b9557b5c31b5c.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-5-audio",
+      "path": "/v1/media/fd7272771f666a3d49b1d4ca031ed1ded3a1307aae48d14756f0904a8f071e6f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-6-audio",
+      "path": "/v1/media/e22494931afbb4d91967e4b9149ba5f8456d0b313c2554f18afd654288ba2b20.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-7-audio",
+      "path": "/v1/media/96720d676a51d4ff6cf74ea0d4a7b1133c8f17c8bf1fb9f05facd58ee9e657c4.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-8-audio",
+      "path": "/v1/media/90151901c6df1fbaf6a8f68215a14ce438761c986f67339bd54dc62255fee665.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Собери фразу: «Я вижу двух котов.»",
+      "hint": "Тим-лисёнок: найди число, котов и слова про то, что ты их видишь.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w4",
+          "text": "cats"
+        },
+        {
+          "id": "w2",
+          "text": "see"
+        },
+        {
+          "id": "w5",
+          "text": "apples"
+        },
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w3",
+          "text": "two",
+          "wordId": "two"
+        }
+      ],
+      "answer": [
+        "i",
+        "see",
+        "two",
+        "cats"
+      ],
+      "audioId": "sentence-1-audio"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Собери фразу: «Я вижу три яблока.»",
+      "hint": "Тим-лисёнок: здесь есть число и вкусные яблоки.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w2",
+          "text": "see"
+        },
+        {
+          "id": "w5",
+          "text": "cats"
+        },
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w4",
+          "text": "apples"
+        },
+        {
+          "id": "w3",
+          "text": "three",
+          "wordId": "three"
+        }
+      ],
+      "answer": [
+        "i",
+        "see",
+        "three",
+        "apples"
+      ],
+      "audioId": "sentence-2-audio"
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери фразу: «Я вижу четыре рыбы.»",
+      "hint": "Тим-лисёнок: найди число и рыбок.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w2",
+          "text": "see"
+        },
+        {
+          "id": "w3",
+          "text": "four",
+          "wordId": "four"
+        },
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w4",
+          "text": "fish",
+          "wordId": "fish"
+        },
+        {
+          "id": "w5",
+          "text": "dogs"
+        }
+      ],
+      "answer": [
+        "i",
+        "see",
+        "four",
+        "fish"
+      ],
+      "audioId": "sentence-3-audio"
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Собери фразу: «Я вижу пять собак.»",
+      "hint": "Тим-лисёнок: здесь есть число и собаки.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w5",
+          "text": "balls"
+        },
+        {
+          "id": "w2",
+          "text": "see"
+        },
+        {
+          "id": "w4",
+          "text": "dogs"
+        },
+        {
+          "id": "w3",
+          "text": "five",
+          "wordId": "five"
+        }
+      ],
+      "answer": [
+        "i",
+        "see",
+        "five",
+        "dogs"
+      ],
+      "audioId": "sentence-4-audio"
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Собери фразу: «Мяч находится под двумя котами.»",
+      "hint": "Тим-лисёнок: мяч спрятался внизу, а рядом есть два кота.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w3",
+          "text": "is"
+        },
+        {
+          "id": "w7",
+          "text": "apples"
+        },
+        {
+          "id": "w2",
+          "text": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "w6",
+          "text": "cats"
+        },
+        {
+          "id": "w5",
+          "text": "two",
+          "wordId": "two"
+        },
+        {
+          "id": "w4",
+          "text": "under"
+        },
+        {
+          "id": "w8",
+          "text": "many"
+        }
+      ],
+      "answer": [
+        "the",
+        "ball",
+        "is",
+        "under",
+        "two",
+        "cats"
+      ],
+      "audioId": "sentence-5-audio"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери фразу: «Три яблока находятся под мячом.»",
+      "hint": "Тим-лисёнок: яблок три, и они лежат внизу у мяча.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w2",
+          "text": "apples"
+        },
+        {
+          "id": "w3",
+          "text": "are"
+        },
+        {
+          "id": "w5",
+          "text": "the"
+        },
+        {
+          "id": "w8",
+          "text": "is"
+        },
+        {
+          "id": "w7",
+          "text": "cats"
+        },
+        {
+          "id": "w1",
+          "text": "three",
+          "wordId": "three"
+        },
+        {
+          "id": "w4",
+          "text": "under"
+        },
+        {
+          "id": "w6",
+          "text": "ball",
+          "wordId": "ball"
+        }
+      ],
+      "answer": [
+        "three",
+        "apples",
+        "are",
+        "under",
+        "the",
+        "ball"
+      ],
+      "audioId": "sentence-6-audio"
+    },
+    {
+      "id": "ex-7",
+      "prompt": "Собери фразу: «Сколько рыб?»",
+      "hint": "Тим-лисёнок: это вопрос о количестве рыбок.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w2",
+          "text": "many"
+        },
+        {
+          "id": "w5",
+          "text": "dogs"
+        },
+        {
+          "id": "w4",
+          "text": "the"
+        },
+        {
+          "id": "w1",
+          "text": "how"
+        },
+        {
+          "id": "w3",
+          "text": "fish",
+          "wordId": "fish"
+        }
+      ],
+      "answer": [
+        "how",
+        "many",
+        "fish"
+      ],
+      "audioId": "sentence-7-audio"
+    },
+    {
+      "id": "ex-8",
+      "prompt": "Собери фразу: «Собаки находятся под мячом.»",
+      "hint": "Тим-лисёнок: собаки внизу, а мяч над ними.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w6",
+          "text": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "w8",
+          "text": "see"
+        },
+        {
+          "id": "w2",
+          "text": "dogs"
+        },
+        {
+          "id": "w5",
+          "text": "the"
+        },
+        {
+          "id": "w4",
+          "text": "under"
+        },
+        {
+          "id": "w7",
+          "text": "three",
+          "wordId": "three"
+        },
+        {
+          "id": "w3",
+          "text": "are"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        }
+      ],
+      "answer": [
+        "the",
+        "dogs",
+        "are",
+        "under",
+        "the",
+        "ball"
+      ],
+      "audioId": "sentence-8-audio"
+    }
+  ]
+}

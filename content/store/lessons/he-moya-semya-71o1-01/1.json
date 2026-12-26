@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 2,
+  "id": "he-moya-semya-71o1-01",
+  "version": 1,
+  "language": "he",
+  "title": "Мама, папа и малыш",
+  "presentation": {
+    "intro": "Тим говорит: «Давай познакомимся с твоей семьёй и скажем новые слова вместе!»",
+    "completionTitle": "Отличное знакомство!",
+    "completionMessage": "Ты уже умеешь говорить на иврите: мама, папа, сестра и малыш. Здорово получилось!"
+  },
+  "texts": {
+    "en": {
+      "title": "Mom, Dad, and Baby",
+      "presentation": {
+        "intro": "Tim says: “Let’s get to know your family and say new words together!”",
+        "completionTitle": "Great meeting!",
+        "completionMessage": "You can already say in Hebrew: mom, dad, sister, and baby. Great job!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen to the word and choose the right picture.",
+          "hint": "Tim the fox says: listen carefully and tap the right person."
+        },
+        "ex-2": {
+          "prompt": "Match the Hebrew words to the pictures.",
+          "hint": "Tim the fox says: name each person, then find the pair."
+        },
+        "ex-3": {
+          "prompt": "Build the word from letters.",
+          "hint": "Tim the fox says: this is the smallest family member."
+        },
+        "ex-4": {
+          "prompt": "Listen to the word and choose the right picture.",
+          "hint": "Tim the fox says: look carefully and find the right person in the picture."
+        },
+        "ex-5": {
+          "prompt": "Match the Hebrew words to the pictures.",
+          "hint": "Tim the fox says: don’t rush, check every pair."
+        },
+        "ex-6": {
+          "prompt": "Build the word from letters.",
+          "hint": "Tim the fox says: this is a girl in the family, not a mom."
+        }
+      },
+      "words": {
+        "baby": {
+          "translation": "baby"
+        },
+        "father": {
+          "translation": "dad"
+        },
+        "mother": {
+          "translation": "mom"
+        },
+        "sister": {
+          "translation": "sister"
+        }
+      }
+    },
+    "he": {
+      "title": "אמא, אבא ותינוק",
+      "presentation": {
+        "intro": "טים אומר: ״בואו נכיר את המשפחה שלך ונגיד יחד מילים חדשות!״",
+        "completionTitle": "היכרות נהדרת!",
+        "completionMessage": "כבר יודעים לומר בעברית: אמא, אבא, אחות ותינוק. כל הכבוד!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב למילה ולבחור את התמונה הנכונה.",
+          "hint": "טים השועל הקטן רומז: להקשיב היטב וללחוץ על האדם הנכון."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים בעברית לתמונות.",
+          "hint": "טים השועל הקטן מציע: קודם לומר מי כל אחד, ואז למצוא זוג."
+        },
+        "ex-3": {
+          "prompt": "לבנות את המילה מאותיות.",
+          "hint": "טים השועל הקטן רומז: זה בן המשפחה הכי קטן."
+        },
+        "ex-4": {
+          "prompt": "להקשיב למילה ולבחור את התמונה הנכונה.",
+          "hint": "טים השועל הקטן אומר: להסתכל היטב ולמצוא את הדמות המתאימה בתמונה."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים בעברית לתמונות.",
+          "hint": "טים השועל הקטן מציע: לא למהר ולבדוק כל זוג."
+        },
+        "ex-6": {
+          "prompt": "לבנות את המילה מאותיות.",
+          "hint": "טים השועל הקטן רומז: זו ילדה במשפחה, לא אמא."
+        }
+      },
+      "words": {
+        "baby": {
+          "translation": "תינוק"
+        },
+        "father": {
+          "translation": "אבא"
+        },
+        "mother": {
+          "translation": "אמא"
+        },
+        "sister": {
+          "translation": "אחות"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "mother",
+      "text": "אמא",
+      "spelling": "אמא",
+      "translation": "мама",
+      "imageId": "mother-image",
+      "audioId": "mother-audio"
+    },
+    {
+      "id": "father",
+      "text": "אבא",
+      "spelling": "אבא",
+      "translation": "папа",
+      "imageId": "father-image",
+      "audioId": "father-audio"
+    },
+    {
+      "id": "sister",
+      "text": "אחות",
+      "spelling": "אחות",
+      "translation": "сестра",
+      "imageId": "sister-image",
+      "audioId": "sister-audio"
+    },
+    {
+      "id": "baby",
+      "text": "תינוק",
+      "spelling": "תינוק",
+      "translation": "малыш",
+      "imageId": "baby-image",
+      "audioId": "baby-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "mother-image",
+      "path": "/v1/media/ca4634b1020e60d00fd5a347296f9da9679f21b806de697f36fa8a72f19ca228.png",
+      "kind": "image"
+    },
+    {
+      "id": "mother-audio",
+      "path": "/v1/media/c5cbde52a607a185d6ee8a149b14b92fa6c1b3a1fda2481332095f8d5c121624.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "father-image",
+      "path": "/v1/media/4eb693c57f4109dcfa90b4ae245bce70c2f8fc0030c4110b9268fc4043af5d8a.png",
+      "kind": "image"
+    },
+    {
+      "id": "father-audio",
+      "path": "/v1/media/53f38f197f6492476a1759b037e0ded4a8077137032329ef69aec22257b28c95.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sister-image",
+      "path": "/v1/media/cd735947e30993dcb5c465c72f26884ffb56184e5597d98d1e1cc920c21c5984.png",
+      "kind": "image"
+    },
+    {
+      "id": "sister-audio",
+      "path": "/v1/media/a5a171aee2e155a16c0d9a3325463aab3c0bcb9540ff15eaadea7eb4685205e8.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "baby-image",
+      "path": "/v1/media/4a855124443a9f7d43cf7589104c7a75ba76a0fd4178f19a1a8f399961d5c017.png",
+      "kind": "image"
+    },
+    {
+      "id": "baby-audio",
+      "path": "/v1/media/5244d943dfd7134d534d50f92b0b9c2b68c69ca68396f0530bc11fb64602d07f.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай слово и выбери правильную картинку.",
+      "hint": "Тим-лисёнок подсказывает: слушай внимательно и нажми на нужного человека.",
+      "type": "listen-and-select",
+      "wordId": "mother",
+      "choices": [
+        "baby",
+        "father",
+        "mother"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова на иврите с картинками.",
+      "hint": "Тим-лисёнок советует: назови каждого человека по-русски, а потом ищи пару.",
+      "type": "match-pairs",
+      "wordIds": [
+        "father",
+        "sister"
+      ],
+      "imageOrder": [
+        "father",
+        "sister"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим-лисёнок подсказывает: это самый маленький член семьи.",
+      "type": "build-word",
+      "wordId": "baby",
+      "tiles": [
+        {
+          "id": "t1",
+          "letter": "ת"
+        },
+        {
+          "id": "t3",
+          "letter": "נ"
+        },
+        {
+          "id": "t4",
+          "letter": "ו"
+        },
+        {
+          "id": "t7",
+          "letter": "א"
+        },
+        {
+          "id": "t2",
+          "letter": "י"
+        },
+        {
+          "id": "t6",
+          "letter": "ם"
+        },
+        {
+          "id": "t5",
+          "letter": "ק"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай слово и выбери правильную картинку.",
+      "hint": "Тим-лисёнок говорит: это папа. Найди его на картинке.",
+      "type": "listen-and-select",
+      "wordId": "father",
+      "choices": [
+        "sister",
+        "mother",
+        "father",
+        "baby"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова на иврите с картинками.",
+      "hint": "Тим-лисёнок советует: не спеши, проверь каждую пару.",
+      "type": "match-pairs",
+      "wordIds": [
+        "mother",
+        "baby"
+      ],
+      "imageOrder": [
+        "baby",
+        "mother"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим-лисёнок подсказывает: это девочка в семье, не мама.",
+      "type": "build-word",
+      "wordId": "sister",
+      "tiles": [
+        {
+          "id": "t2",
+          "letter": "ח"
+        },
+        {
+          "id": "t5",
+          "letter": "ל"
+        },
+        {
+          "id": "t1",
+          "letter": "א"
+        },
+        {
+          "id": "t6",
+          "letter": "מ"
+        },
+        {
+          "id": "t3",
+          "letter": "ו"
+        },
+        {
+          "id": "t4",
+          "letter": "ת"
+        }
+      ]
+    }
+  ]
+}

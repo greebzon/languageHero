@@ -1,0 +1,430 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-chto-ya-umeyu-02",
+  "version": 1,
+  "language": "en",
+  "title": "Фраза с can",
+  "presentation": {
+    "intro": "Тим показывает картинки, а ты собираешь фразы: кто что умеет делать. Слово can помогает сказать «умеет»!",
+    "completionTitle": "Фразы получаются!",
+    "completionMessage": "У тебя получилось строить английские фразы: A rabbit can jump. A cat can climb. Попробуй сказать их громко и весело!"
+  },
+  "texts": {
+    "en": {
+      "title": "A sentence with can",
+      "presentation": {
+        "intro": "Tim shows pictures, and you build sentences: who can do what. The word can helps you say what someone can do!",
+        "completionTitle": "The sentences work!",
+        "completionMessage": "You can make English sentences: A rabbit can jump. A cat can climb. Try saying them loudly and happily!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Look at the picture and choose the word.",
+          "hint": "This is a pet that likes to purr."
+        },
+        "ex-2": {
+          "prompt": "Answer Tim's question.",
+          "hint": "Tim asks what a cat can do. Choose a sentence about moving."
+        },
+        "ex-3": {
+          "prompt": "Choose a word for the gap.",
+          "hint": "A cat can climb. Find the word about moving up."
+        },
+        "ex-4": {
+          "prompt": "Answer Tim's question.",
+          "hint": "Tim asks what a rabbit can do. Choose a sentence about moving."
+        },
+        "ex-5": {
+          "prompt": "Listen and choose the picture.",
+          "hint": "Listen carefully: Tim will name an animal."
+        },
+        "ex-6": {
+          "prompt": "Read the translation and choose the word.",
+          "hint": "This animal has long ears."
+        }
+      },
+      "words": {
+        "cat": {
+          "translation": "a cat"
+        },
+        "dog": {
+          "translation": "a dog"
+        },
+        "jump": {
+          "translation": "to jump"
+        },
+        "climb": {
+          "translation": "to climb"
+        },
+        "rabbit": {
+          "translation": "a rabbit"
+        }
+      }
+    },
+    "he": {
+      "title": "משפט עם can",
+      "presentation": {
+        "intro": "טים מראה תמונות, ובואו נבנה משפטים: מי יודע לעשות מה. המילה can עוזרת להגיד מה מישהו יודע לעשות!",
+        "completionTitle": "המשפטים מוכנים!",
+        "completionMessage": "הצלחתם לבנות משפטים באנגלית: A rabbit can jump. A cat can climb. נסו להגיד אותם בקול ובשמחה!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להסתכל בתמונה ולבחור את המילה.",
+          "hint": "זאת חיית בית שאוהבת לגרגר."
+        },
+        "ex-2": {
+          "prompt": "לענות לטים על השאלה.",
+          "hint": "טים שואל מה חתול יודע לעשות. לבחור משפט על תנועה."
+        },
+        "ex-3": {
+          "prompt": "לבחור מילה למקום הריק.",
+          "hint": "חתול יודע לטפס. למצוא את המילה על תנועה למעלה."
+        },
+        "ex-4": {
+          "prompt": "לענות לטים על השאלה.",
+          "hint": "טים שואל מה ארנב יודע לעשות. לבחור משפט על תנועה."
+        },
+        "ex-5": {
+          "prompt": "להקשיב ולבחור את התמונה.",
+          "hint": "להקשיב היטב: טים יגיד שם של חיה."
+        },
+        "ex-6": {
+          "prompt": "לקרוא את התרגום ולבחור את המילה.",
+          "hint": "זאת חיה עם אוזניים ארוכות."
+        }
+      },
+      "words": {
+        "cat": {
+          "translation": "חתול"
+        },
+        "dog": {
+          "translation": "כלב"
+        },
+        "jump": {
+          "translation": "לקפוץ"
+        },
+        "climb": {
+          "translation": "לטפס"
+        },
+        "rabbit": {
+          "translation": "ארנב"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "jump",
+      "text": "jump",
+      "spelling": "jump",
+      "translation": "прыгать",
+      "imageId": "jump-image",
+      "audioId": "jump-audio"
+    },
+    {
+      "id": "climb",
+      "text": "climb",
+      "spelling": "climb",
+      "translation": "карабкаться, лазать",
+      "imageId": "climb-image",
+      "audioId": "climb-audio"
+    },
+    {
+      "id": "dog",
+      "text": "A dog",
+      "spelling": "dog",
+      "translation": "собака",
+      "imageId": "dog-image",
+      "audioId": "dog-audio"
+    },
+    {
+      "id": "rabbit",
+      "text": "A rabbit",
+      "spelling": "rabbit",
+      "translation": "кролик",
+      "imageId": "rabbit-image",
+      "audioId": "rabbit-audio"
+    },
+    {
+      "id": "cat",
+      "text": "A cat",
+      "spelling": "cat",
+      "translation": "кошка",
+      "imageId": "cat-image",
+      "audioId": "cat-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "jump-image",
+      "path": "/v1/media/2faf80900a99e4297fc986cb9d74046ad95313436dd6e4187350ca96b6295e26.png",
+      "kind": "image"
+    },
+    {
+      "id": "jump-audio",
+      "path": "/v1/media/fddc4497b126384a1a8865d09b95362f223a46da1fdc02b2d157a3a5c117908c.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "climb-image",
+      "path": "/v1/media/460a94aaed4e24162fc8552db87ac14eda658934b5987e71e966a93c895b0dae.png",
+      "kind": "image"
+    },
+    {
+      "id": "climb-audio",
+      "path": "/v1/media/8952672c2e9b63ea262ce157c4ebe1e097714b591d724b25280fbe94c0678343.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "dog-image",
+      "path": "/v1/media/9773d3db87b6ff2a382e3c8e02ed92934f7bfe05deb31a78f9b48ae76fb1e487.png",
+      "kind": "image"
+    },
+    {
+      "id": "dog-audio",
+      "path": "/v1/media/c792554a49420a37db1eb9d6785bce038fad0a1abd4f4cb20ed2c4ab1abd23e9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "rabbit-image",
+      "path": "/v1/media/272f03cc2bee45e545440109e751c29b3218f23368e83aa28cb7ec7b887f50f0.png",
+      "kind": "image",
+      "region": {
+        "columns": 2,
+        "rows": 2,
+        "column": 0,
+        "row": 1
+      }
+    },
+    {
+      "id": "rabbit-audio",
+      "path": "/v1/media/9f7af3ed0a6407ac27ff07d7854d989588997fb8ec24f39ada81d887cdc2f4e5.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "cat-image",
+      "path": "/v1/media/fee548f2a009fb6618baf2aabb1145c3d139d5a547b0f1f0ec4c387df7179629.png",
+      "kind": "image"
+    },
+    {
+      "id": "cat-audio",
+      "path": "/v1/media/1fa583e9150888190ba96c7902bb41b17d6c056bbe6ff4b8df39b8bb0caf621b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-1-audio",
+      "path": "/v1/media/06bdbed784f7bb572f681430fc83be230c1033edd1e0a4952987d263da27a82b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-2-audio",
+      "path": "/v1/media/44f0a31ea3c61eddf40ccedccfd4e427c57052ae0d6aa5c877552c0867635899.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-3-audio",
+      "path": "/v1/media/fa0852bece778e5e441aed2ae4b87253f4f70228cb94564206aea382211c7dd8.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-4-audio",
+      "path": "/v1/media/f3ce9657334fe9f0fffb630fd5bb1858ed548c12a24bbc7b5ad43570937d5d20.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-1-audio",
+      "path": "/v1/media/ea5395cc2f952f17ec236fe8f7ba433ee94abf73c6f944430560c144d86a2d95.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-1-audio",
+      "path": "/v1/media/572fe176220f090fd3235510605feb5526769d4dc17886051684e5bc54b39ea2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-2-audio",
+      "path": "/v1/media/283c92f5da5a7a93029eb01f604f2329649f11f83f4164702a1a78967de4a603.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-3-audio",
+      "path": "/v1/media/44b326c20846593497e892a643e6a78f22e05c502c35213a353c9762d3a31daf.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-4-audio",
+      "path": "/v1/media/9f7f92b0d6670deba82fb628dfdfb20b1373ef60527c51f6d29ad4a35655a070.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Посмотри на картинку и выбери слово.",
+      "hint": "Это домашний зверёк, который любит мурлыкать.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "cat"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "jump",
+          "wordId": "jump"
+        },
+        {
+          "id": "rabbit",
+          "wordId": "rabbit"
+        },
+        {
+          "id": "cat",
+          "wordId": "cat"
+        },
+        {
+          "id": "dog",
+          "wordId": "dog"
+        }
+      ],
+      "answerId": "cat"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Ответь Тиму на вопрос.",
+      "hint": "Тим спрашивает, что умеет кошка. Выбери фразу про движение.",
+      "type": "dialogue",
+      "question": "What can a cat do?",
+      "audioId": "ex-5-line-1-audio",
+      "replies": [
+        {
+          "id": "r3",
+          "text": "I see a dog.",
+          "audioId": "ex-5-line-4-audio"
+        },
+        {
+          "id": "r1",
+          "text": "A cat can jump.",
+          "audioId": "ex-5-line-2-audio"
+        },
+        {
+          "id": "r2",
+          "text": "It is a rabbit.",
+          "audioId": "ex-5-line-3-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "jump"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Кошка умеет лазать. Найди слово про движение вверх.",
+      "type": "fill-gap",
+      "before": "A cat can",
+      "after": ".",
+      "options": [
+        {
+          "id": "rabbit",
+          "text": "rabbit",
+          "wordId": "rabbit"
+        },
+        {
+          "id": "dog",
+          "text": "dog",
+          "wordId": "dog"
+        },
+        {
+          "id": "climb",
+          "text": "climb",
+          "wordId": "climb"
+        },
+        {
+          "id": "jump",
+          "text": "jump",
+          "wordId": "jump"
+        }
+      ],
+      "answerId": "climb",
+      "audioId": "ex-2-line-1-audio"
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Ответь Тиму на вопрос.",
+      "hint": "Тим спрашивает, что умеет кролик. Выбери фразу про движение.",
+      "type": "dialogue",
+      "question": "What can a rabbit do?",
+      "audioId": "ex-1-line-1-audio",
+      "replies": [
+        {
+          "id": "r2",
+          "text": "It is a cat.",
+          "audioId": "ex-1-line-3-audio"
+        },
+        {
+          "id": "r1",
+          "text": "A rabbit can jump.",
+          "audioId": "ex-1-line-2-audio"
+        },
+        {
+          "id": "r3",
+          "text": "I see a dog.",
+          "audioId": "ex-1-line-4-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "rabbit"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Послушай и выбери картинку.",
+      "hint": "Слушай внимательно: Тим назовёт зверя.",
+      "type": "listen-and-select",
+      "wordId": "dog",
+      "choices": [
+        "cat",
+        "rabbit",
+        "jump",
+        "dog"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Прочитай перевод и выбери слово.",
+      "hint": "Это зверёк с длинными ушами.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "translation",
+          "wordId": "rabbit"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "rabbit",
+          "wordId": "rabbit"
+        },
+        {
+          "id": "dog",
+          "wordId": "dog"
+        },
+        {
+          "id": "climb",
+          "wordId": "climb"
+        },
+        {
+          "id": "cat",
+          "wordId": "cat"
+        }
+      ],
+      "answerId": "rabbit"
+    }
+  ]
+}

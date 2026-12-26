@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-privet-01",
+  "version": 1,
+  "language": "en",
+  "title": "Как тебя зовут?",
+  "presentation": {
+    "intro": "Тим-лисёнок говорит: «Давай познакомимся и назовём свои имена!»",
+    "completionTitle": "Знакомство получилось!",
+    "completionMessage": "Отлично! Теперь ты умеешь спросить: “What is your name?” и ответить: “My name is ...” Улыбнись новому другу!"
+  },
+  "texts": {
+    "en": {
+      "title": "What is your name?",
+      "presentation": {
+        "intro": "Tim the fox says: “Let’s meet and say our names!”",
+        "completionTitle": "We met each other!",
+        "completionMessage": "Great! Now you can ask: “What is your name?” and answer: “My name is ...” Smile at your new friend!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen to the word and choose the first letter.",
+          "hint": "Tim says: listen for the very first sound."
+        },
+        "ex-2": {
+          "prompt": "Listen to Tim’s question and choose the answer.",
+          "hint": "Tim asks what people call you."
+        },
+        "ex-4": {
+          "prompt": "Choose the word for the gap.",
+          "hint": "Tim says: every person has one."
+        },
+        "ex-6": {
+          "prompt": "Read the word and choose its picture.",
+          "hint": "Tim says: find the picture with a happy face."
+        }
+      },
+      "words": {
+        "name": {
+          "translation": "name"
+        },
+        "smile": {
+          "translation": "smile"
+        },
+        "friend": {
+          "translation": "friend"
+        }
+      }
+    },
+    "he": {
+      "title": "איך קוראים לך?",
+      "presentation": {
+        "intro": "טים השועל אומר: ״בואו נכיר ונגיד את השמות שלנו!״",
+        "completionTitle": "ההיכרות הצליחה!",
+        "completionMessage": "כל הכבוד! עכשיו אפשר לשאול: “What is your name?” ולענות: “My name is ...” לחייך לחבר חדש!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב למילה ולבחור את האות הראשונה.",
+          "hint": "טים רומז: להקשיב לצליל הראשון."
+        },
+        "ex-2": {
+          "prompt": "להקשיב לשאלה של טים ולבחור תשובה.",
+          "hint": "טים שואל איך קוראים לך."
+        },
+        "ex-4": {
+          "prompt": "לבחור את המילה החסרה.",
+          "hint": "טים רומז: לכל אדם יש אחד."
+        },
+        "ex-6": {
+          "prompt": "לקרוא את המילה ולבחור את התמונה שלה.",
+          "hint": "טים רומז: למצוא תמונה עם פנים שמחות."
+        }
+      },
+      "words": {
+        "name": {
+          "translation": "שם"
+        },
+        "smile": {
+          "translation": "חיוך"
+        },
+        "friend": {
+          "translation": "חבר"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "friend",
+      "text": "friend",
+      "spelling": "friend",
+      "translation": "друг",
+      "imageId": "friend-image",
+      "audioId": "friend-audio"
+    },
+    {
+      "id": "smile",
+      "text": "smile",
+      "spelling": "smile",
+      "translation": "улыбка",
+      "imageId": "smile-image",
+      "audioId": "smile-audio"
+    },
+    {
+      "id": "name",
+      "text": "name",
+      "spelling": "name",
+      "translation": "имя",
+      "imageId": "name-image",
+      "audioId": "name-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "friend-image",
+      "path": "/v1/media/f045cd24851603b945ee514b4e831a0926488c90f1eaff99e4cfd39772c395fe.png",
+      "kind": "image"
+    },
+    {
+      "id": "friend-audio",
+      "path": "/v1/media/4c01790b68f91335d2bc47443cc31d5477b5940a70614215cef1d12f330014c6.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "smile-image",
+      "path": "/v1/media/67410ce9bb09e5ee9a8b04b55cca6a6ab32310f8c693bc41865d472bcff988d6.png",
+      "kind": "image"
+    },
+    {
+      "id": "smile-audio",
+      "path": "/v1/media/efcc9f5617d7e871510bb80fe0a23e5874f2b476e2ddb137689fcd3f0956e0cc.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "name-image",
+      "path": "/v1/media/29be43a1d9fba9418af3a196ae1ab33a76c06c0a748d2cba083db809d0770792.png",
+      "kind": "image"
+    },
+    {
+      "id": "name-audio",
+      "path": "/v1/media/0a554b08b101ed4014dd92bd93599adffd7e4efc2b2bfde9898cdecbe51beb27.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-1-audio",
+      "path": "/v1/media/56fa390f94166cc252c077dabf707cfbbe1a21490bc8e49ff6c1cbeff8b53524.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-3-line-1-audio",
+      "path": "/v1/media/3364291412279e2298c06cc75194a8b7d85da3af423b28553d245348f258451d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-3-line-2-audio",
+      "path": "/v1/media/17dd7d4a7efa2a313942c4619cab57ea7b239942b81da7dbd9205445ccd9de91.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-3-line-3-audio",
+      "path": "/v1/media/79de58059ba6ba9553b23bac43fad8f2f256241012940549ca7025ffdb073d2b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-3-line-4-audio",
+      "path": "/v1/media/4c9c0c35c5883b9a1b8190c7f73ada1f5ecd4bf6961c06c109c7ecb91fa96ba8.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-4-line-1-audio",
+      "path": "/v1/media/05a9676446bb052b699fa3d0f1dd757e063ea88bf1839d3cdc21f95c70813c4b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-1-audio",
+      "path": "/v1/media/f02e6dbaeb72c42b709cb7aea01acb04f81c860b6731860c9617c877b345d62f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-scene-1-image",
+      "path": "/v1/media/287249b4e85235897fcb8cde98c5b8485a08c2b3076e657e62822a0f77f7e1c3.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-1-scene-2-image",
+      "path": "/v1/media/df8261490983d34b5958adf63c4a9728e65cf3968414555b5f60a75b272577be.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-1-scene-3-image",
+      "path": "/v1/media/7113e84e7aba671634b541dc64e96183bc8ed01af7e6e20d2f9e8c26466120e9.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-6-scene-1-image",
+      "path": "/v1/media/ada8e0d0f01b50e5e643c4004cd43328cf53e2a1d96b094aed26f957779ca3df.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-6-scene-2-image",
+      "path": "/v1/media/e0b33a186c14bf6c90405e0b5b20fef0be08c05fd5c088c32b462efc615e8599.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-6-scene-3-image",
+      "path": "/v1/media/d52439719864ede296a21430418ef19f4704a2b8260539307cae44a3cd37887b.png",
+      "kind": "image"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай слово и выбери первую букву.",
+      "hint": "Тим подсказывает: слушай самый первый звук.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "friend"
+        },
+        {
+          "view": "audio",
+          "wordId": "friend"
+        }
+      ],
+      "as": "letter",
+      "options": [
+        {
+          "id": "l1",
+          "letter": "f"
+        },
+        {
+          "id": "l3",
+          "letter": "n"
+        },
+        {
+          "id": "l2",
+          "letter": "s"
+        }
+      ],
+      "answerId": "l1"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Послушай вопрос Тима и выбери ответ.",
+      "hint": "Тим спрашивает, как тебя называют.",
+      "type": "dialogue",
+      "question": "What is your name?",
+      "audioId": "ex-3-line-1-audio",
+      "replies": [
+        {
+          "id": "r2",
+          "text": "I am happy.",
+          "audioId": "ex-3-line-3-audio"
+        },
+        {
+          "id": "r1",
+          "text": "My name is Tim.",
+          "audioId": "ex-3-line-2-audio"
+        },
+        {
+          "id": "r3",
+          "text": "A friend smiles.",
+          "audioId": "ex-3-line-4-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "name"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Тим подсказывает: у каждого человека оно есть.",
+      "type": "fill-gap",
+      "before": "My friend has a",
+      "after": ".",
+      "options": [
+        {
+          "id": "name",
+          "text": "name",
+          "wordId": "name"
+        },
+        {
+          "id": "friend",
+          "text": "friend",
+          "wordId": "friend"
+        },
+        {
+          "id": "smile",
+          "text": "smile",
+          "wordId": "smile"
+        }
+      ],
+      "answerId": "name",
+      "audioId": "ex-4-line-1-audio"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Прочитай слово и выбери его картинку.",
+      "hint": "Тим подсказывает: найди картинку с весёлым лицом.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "text",
+          "wordId": "smile"
+        }
+      ],
+      "as": "image",
+      "options": [
+        {
+          "id": "friend",
+          "wordId": "friend"
+        },
+        {
+          "id": "name",
+          "wordId": "name"
+        },
+        {
+          "id": "smile",
+          "wordId": "smile"
+        }
+      ],
+      "answerId": "smile"
+    }
+  ]
+}

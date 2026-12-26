@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 2,
+  "id": "he-ferma-zizo-05",
+  "version": 1,
+  "language": "he",
+  "title": "Цвета и фермерский день",
+  "presentation": {
+    "intro": "Тим говорит: «Посмотри вокруг: на ферме можно увидеть цвета, молоко и даже лужицу!»",
+    "completionTitle": "Ты мастер фермы!",
+    "completionMessage": "Замечательно! Ты повторил важные слова и уверенно говоришь о ферме на иврите."
+  },
+  "texts": {
+    "en": {
+      "title": "Colors and a Farm Day",
+      "presentation": {
+        "intro": "Tim says: “Look around: on the farm you can see colors, milk, and even a puddle!”",
+        "completionTitle": "You’re a farm master!",
+        "completionMessage": "Great! You reviewed important words and can talk about the farm in Hebrew with confidence."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen to the word and choose the picture.",
+          "hint": "Tim: This is a white drink that cows give."
+        },
+        "ex-2": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim: Remember the colors and what you can find on a farm."
+        },
+        "ex-3": {
+          "prompt": "Build the word from letters.",
+          "hint": "Tim: This is what you call someone who got dirty in mud."
+        },
+        "ex-4": {
+          "prompt": "Listen to the word and choose the picture.",
+          "hint": "Tim: This is the color of grass and leaves."
+        },
+        "ex-5": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim: Find the color of the sun, the color of grass, and a muddy piglet."
+        },
+        "ex-6": {
+          "prompt": "Build the word from letters.",
+          "hint": "Tim: This is the bright color of the sun and a chick."
+        }
+      },
+      "words": {
+        "milk": {
+          "translation": "milk"
+        },
+        "green": {
+          "translation": "green"
+        },
+        "muddy": {
+          "translation": "muddy"
+        },
+        "yellow": {
+          "translation": "yellow"
+        }
+      }
+    },
+    "he": {
+      "title": "צבעים ויום בחווה",
+      "presentation": {
+        "intro": "טים אומר: ״להסתכל סביב: בחווה אפשר לראות צבעים, חלב ואפילו שלולית!״",
+        "completionTitle": "אלופי החווה!",
+        "completionMessage": "נהדר! חזרת על מילים חשובות ועכשיו אפשר לדבר בביטחון על החווה בעברית."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב למילה ולבחור את התמונה.",
+          "hint": "טים: זה משקה לבן שפרות נותנות."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים לתמונות המתאימות.",
+          "hint": "טים: להיזכר בצבעים ובדברים שיש בחווה."
+        },
+        "ex-3": {
+          "prompt": "לבנות את המילה מהאותיות.",
+          "hint": "טים: כך אומרים על מי שהתלכלך בבוץ."
+        },
+        "ex-4": {
+          "prompt": "להקשיב למילה ולבחור את התמונה.",
+          "hint": "טים: זה הצבע של הדשא והעלים."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים לתמונות המתאימות.",
+          "hint": "טים: למצוא את צבע השמש, צבע הדשא וחזרזיר בוצי."
+        },
+        "ex-6": {
+          "prompt": "לבנות את המילה מהאותיות.",
+          "hint": "טים: זה הצבע הבהיר של השמש והאפרוח."
+        }
+      },
+      "words": {
+        "milk": {
+          "translation": "חלב"
+        },
+        "green": {
+          "translation": "ירוק"
+        },
+        "muddy": {
+          "translation": "בוצי"
+        },
+        "yellow": {
+          "translation": "צהוב"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "milk",
+      "text": "חלב",
+      "spelling": "חלב",
+      "translation": "молоко",
+      "imageId": "milk-image",
+      "audioId": "milk-audio"
+    },
+    {
+      "id": "muddy",
+      "text": "בוצי",
+      "spelling": "בוצי",
+      "translation": "грязный",
+      "imageId": "muddy-image",
+      "audioId": "muddy-audio"
+    },
+    {
+      "id": "green",
+      "text": "ירוק",
+      "spelling": "ירוק",
+      "translation": "зелёный",
+      "imageId": "green-image",
+      "audioId": "green-audio"
+    },
+    {
+      "id": "yellow",
+      "text": "צהוב",
+      "spelling": "צהוב",
+      "translation": "жёлтый",
+      "imageId": "yellow-image",
+      "audioId": "yellow-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "milk-image",
+      "path": "/v1/media/f3d6b130740dd2960183c9342bf1f050f1e8fe50336ee64ff26f4f4dfd8969ab.png",
+      "kind": "image"
+    },
+    {
+      "id": "milk-audio",
+      "path": "/v1/media/e2f210e9d0098010bb3311dd4365e55c04d38a4154e0874755ceeca1c7ec75ce.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "muddy-image",
+      "path": "/v1/media/3b724b239898563d5f706471f1002024430367e5514122f02aa86e8d7a623ee6.png",
+      "kind": "image"
+    },
+    {
+      "id": "muddy-audio",
+      "path": "/v1/media/bb7d01b8e9069184b7c2b16af9ab78743e85c99cda77f2135b62a71d52a15582.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "green-image",
+      "path": "/v1/media/25c0faaf0bb6571b3771715943b7fa65f21d3eedf2a6549c9c3c7714a9d01cec.png",
+      "kind": "image"
+    },
+    {
+      "id": "green-audio",
+      "path": "/v1/media/531ad68024d6e94040ec61b65a74b22fb6fd63196a391cce5d604a1d80ebafe2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "yellow-image",
+      "path": "/v1/media/a46e66006b6bff080aec1d80667fcd623ae057f24770c8d9e9e2067d8c49b669.png",
+      "kind": "image"
+    },
+    {
+      "id": "yellow-audio",
+      "path": "/v1/media/fbaaef218c6455e64d494c4bad3fdb144d2dcbf60e8e660be4cf3048639f1a0e.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай слово и выбери картинку.",
+      "hint": "Тим: Это белый напиток, который дают коровы.",
+      "type": "listen-and-select",
+      "wordId": "milk",
+      "choices": [
+        "green",
+        "muddy",
+        "milk"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова с подходящими картинками.",
+      "hint": "Тим: Вспомни цвета и то, что бывает на ферме.",
+      "type": "match-pairs",
+      "wordIds": [
+        "green",
+        "yellow",
+        "milk"
+      ],
+      "imageOrder": [
+        "yellow",
+        "green",
+        "milk"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим: Так говорят о том, кто испачкался в грязи.",
+      "type": "build-word",
+      "wordId": "muddy",
+      "tiles": [
+        {
+          "id": "t4",
+          "letter": "י"
+        },
+        {
+          "id": "t1",
+          "letter": "ב"
+        },
+        {
+          "id": "t3",
+          "letter": "צ"
+        },
+        {
+          "id": "t5",
+          "letter": "ל"
+        },
+        {
+          "id": "t6",
+          "letter": "מ"
+        },
+        {
+          "id": "t2",
+          "letter": "ו"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай слово и выбери картинку.",
+      "hint": "Тим: Это цвет травы и листьев.",
+      "type": "listen-and-select",
+      "wordId": "green",
+      "choices": [
+        "yellow",
+        "green",
+        "muddy",
+        "milk"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова с подходящими картинками.",
+      "hint": "Тим: Найди цвет солнца, цвет травы и грязного поросёнка.",
+      "type": "match-pairs",
+      "wordIds": [
+        "yellow",
+        "green",
+        "muddy"
+      ],
+      "imageOrder": [
+        "green",
+        "yellow",
+        "muddy"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим: Это яркий цвет солнца и цыплёнка.",
+      "type": "build-word",
+      "wordId": "yellow",
+      "tiles": [
+        {
+          "id": "t3",
+          "letter": "ו"
+        },
+        {
+          "id": "t2",
+          "letter": "ה"
+        },
+        {
+          "id": "t5",
+          "letter": "ל"
+        },
+        {
+          "id": "t6",
+          "letter": "מ"
+        },
+        {
+          "id": "t1",
+          "letter": "צ"
+        },
+        {
+          "id": "t4",
+          "letter": "ב"
+        }
+      ]
+    }
+  ]
+}

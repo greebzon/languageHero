@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 2,
+  "id": "he-ferma-zizo-04",
+  "version": 1,
+  "language": "he",
+  "title": "Вкусный урожай",
+  "presentation": {
+    "intro": "Тим говорит: «Заглянем в фермерскую корзинку! Что же там выросло?»",
+    "completionTitle": "Урожай собран!",
+    "completionMessage": "У тебя отлично получилось! Теперь ты умеешь говорить о фермерских вкусностях."
+  },
+  "texts": {
+    "en": {
+      "title": "Tasty Harvest",
+      "presentation": {
+        "intro": "Tim says: “Let’s peek into the farmer’s basket! What grew there?”",
+        "completionTitle": "Harvest gathered!",
+        "completionMessage": "You did a great job! Now you can talk about tasty things from the farm."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen to the word and choose the right picture.",
+          "hint": "Tim the fox: It is dry grass that farm animals like."
+        },
+        "ex-2": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim the fox: Find the orange vegetable, the yellow kernels, and the fence."
+        },
+        "ex-3": {
+          "prompt": "Build the word from the letters.",
+          "hint": "Tim the fox: It is an orange vegetable that grows in the ground."
+        },
+        "ex-4": {
+          "prompt": "Listen to the word and choose the right picture.",
+          "hint": "Tim the fox: It is a barrier around a field or yard."
+        },
+        "ex-5": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim the fox: Remember the dry grass, the crunchy vegetable, the yellow kernels, and the fence."
+        },
+        "ex-6": {
+          "prompt": "Build the word from the letters.",
+          "hint": "Tim the fox: It is a tall farm plant with yellow kernels."
+        }
+      },
+      "words": {
+        "hay": {
+          "translation": "hay"
+        },
+        "corn": {
+          "translation": "corn"
+        },
+        "fence": {
+          "translation": "fence"
+        },
+        "carrot": {
+          "translation": "carrot"
+        }
+      }
+    },
+    "he": {
+      "title": "יבול טעים",
+      "presentation": {
+        "intro": "טים אומר: ״בואו נציץ לסל של החקלאי! מה צמח שם?״",
+        "completionTitle": "היבול נאסף!",
+        "completionMessage": "כל הכבוד! עכשיו אפשר לדבר על דברים טעימים מהחווה."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב למילה ולבחור בתמונה הנכונה.",
+          "hint": "טים השועל: זה עשב יבש שחיות בחווה אוהבות."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים השועל: למצוא את הירק הכתום, הגרגרים הצהובים והגדר."
+        },
+        "ex-3": {
+          "prompt": "להרכיב את המילה מהאותיות.",
+          "hint": "טים השועל: זה ירק כתום שגדל באדמה."
+        },
+        "ex-4": {
+          "prompt": "להקשיב למילה ולבחור בתמונה הנכונה.",
+          "hint": "טים השועל: זו גדר סביב שדה או חצר."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים השועל: לזכור את העשב היבש, הירק הפריך, הגרגרים הצהובים והגדר."
+        },
+        "ex-6": {
+          "prompt": "להרכיב את המילה מהאותיות.",
+          "hint": "טים השועל: זה צמח גבוה בחווה עם גרגרים צהובים."
+        }
+      },
+      "words": {
+        "hay": {
+          "translation": "חציר"
+        },
+        "corn": {
+          "translation": "תירס"
+        },
+        "fence": {
+          "translation": "גדר"
+        },
+        "carrot": {
+          "translation": "גזר"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "hay",
+      "text": "חציר",
+      "spelling": "חציר",
+      "translation": "сено",
+      "imageId": "hay-image",
+      "audioId": "hay-audio"
+    },
+    {
+      "id": "fence",
+      "text": "גדר",
+      "spelling": "גדר",
+      "translation": "забор",
+      "imageId": "fence-image",
+      "audioId": "fence-audio"
+    },
+    {
+      "id": "carrot",
+      "text": "גזר",
+      "spelling": "גזר",
+      "translation": "морковь",
+      "imageId": "carrot-image",
+      "audioId": "carrot-audio"
+    },
+    {
+      "id": "corn",
+      "text": "תירס",
+      "spelling": "תירס",
+      "translation": "кукуруза",
+      "imageId": "corn-image",
+      "audioId": "corn-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "hay-image",
+      "path": "/v1/media/b82a63c2e54f3fde5707f38bff711d1b045262d415aef5b34626db46bd0870df.png",
+      "kind": "image"
+    },
+    {
+      "id": "hay-audio",
+      "path": "/v1/media/e2b123d326c6e64aa073c1f6682a8990c51079524e7b20dd788c829241b53997.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "fence-image",
+      "path": "/v1/media/b05d2b37fced989886876b08e9dea74bbc8504f2bed96ff0131baf7cd67d191c.png",
+      "kind": "image"
+    },
+    {
+      "id": "fence-audio",
+      "path": "/v1/media/e765441405f4303c58610b4ba10fea533d7c402699285e9a2d1218ffd5640341.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "carrot-image",
+      "path": "/v1/media/bb65ecd3b2b528fb1519da21345dcdb6b97efeb182e5e1c653003eebeb7cd09f.png",
+      "kind": "image"
+    },
+    {
+      "id": "carrot-audio",
+      "path": "/v1/media/60c09ea8008d98f8c8506e648fb875f910bf97ebfaf88ebf1bf04c0d7c5eb4cb.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "corn-image",
+      "path": "/v1/media/15503495628e80ba05258a4819b0402b8d6a20f2e9cad567287c51d16d2fcd67.png",
+      "kind": "image"
+    },
+    {
+      "id": "corn-audio",
+      "path": "/v1/media/acf4a39de183781a09acfd00a8cc10232b408ed2349459f9102f308bca7b6d70.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай слово и выбери правильную картинку.",
+      "hint": "Тим лисёнок: это сухая трава, которую любят животные на ферме.",
+      "type": "listen-and-select",
+      "wordId": "hay",
+      "choices": [
+        "hay",
+        "corn",
+        "fence"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим лисёнок: найди оранжевый овощ, жёлтые зёрнышки и ограду.",
+      "type": "match-pairs",
+      "wordIds": [
+        "carrot",
+        "corn",
+        "fence"
+      ],
+      "imageOrder": [
+        "corn",
+        "fence",
+        "carrot"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим лисёнок: это оранжевый овощ, который растёт в земле.",
+      "type": "build-word",
+      "wordId": "carrot",
+      "tiles": [
+        {
+          "id": "t1",
+          "letter": "ג"
+        },
+        {
+          "id": "t3",
+          "letter": "ר"
+        },
+        {
+          "id": "t2",
+          "letter": "ז"
+        },
+        {
+          "id": "t5",
+          "letter": "מ"
+        },
+        {
+          "id": "t4",
+          "letter": "ל"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай слово и выбери правильную картинку.",
+      "hint": "Тим лисёнок: это ограда вокруг поля или двора.",
+      "type": "listen-and-select",
+      "wordId": "fence",
+      "choices": [
+        "carrot",
+        "corn",
+        "fence",
+        "hay"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим лисёнок: вспомни сухую траву, хрустящий овощ, жёлтые зёрнышки и ограду.",
+      "type": "match-pairs",
+      "wordIds": [
+        "hay",
+        "carrot",
+        "corn",
+        "fence"
+      ],
+      "imageOrder": [
+        "corn",
+        "fence",
+        "hay",
+        "carrot"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим лисёнок: это высокая фермерская культура с жёлтыми зёрнышками.",
+      "type": "build-word",
+      "wordId": "corn",
+      "tiles": [
+        {
+          "id": "t5",
+          "letter": "ג"
+        },
+        {
+          "id": "t1",
+          "letter": "ת"
+        },
+        {
+          "id": "t6",
+          "letter": "ל"
+        },
+        {
+          "id": "t3",
+          "letter": "ר"
+        },
+        {
+          "id": "t2",
+          "letter": "י"
+        },
+        {
+          "id": "t4",
+          "letter": "ס"
+        }
+      ]
+    }
+  ]
+}

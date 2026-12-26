@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-skolko-03",
+  "version": 1,
+  "language": "en",
+  "title": "Сколько рыб и собак?",
+  "presentation": {
+    "intro": "Тим нашёл рыбок и собак на картинках. Посчитай их и скажи число вместе с названием!",
+    "completionTitle": "Ты умеешь считать предметы!",
+    "completionMessage": "Готово! Ты считаешь fish и dog с английскими числами. Теперь вопрос How many? станет понятной игровой подсказкой."
+  },
+  "texts": {
+    "en": {
+      "title": "How Many Fish and Dogs?",
+      "presentation": {
+        "intro": "Tim found fish and dogs in the pictures. Count them and say the number with the name!",
+        "completionTitle": "You can count things!",
+        "completionMessage": "Done! You count fish and dog with English numbers. Now the question How many? will be a clear game hint."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim counts slowly. Listen to the number carefully."
+        },
+        "ex-2": {
+          "prompt": "Choose the word for the gap.",
+          "hint": "Tim counts the fish in the picture. Count with him."
+        },
+        "ex-3": {
+          "prompt": "Match the words to the pictures.",
+          "hint": "Tim asks you to count the things in each picture."
+        },
+        "ex-4": {
+          "prompt": "Choose the word for the gap.",
+          "hint": "Tim sees many fish. Count them."
+        },
+        "ex-5": {
+          "prompt": "Choose the English word for the number 4.",
+          "hint": "Tim shows four fingers. Find the right word."
+        },
+        "ex-6": {
+          "prompt": "Read the word and choose its picture.",
+          "hint": "Tim points to a fish. Find the picture with it."
+        }
+      },
+      "words": {
+        "one": {
+          "translation": "one"
+        },
+        "two": {
+          "translation": "two"
+        },
+        "fish": {
+          "translation": "fish"
+        },
+        "five": {
+          "translation": "five"
+        },
+        "four": {
+          "translation": "four"
+        },
+        "three": {
+          "translation": "three"
+        }
+      }
+    },
+    "he": {
+      "title": "כמה דגים וכלבים?",
+      "presentation": {
+        "intro": "טים מצא דגים וכלבים בתמונות. בואו נספור ונגיד את המספר עם השם!",
+        "completionTitle": "יודעים לספור דברים!",
+        "completionMessage": "סיימנו! עכשיו אפשר לספור fish ו-dog עם מספרים באנגלית. עכשיו השאלה How many? תהיה רמז ברור במשחק."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב ולבחור את התמונה המתאימה.",
+          "hint": "טים סופר לאט. להקשיב היטב למספר."
+        },
+        "ex-2": {
+          "prompt": "לבחור את המילה החסרה.",
+          "hint": "טים סופר את הדגים בתמונה. בואו נספור איתו."
+        },
+        "ex-3": {
+          "prompt": "לחבר את המילים לתמונות.",
+          "hint": "טים מבקש לספור את הדברים בכל תמונה."
+        },
+        "ex-4": {
+          "prompt": "לבחור את המילה החסרה.",
+          "hint": "טים רואה הרבה דגים. בואו נספור אותם."
+        },
+        "ex-5": {
+          "prompt": "לבחור את המילה באנגלית למספר 4.",
+          "hint": "טים מראה ארבע אצבעות. למצוא את המילה המתאימה."
+        },
+        "ex-6": {
+          "prompt": "לקרוא את המילה ולבחור את התמונה שלה.",
+          "hint": "טים מצביע על דג. למצוא את התמונה שלו."
+        }
+      },
+      "words": {
+        "one": {
+          "translation": "אחד"
+        },
+        "two": {
+          "translation": "שתיים"
+        },
+        "fish": {
+          "translation": "דג"
+        },
+        "five": {
+          "translation": "חמש"
+        },
+        "four": {
+          "translation": "ארבע"
+        },
+        "three": {
+          "translation": "שלוש"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "one",
+      "text": "one",
+      "spelling": "one",
+      "translation": "один",
+      "imageId": "one-image",
+      "audioId": "one-audio"
+    },
+    {
+      "id": "two",
+      "text": "two",
+      "spelling": "two",
+      "translation": "два",
+      "imageId": "two-image",
+      "audioId": "two-audio"
+    },
+    {
+      "id": "three",
+      "text": "three",
+      "spelling": "three",
+      "translation": "три",
+      "imageId": "three-image",
+      "audioId": "three-audio"
+    },
+    {
+      "id": "four",
+      "text": "four",
+      "spelling": "four",
+      "translation": "четыре",
+      "imageId": "four-image",
+      "audioId": "four-audio"
+    },
+    {
+      "id": "five",
+      "text": "five",
+      "spelling": "five",
+      "translation": "пять",
+      "imageId": "five-image",
+      "audioId": "five-audio"
+    },
+    {
+      "id": "fish",
+      "text": "fish",
+      "spelling": "fish",
+      "translation": "рыба",
+      "imageId": "fish-image",
+      "audioId": "fish-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "one-image",
+      "path": "/v1/media/f50f44e7c1d406554bd33bdb851dcf7a5e52aa09a1b8d2f54159b428493e9002.png",
+      "kind": "image"
+    },
+    {
+      "id": "one-audio",
+      "path": "/v1/media/6d32730c4430e4636fdb0ccac5f4177c0b530659afc8537a89f1af8d94ac62d9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "two-image",
+      "path": "/v1/media/bda23a07eba53690085529d8b39fc27d5ec0e7d5ebf2cecdb930aa63704e7d59.png",
+      "kind": "image"
+    },
+    {
+      "id": "two-audio",
+      "path": "/v1/media/2e297c1569848cf588ded278b0b5ff51d5e8f117403467952f3c9a20932452a9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "three-image",
+      "path": "/v1/media/2951f2a2311e53a53441b08fb0b9a5ea9b9117aa83014aae3d2dcd449fa93e72.png",
+      "kind": "image"
+    },
+    {
+      "id": "three-audio",
+      "path": "/v1/media/767a9252f4cadbfdbf0307a6fa1c371edda7af9e90611708f11126eb6916aa59.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "four-image",
+      "path": "/v1/media/ec32877b635739fcd30fd95867289b676bd42636b0cccc7a55382393e78d9136.png",
+      "kind": "image"
+    },
+    {
+      "id": "four-audio",
+      "path": "/v1/media/29fdcd742aa581f43d5549809fe3c1f880669b5efd7f262d7b26c20a3b1ab5ab.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "five-image",
+      "path": "/v1/media/bf867904838b459ea12ac10169be9fb95d33f9c93fa4ec5dc90d54bf6b388c8b.png",
+      "kind": "image"
+    },
+    {
+      "id": "five-audio",
+      "path": "/v1/media/28c83ce111db7d1233b4a1df78b1d28aed42af024b2e30ada2bc15879ce6ec92.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "fish-image",
+      "path": "/v1/media/0913401706aca51c9865d2b4b1ad31d19a4f665f1c7f60954b6dfee0dd973c6f.png",
+      "kind": "image"
+    },
+    {
+      "id": "fish-audio",
+      "path": "/v1/media/5874895137bab683097569f46a68dc170eaf214136c926a20ce9a440e3ae6a56.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-1-audio",
+      "path": "/v1/media/3555c2df5a9a28c0572580bbe52cfbbc0e859bd21d7c718683cb40bf0d1407c1.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-1-audio",
+      "path": "/v1/media/6a48779e13949e435e5ba3c41444fa291e0f051e8ae765b05fd16eea56824f4b.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай и выбери нужную картинку.",
+      "hint": "Тим считает медленно. Слушай число внимательно.",
+      "type": "listen-and-select",
+      "wordId": "three",
+      "choices": [
+        "three",
+        "one",
+        "four",
+        "two"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Тим считает рыбок на картинке. Посчитай вместе с ним.",
+      "type": "fill-gap",
+      "before": "I see",
+      "after": "fish.",
+      "options": [
+        {
+          "id": "two",
+          "text": "two",
+          "wordId": "two"
+        },
+        {
+          "id": "three",
+          "text": "three",
+          "wordId": "three"
+        },
+        {
+          "id": "four",
+          "text": "four",
+          "wordId": "four"
+        },
+        {
+          "id": "one",
+          "text": "one",
+          "wordId": "one"
+        }
+      ],
+      "answerId": "two",
+      "audioId": "ex-1-line-1-audio"
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Соедини слова с картинками.",
+      "hint": "Тим просит посчитать предметы на каждой картинке.",
+      "type": "match-pairs",
+      "wordIds": [
+        "one",
+        "four",
+        "five"
+      ],
+      "imageOrder": [
+        "four",
+        "five",
+        "one"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Тим видит много рыбок. Посчитай их.",
+      "type": "fill-gap",
+      "before": "I see",
+      "after": "fish.",
+      "options": [
+        {
+          "id": "three",
+          "text": "three",
+          "wordId": "three"
+        },
+        {
+          "id": "five",
+          "text": "five",
+          "wordId": "five"
+        },
+        {
+          "id": "one",
+          "text": "one",
+          "wordId": "one"
+        },
+        {
+          "id": "two",
+          "text": "two",
+          "wordId": "two"
+        }
+      ],
+      "answerId": "five",
+      "audioId": "ex-6-line-1-audio"
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Выбери английское слово для числа 4.",
+      "hint": "Тим показывает четыре пальчика. Найди нужное слово.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "translation",
+          "wordId": "four"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "five",
+          "wordId": "five"
+        },
+        {
+          "id": "one",
+          "wordId": "one"
+        },
+        {
+          "id": "two",
+          "wordId": "two"
+        },
+        {
+          "id": "four",
+          "wordId": "four"
+        }
+      ],
+      "answerId": "four"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Прочитай слово и выбери его картинку.",
+      "hint": "Тим показывает на рыбку. Найди картинку с ней.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "text",
+          "wordId": "fish"
+        }
+      ],
+      "as": "image",
+      "options": [
+        {
+          "id": "one",
+          "wordId": "one"
+        },
+        {
+          "id": "fish",
+          "wordId": "fish"
+        },
+        {
+          "id": "five",
+          "wordId": "five"
+        },
+        {
+          "id": "three",
+          "wordId": "three"
+        }
+      ],
+      "answerId": "fish"
+    }
+  ]
+}

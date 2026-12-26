@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 2,
+  "id": "he-moya-semya-71o1-03",
+  "version": 1,
+  "language": "he",
+  "title": "Тётя, дядя и друзья",
+  "presentation": {
+    "intro": "Тим говорит: «В большой семье много добрых людей — давай назовём их на иврите!»",
+    "completionTitle": "Большая дружная семья!",
+    "completionMessage": "Теперь ты знаешь слова для тёти, дяди, друга и двоюродного брата или сестры. Ура!"
+  },
+  "texts": {
+    "en": {
+      "title": "Aunt, Uncle, and Friends",
+      "presentation": {
+        "intro": "Tim says: “In a big family, there are many kind people — let’s name them in Hebrew!”",
+        "completionTitle": "A Big Happy Family!",
+        "completionMessage": "Now you know words for aunt, uncle, friend, and cousin. Hooray!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen to the Hebrew word and choose the right picture.",
+          "hint": "Tim the fox whispers: listen carefully and find the right person."
+        },
+        "ex-2": {
+          "prompt": "Match the words with the right pictures.",
+          "hint": "Tim the fox says: name each person in Hebrew."
+        },
+        "ex-3": {
+          "prompt": "Build the word דודה from the letters.",
+          "hint": "Tim the fox says: this is your mom’s or dad’s sister."
+        },
+        "ex-4": {
+          "prompt": "Listen to the Hebrew word and choose the right picture.",
+          "hint": "Tim the fox says: this person is your mom’s or dad’s brother."
+        },
+        "ex-5": {
+          "prompt": "Match the words with the right pictures.",
+          "hint": "Tim the fox says: there is a friend and family members in the pictures."
+        },
+        "ex-6": {
+          "prompt": "Build the word חבר from the letters.",
+          "hint": "Tim the fox says: it is fun to play and go for walks with this person."
+        }
+      },
+      "words": {
+        "aunt": {
+          "translation": "aunt"
+        },
+        "uncle": {
+          "translation": "uncle"
+        },
+        "cousin": {
+          "translation": "cousin"
+        },
+        "friend": {
+          "translation": "friend"
+        }
+      }
+    },
+    "he": {
+      "title": "דודה, דוד וחברים",
+      "presentation": {
+        "intro": "טים אומר: ״במשפחה גדולה יש הרבה אנשים טובים — בואו נקרא להם בשמות בעברית!״",
+        "completionTitle": "משפחה גדולה ומאוחדת!",
+        "completionMessage": "עכשיו מוכרות לך המילים לדודה, דוד, חבר ובן דוד או בת דודה. הידד!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב למילה בעברית ולבחור בתמונה הנכונה.",
+          "hint": "טים השועל לוחש: להקשיב טוב ולמצוא את האדם הנכון."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים השועל מציע: לקרוא לכל אדם בשם בעברית."
+        },
+        "ex-3": {
+          "prompt": "להרכיב את המילה דודה מהאותיות.",
+          "hint": "טים השועל: זו אחות של אמא או אבא."
+        },
+        "ex-4": {
+          "prompt": "להקשיב למילה בעברית ולבחור בתמונה הנכונה.",
+          "hint": "טים השועל: זה אח של אמא או אבא."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים השועל: בתמונות יש חבר וקרובי משפחה."
+        },
+        "ex-6": {
+          "prompt": "להרכיב את המילה חבר מהאותיות.",
+          "hint": "טים השועל: כיף לשחק ולטייל עם האדם הזה."
+        }
+      },
+      "words": {
+        "aunt": {
+          "translation": "דודה"
+        },
+        "uncle": {
+          "translation": "דוד"
+        },
+        "cousin": {
+          "translation": "בן דוד או בת דודה"
+        },
+        "friend": {
+          "translation": "חבר"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "aunt",
+      "text": "דודה",
+      "spelling": "דודה",
+      "translation": "тётя",
+      "imageId": "aunt-image",
+      "audioId": "aunt-audio"
+    },
+    {
+      "id": "uncle",
+      "text": "דוד",
+      "spelling": "דוד",
+      "translation": "дядя",
+      "imageId": "uncle-image",
+      "audioId": "uncle-audio"
+    },
+    {
+      "id": "friend",
+      "text": "חבר",
+      "spelling": "חבר",
+      "translation": "друг",
+      "imageId": "friend-image",
+      "audioId": "friend-audio"
+    },
+    {
+      "id": "cousin",
+      "text": "בן דוד או בת דודה",
+      "spelling": "בןדוד",
+      "translation": "двоюродный брат или сестра",
+      "imageId": "cousin-image",
+      "audioId": "cousin-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "aunt-image",
+      "path": "/v1/media/f59b695d8c9af868a8e6c878683976c19244b5592b6e35bb01a352ce107ea1f7.png",
+      "kind": "image"
+    },
+    {
+      "id": "aunt-audio",
+      "path": "/v1/media/bef26247e551387fe05a1b2ef07f1a4ad7ee5e04ff790009344ae3da5310fc4d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "uncle-image",
+      "path": "/v1/media/0d07e87741dfbd094c3652de3f91ea4228c59bddcdd6469b6ce2e9d6a52313f2.png",
+      "kind": "image"
+    },
+    {
+      "id": "uncle-audio",
+      "path": "/v1/media/8f4df1fdbfed27a6e23542c9ec89da5d3f5547fc16603b2831ea699b895387a0.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "friend-image",
+      "path": "/v1/media/f045cd24851603b945ee514b4e831a0926488c90f1eaff99e4cfd39772c395fe.png",
+      "kind": "image"
+    },
+    {
+      "id": "friend-audio",
+      "path": "/v1/media/edb18c08079c2658164211b291ad0726cf36b76100092f08fa9588409a8f2266.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "cousin-image",
+      "path": "/v1/media/7eb668cea23a6fe3a1356e0ed78be1ee415bffaa5fc7466b95efa23bd2ef8ca7.png",
+      "kind": "image"
+    },
+    {
+      "id": "cousin-audio",
+      "path": "/v1/media/54b7b59b98956a826309db7918cd3e83d04151289c6bb63a913542d9741c0add.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай слово на иврите и выбери правильную картинку.",
+      "hint": "Тим-лисёнок шепчет: слушай внимательно и найди нужного человека.",
+      "type": "listen-and-select",
+      "wordId": "aunt",
+      "choices": [
+        "aunt",
+        "friend",
+        "uncle"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим-лисёнок советует: называй каждого человека на иврите.",
+      "type": "match-pairs",
+      "wordIds": [
+        "uncle",
+        "friend",
+        "cousin"
+      ],
+      "imageOrder": [
+        "friend",
+        "cousin",
+        "uncle"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово דודה из букв.",
+      "hint": "Тим-лисёнок: это мамина или папина сестра.",
+      "type": "build-word",
+      "wordId": "aunt",
+      "tiles": [
+        {
+          "id": "t5",
+          "letter": "ל"
+        },
+        {
+          "id": "t6",
+          "letter": "מ"
+        },
+        {
+          "id": "t4",
+          "letter": "ה"
+        },
+        {
+          "id": "t3",
+          "letter": "ד"
+        },
+        {
+          "id": "t2",
+          "letter": "ו"
+        },
+        {
+          "id": "t1",
+          "letter": "ד"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай слово на иврите и выбери правильную картинку.",
+      "hint": "Тим-лисёнок: этот человек — брат мамы или папы.",
+      "type": "listen-and-select",
+      "wordId": "uncle",
+      "choices": [
+        "aunt",
+        "cousin",
+        "friend",
+        "uncle"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим-лисёнок: среди картинок есть друг и родственники.",
+      "type": "match-pairs",
+      "wordIds": [
+        "aunt",
+        "uncle",
+        "friend",
+        "cousin"
+      ],
+      "imageOrder": [
+        "uncle",
+        "cousin",
+        "friend",
+        "aunt"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово חבר из букв.",
+      "hint": "Тим-лисёнок: с этим человеком весело играть и гулять.",
+      "type": "build-word",
+      "wordId": "friend",
+      "tiles": [
+        {
+          "id": "t4",
+          "letter": "א"
+        },
+        {
+          "id": "t2",
+          "letter": "ב"
+        },
+        {
+          "id": "t5",
+          "letter": "ל"
+        },
+        {
+          "id": "t1",
+          "letter": "ח"
+        },
+        {
+          "id": "t3",
+          "letter": "ר"
+        }
+      ]
+    }
+  ]
+}

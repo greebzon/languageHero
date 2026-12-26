@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-odezhda-pogoda-02",
+  "version": 1,
+  "language": "en",
+  "title": "Дождик и зонт",
+  "presentation": {
+    "intro": "Тим-лисёнок говорит: «Кап-кап! Давай выберем вещи для дождливого дня.»",
+    "completionTitle": "Дождик тебе знаком!",
+    "completionMessage": "У тебя получилось! Ты узнаёшь rainy, umbrella и boots. Зонт и ботинки пригодятся на прогулке под дождём."
+  },
+  "texts": {
+    "en": {
+      "title": "Rain and an Umbrella",
+      "presentation": {
+        "intro": "Tim the fox says: “Drip, drop! Let’s choose things for a rainy day.”",
+        "completionTitle": "You know rain!",
+        "completionMessage": "You did it! You know rainy, umbrella, and boots. An umbrella and boots are useful for a walk in the rain."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen to the word and choose the picture.",
+          "hint": "This is clothing you wear on top."
+        },
+        "ex-2": {
+          "prompt": "Choose the word for the gap.",
+          "hint": "Listen to the whole sentence and think about the weather."
+        },
+        "ex-3": {
+          "prompt": "Answer Tim in English.",
+          "hint": "Tim asks about clothes for rain."
+        },
+        "ex-4": {
+          "prompt": "Choose the word for the gap.",
+          "hint": "This thing helps you stay dry."
+        },
+        "ex-5": {
+          "prompt": "Answer Tim in English.",
+          "hint": "Tim asks what you wear in the rain."
+        },
+        "ex-6": {
+          "prompt": "Choose the English word from the translation.",
+          "hint": "Think about the weather when it rains."
+        }
+      },
+      "words": {
+        "coat": {
+          "translation": "coat"
+        },
+        "boots": {
+          "translation": "boots"
+        },
+        "rainy": {
+          "translation": "rainy"
+        },
+        "umbrella": {
+          "translation": "umbrella"
+        }
+      }
+    },
+    "he": {
+      "title": "גשם ומטרייה",
+      "presentation": {
+        "intro": "טים השועל אומר: ״טיף-טף! בואו לבחור דברים ליום גשום.״",
+        "completionTitle": "הגשם מוכר!",
+        "completionMessage": "הצלחת! אפשר לזהות rainy, umbrella ו-boots. מטרייה ומגפיים שימושיים לטיול בגשם."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב למילה ולבחור את התמונה.",
+          "hint": "זה בגד שלובשים מעל בגדים אחרים."
+        },
+        "ex-2": {
+          "prompt": "לבחור מילה למקום הריק.",
+          "hint": "להקשיב לכל המשפט ולחשוב על מזג האוויר."
+        },
+        "ex-3": {
+          "prompt": "לענות לטים באנגלית.",
+          "hint": "טים שואל על בגדים לגשם."
+        },
+        "ex-4": {
+          "prompt": "לבחור מילה למקום הריק.",
+          "hint": "הדבר הזה עוזר לא להירטב."
+        },
+        "ex-5": {
+          "prompt": "לענות לטים באנגלית.",
+          "hint": "טים שואל מה לובשים בגשם."
+        },
+        "ex-6": {
+          "prompt": "לבחור את המילה באנגלית לפי התרגום.",
+          "hint": "לחשוב על מזג האוויר כשיורד גשם."
+        }
+      },
+      "words": {
+        "coat": {
+          "translation": "מעיל"
+        },
+        "boots": {
+          "translation": "מגפיים"
+        },
+        "rainy": {
+          "translation": "גשום"
+        },
+        "umbrella": {
+          "translation": "מטרייה"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "rainy",
+      "text": "rainy",
+      "spelling": "rainy",
+      "translation": "дождливо",
+      "imageId": "rainy-image",
+      "audioId": "rainy-audio"
+    },
+    {
+      "id": "coat",
+      "text": "coat",
+      "spelling": "coat",
+      "translation": "пальто",
+      "imageId": "coat-image",
+      "audioId": "coat-audio"
+    },
+    {
+      "id": "boots",
+      "text": "boots",
+      "spelling": "boots",
+      "translation": "ботинки",
+      "imageId": "boots-image",
+      "audioId": "boots-audio"
+    },
+    {
+      "id": "umbrella",
+      "text": "umbrella",
+      "spelling": "umbrella",
+      "translation": "зонт",
+      "imageId": "umbrella-image",
+      "audioId": "umbrella-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "rainy-image",
+      "path": "/v1/media/f779ffb8713f51f783084a6b0bce50422bcfadc62596a0602bacaa5533d49bd8.png",
+      "kind": "image"
+    },
+    {
+      "id": "rainy-audio",
+      "path": "/v1/media/af920601365b971eda00331319fbf1298b6b4635b14228ccd9f16a3fd44982ac.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "coat-image",
+      "path": "/v1/media/d5dd323925b52e091f3d7970384f4fedc17f4aa4a182cc7a4266f330052bd5c0.png",
+      "kind": "image"
+    },
+    {
+      "id": "coat-audio",
+      "path": "/v1/media/cc0ff401a9d1946e856663b6740cbd8d1d87856cdb31f52f963c393e0d0eb888.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "boots-image",
+      "path": "/v1/media/9a15d6e93d8a3f3ded11a420c78d6dcc89ed62fddb1fcba2b2ee6ffd65df3b9c.png",
+      "kind": "image"
+    },
+    {
+      "id": "boots-audio",
+      "path": "/v1/media/b54fdbf9bc1cf77a64e9bf1a5be87c3873cd8e137a05397421e34fd4870a94f4.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "umbrella-image",
+      "path": "/v1/media/8151344ebabf4e5307e4e339a7b79744aea6fd56869d13b864ea847e9a8ab432.png",
+      "kind": "image"
+    },
+    {
+      "id": "umbrella-audio",
+      "path": "/v1/media/a8afc3989b4f258a93ed560a4364e2055ad2b063d76586e89064fbdccf8b6f16.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-1-audio",
+      "path": "/v1/media/42ce0fb3ff9657625d55f9114d75c198900b60596b83adebadb24b380740a136.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-2-audio",
+      "path": "/v1/media/c3bb010ac8d04388ea40e49d2261b40e3d552c36a45536c0d158992314365cdf.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-3-audio",
+      "path": "/v1/media/9e8ae689d368737c7d53d5f358b7bf27c870f2827f2ec3371555c0eb0e84f2e1.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-4-audio",
+      "path": "/v1/media/03066c323294f337879096a842fc44b2e8fb1076dd0ec5b0df31c7c8e196f1e4.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-1-audio",
+      "path": "/v1/media/9411325280bea9142689b372c9e62402452c72661b92b4fc5607e7a0b3a5dfaf.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-1-audio",
+      "path": "/v1/media/946f6ffb2de4b71067df569f2d29e03565f5a64ee22848f183c5119711cac4cd.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-2-audio",
+      "path": "/v1/media/b297e88aa16491264997d26bdc929763ec23b10266989944aec7fa2e81f47da2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-3-audio",
+      "path": "/v1/media/a0af6726661f864c37e69fcd197734626cec19f16e7afa9c5dd36e3087d49872.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-4-audio",
+      "path": "/v1/media/3669e31eeb84cae72ec98d173beb2d1d5cdb911743440f4c89e8d936ebc0a1a6.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-1-audio",
+      "path": "/v1/media/8d909be084a8bb0f16ebeacd4b844349ea59c12a9a5356a38119245970a33317.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай слово и выбери картинку.",
+      "hint": "Это одежда, которую надевают сверху.",
+      "type": "listen-and-select",
+      "wordId": "coat",
+      "choices": [
+        "boots",
+        "coat",
+        "rainy",
+        "umbrella"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Послушай всё предложение и подумай о погоде.",
+      "type": "fill-gap",
+      "before": "It is",
+      "after": "today.",
+      "options": [
+        {
+          "id": "umbrella",
+          "text": "umbrella",
+          "wordId": "umbrella"
+        },
+        {
+          "id": "boots",
+          "text": "boots",
+          "wordId": "boots"
+        },
+        {
+          "id": "rainy",
+          "text": "rainy",
+          "wordId": "rainy"
+        },
+        {
+          "id": "coat",
+          "text": "coat",
+          "wordId": "coat"
+        }
+      ],
+      "answerId": "rainy",
+      "audioId": "ex-6-line-1-audio"
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Ответь Тиму по-английски.",
+      "hint": "Тим спрашивает об одежде для дождя.",
+      "type": "dialogue",
+      "question": "What do you put on when it is rainy?",
+      "audioId": "ex-5-line-1-audio",
+      "replies": [
+        {
+          "id": "r2",
+          "text": "I see boots.",
+          "audioId": "ex-5-line-3-audio"
+        },
+        {
+          "id": "r3",
+          "text": "It is rainy.",
+          "audioId": "ex-5-line-4-audio"
+        },
+        {
+          "id": "r1",
+          "text": "I put on a coat.",
+          "audioId": "ex-5-line-2-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "coat"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Эта вещь помогает не промокнуть.",
+      "type": "fill-gap",
+      "before": "I have an",
+      "after": ".",
+      "options": [
+        {
+          "id": "rainy",
+          "text": "rainy",
+          "wordId": "rainy"
+        },
+        {
+          "id": "umbrella",
+          "text": "umbrella",
+          "wordId": "umbrella"
+        },
+        {
+          "id": "coat",
+          "text": "coat",
+          "wordId": "coat"
+        },
+        {
+          "id": "boots",
+          "text": "boots",
+          "wordId": "boots"
+        }
+      ],
+      "answerId": "umbrella",
+      "audioId": "ex-2-line-1-audio"
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Ответь Тиму по-английски.",
+      "hint": "Тим спрашивает, что ты надеваешь в дождь.",
+      "type": "dialogue",
+      "question": "What do you put on in rain?",
+      "audioId": "ex-1-line-1-audio",
+      "replies": [
+        {
+          "id": "r1",
+          "text": "I put on boots.",
+          "audioId": "ex-1-line-2-audio"
+        },
+        {
+          "id": "r2",
+          "text": "It is rainy.",
+          "audioId": "ex-1-line-3-audio"
+        },
+        {
+          "id": "r3",
+          "text": "I see an umbrella.",
+          "audioId": "ex-1-line-4-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "boots"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Выбери английское слово по переводу.",
+      "hint": "Подумай о погоде, когда идёт дождь.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "translation",
+          "wordId": "rainy"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "coat",
+          "wordId": "coat"
+        },
+        {
+          "id": "umbrella",
+          "wordId": "umbrella"
+        },
+        {
+          "id": "rainy",
+          "wordId": "rainy"
+        },
+        {
+          "id": "boots",
+          "wordId": "boots"
+        }
+      ],
+      "answerId": "rainy"
+    }
+  ]
+}

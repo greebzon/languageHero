@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 2,
+  "id": "he-schitaem-do-desyati-cx0s-03",
+  "version": 1,
+  "language": "he",
+  "title": "Считаем до десяти",
+  "presentation": {
+    "intro": "Тим говорит: «Финиш уже рядом! Считаем восемь, девять, десять — и празднуем!»",
+    "completionTitle": "Ты считаешь до десяти!",
+    "completionMessage": "Отлично! Ты умеешь считать на иврите до десяти: восемь, девять, десять. Попробуй назвать все числа по порядку."
+  },
+  "texts": {
+    "en": {
+      "title": "Counting to Ten",
+      "presentation": {
+        "intro": "Tim says: “The finish is close! Count eight, nine, ten — then celebrate!”",
+        "completionTitle": "You can count to ten!",
+        "completionMessage": "Great! You can count in Hebrew to ten: eight, nine, ten. Try saying all the numbers in order."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim says: this number comes after seven."
+        },
+        "ex-2": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim counts in order: after eight comes the next number."
+        },
+        "ex-3": {
+          "prompt": "Build the word from letters.",
+          "hint": "Tim stacked eight blocks. Choose the letters carefully!"
+        },
+        "ex-4": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim gives a hint: this number comes before ten."
+        },
+        "ex-5": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim counts: eight, nine, ten. Find a match for each word."
+        },
+        "ex-6": {
+          "prompt": "Build the word from letters.",
+          "hint": "Tim is celebrating: this is the last number when counting to ten!"
+        }
+      },
+      "words": {
+        "ten": {
+          "translation": "ten"
+        },
+        "nine": {
+          "translation": "nine"
+        },
+        "eight": {
+          "translation": "eight"
+        }
+      }
+    },
+    "he": {
+      "title": "סופרים עד עשר",
+      "presentation": {
+        "intro": "טים אומר: \"הסוף כבר קרוב! נספור שמונה, תשע, עשר — ונחגוג!\"",
+        "completionTitle": "אפשר לספור עד עשר!",
+        "completionMessage": "כל הכבוד! אפשר לספור בעברית עד עשר: שמונה, תשע, עשר. נסו לומר את כל המספרים לפי הסדר."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב ולבחור את התמונה הנכונה.",
+          "hint": "טים אומר: המספר הזה בא אחרי שבע."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים סופר לפי הסדר: אחרי שמונה בא המספר הבא."
+        },
+        "ex-3": {
+          "prompt": "להרכיב את המילה מהאותיות.",
+          "hint": "טים בנה מגדל משמונה קוביות. לבחור את האותיות בזהירות!"
+        },
+        "ex-4": {
+          "prompt": "להקשיב ולבחור את התמונה הנכונה.",
+          "hint": "טים רומז: המספר הזה בא לפני עשר."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים סופר: שמונה, תשע, עשר. למצוא זוג לכל מילה."
+        },
+        "ex-6": {
+          "prompt": "להרכיב את המילה מהאותיות.",
+          "hint": "טים חוגג: זה המספר האחרון בספירה עד עשר!"
+        }
+      },
+      "words": {
+        "ten": {
+          "translation": "עשר"
+        },
+        "nine": {
+          "translation": "תשע"
+        },
+        "eight": {
+          "translation": "שמונה"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "eight",
+      "text": "שמונה",
+      "spelling": "שמונה",
+      "translation": "восемь",
+      "imageId": "eight-image",
+      "audioId": "eight-audio"
+    },
+    {
+      "id": "nine",
+      "text": "תשע",
+      "spelling": "תשע",
+      "translation": "девять",
+      "imageId": "nine-image",
+      "audioId": "nine-audio"
+    },
+    {
+      "id": "ten",
+      "text": "עשר",
+      "spelling": "עשר",
+      "translation": "десять",
+      "imageId": "ten-image",
+      "audioId": "ten-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "eight-image",
+      "path": "/v1/media/4b77f692529fb8311912970fd00c8f4846c959aa7ebe56a7f4ab1bd61b5516eb.png",
+      "kind": "image"
+    },
+    {
+      "id": "eight-audio",
+      "path": "/v1/media/4fdfc18d5da512cb09e26e6017a182b0f11f12b804fb705f25883c0100ecd736.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "nine-image",
+      "path": "/v1/media/771b1b2ab1a043145c84de99d0caadf0335a32b8fe00d39087e5a2226beb8f4a.png",
+      "kind": "image"
+    },
+    {
+      "id": "nine-audio",
+      "path": "/v1/media/39d804ceabc0fc6233bbc0c257266eec69a4a59038155be7bd8c563eea518e71.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ten-image",
+      "path": "/v1/media/dd55c3b1462ae1abf1b01f11520d91266429c392799b6401892f5c7f3bfdcc52.png",
+      "kind": "image"
+    },
+    {
+      "id": "ten-audio",
+      "path": "/v1/media/f385944fa7a5acfd14e74bd152766a5a86c0d7bd302fdc62779256ffda5ce958.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай и выбери нужную картинку.",
+      "hint": "Тим говорит: это число идёт после семи.",
+      "type": "listen-and-select",
+      "wordId": "eight",
+      "choices": [
+        "ten",
+        "nine",
+        "eight"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим считает по порядку: после восьми идёт следующее число.",
+      "type": "match-pairs",
+      "wordIds": [
+        "eight",
+        "nine",
+        "ten"
+      ],
+      "imageOrder": [
+        "ten",
+        "eight",
+        "nine"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим сложил восемь кубиков. Выбирай буквы внимательно!",
+      "type": "build-word",
+      "wordId": "eight",
+      "tiles": [
+        {
+          "id": "t1",
+          "letter": "ש"
+        },
+        {
+          "id": "t4",
+          "letter": "נ"
+        },
+        {
+          "id": "t2",
+          "letter": "מ"
+        },
+        {
+          "id": "t5",
+          "letter": "ה"
+        },
+        {
+          "id": "t3",
+          "letter": "ו"
+        },
+        {
+          "id": "t6",
+          "letter": "ב"
+        },
+        {
+          "id": "t7",
+          "letter": "ל"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай и выбери нужную картинку.",
+      "hint": "Тим подсказывает: это число стоит перед десятью.",
+      "type": "listen-and-select",
+      "wordId": "nine",
+      "choices": [
+        "eight",
+        "ten",
+        "nine"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим считает: восемь, девять, десять. Найди пару для каждого слова.",
+      "type": "match-pairs",
+      "wordIds": [
+        "nine",
+        "ten"
+      ],
+      "imageOrder": [
+        "nine",
+        "ten"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим празднует: это последнее число в счёте до десяти!",
+      "type": "build-word",
+      "wordId": "ten",
+      "tiles": [
+        {
+          "id": "t1",
+          "letter": "ע"
+        },
+        {
+          "id": "t4",
+          "letter": "ב"
+        },
+        {
+          "id": "t3",
+          "letter": "ר"
+        },
+        {
+          "id": "t5",
+          "letter": "ל"
+        },
+        {
+          "id": "t2",
+          "letter": "ש"
+        }
+      ]
+    }
+  ]
+}

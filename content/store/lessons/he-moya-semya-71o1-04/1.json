@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 2,
+  "id": "he-moya-semya-71o1-04",
+  "version": 1,
+  "language": "he",
+  "title": "Дом, родитель и улыбка",
+  "presentation": {
+    "intro": "Тим говорит: «Дом и семья дарят улыбки! Давай соберём последние слова.»",
+    "completionTitle": "Семейная коллекция готова!",
+    "completionMessage": "Ты умеешь назвать дом, родителя, ребёнка и улыбку на иврите. Отличная работа!"
+  },
+  "texts": {
+    "en": {
+      "title": "Home, Parent, and Smile",
+      "presentation": {
+        "intro": "Tim says: “Home and family bring smiles! Let’s collect the last words.”",
+        "completionTitle": "Family Collection Complete!",
+        "completionMessage": "You can name home, parent, child, and smile in Hebrew. Great job!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim the fox: It is a place where people live."
+        },
+        "ex-2": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim the fox: Look for a grown-up and a little one."
+        },
+        "ex-3": {
+          "prompt": "Build the word from the letters.",
+          "hint": "Tim the fox: This happens when you feel happy."
+        },
+        "ex-4": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim the fox: It is a mom, dad, or another grown-up in the family."
+        },
+        "ex-5": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim the fox: Find a place to live and a happy face."
+        },
+        "ex-6": {
+          "prompt": "Build the word from the letters.",
+          "hint": "Tim the fox: It is a boy or a girl."
+        }
+      },
+      "words": {
+        "home": {
+          "translation": "home"
+        },
+        "child": {
+          "translation": "child"
+        },
+        "smile": {
+          "translation": "smile"
+        },
+        "parent": {
+          "translation": "parent"
+        }
+      }
+    },
+    "he": {
+      "title": "בית, הורה וחיוך",
+      "presentation": {
+        "intro": "טים אומר: ״בית ומשפחה מביאים חיוכים! בואו נאסוף את המילים האחרונות.״",
+        "completionTitle": "אוסף המשפחה מוכן!",
+        "completionMessage": "אפשר להגיד בית, הורה, ילד וחיוך בעברית. עבודה נהדרת!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "הקשיבו ובחרו את התמונה הנכונה.",
+          "hint": "טים השועל: זה מקום שאנשים גרים בו."
+        },
+        "ex-2": {
+          "prompt": "חברו את המילים לתמונות המתאימות.",
+          "hint": "טים השועל: חפשו מבוגר וילד קטן."
+        },
+        "ex-3": {
+          "prompt": "הרכיבו מילה מהאותיות.",
+          "hint": "טים השועל: כך קורה כששמחים."
+        },
+        "ex-4": {
+          "prompt": "הקשיבו ובחרו את התמונה הנכונה.",
+          "hint": "טים השועל: זאת אמא, אבא או מבוגר אחר במשפחה."
+        },
+        "ex-5": {
+          "prompt": "חברו את המילים לתמונות המתאימות.",
+          "hint": "טים השועל: מצאו מקום לגור בו ופנים שמחות."
+        },
+        "ex-6": {
+          "prompt": "הרכיבו מילה מהאותיות.",
+          "hint": "טים השועל: זה בן או בת."
+        }
+      },
+      "words": {
+        "home": {
+          "translation": "בית"
+        },
+        "child": {
+          "translation": "ילד"
+        },
+        "smile": {
+          "translation": "חיוך"
+        },
+        "parent": {
+          "translation": "הורה"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "home",
+      "text": "בית",
+      "spelling": "בית",
+      "translation": "дом",
+      "imageId": "home-image",
+      "audioId": "home-audio"
+    },
+    {
+      "id": "parent",
+      "text": "הורה",
+      "spelling": "הורה",
+      "translation": "родитель",
+      "imageId": "parent-image",
+      "audioId": "parent-audio"
+    },
+    {
+      "id": "child",
+      "text": "ילד",
+      "spelling": "ילד",
+      "translation": "ребёнок",
+      "imageId": "child-image",
+      "audioId": "child-audio"
+    },
+    {
+      "id": "smile",
+      "text": "חיוך",
+      "spelling": "חיוך",
+      "translation": "улыбка",
+      "imageId": "smile-image",
+      "audioId": "smile-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "home-image",
+      "path": "/v1/media/dc98c4b13c4a99c83711a0a5988b54864272df9772da27e3948ee584360c9e82.png",
+      "kind": "image"
+    },
+    {
+      "id": "home-audio",
+      "path": "/v1/media/6a5e3a7bf896e6d4b03302edc756ad4789d7c51615d84b94c8ef83bf3d760a79.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "parent-image",
+      "path": "/v1/media/79bef5e1d30933a070047df768c37583f8381a3593a9d13fd6bec53a2df0a1df.png",
+      "kind": "image"
+    },
+    {
+      "id": "parent-audio",
+      "path": "/v1/media/45df09119f9201ceb0a8a30ab0e1142a73da5ab8b95645f8f7691939f085c494.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "child-image",
+      "path": "/v1/media/76492562f4e21e78dc7d96bacbc39db0639d181c75651bee00b786fcaa7f042a.png",
+      "kind": "image"
+    },
+    {
+      "id": "child-audio",
+      "path": "/v1/media/25d2ece005c5718496088d0770ab6e68bb04e6eabfba697b3467e267c62c6496.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "smile-image",
+      "path": "/v1/media/67410ce9bb09e5ee9a8b04b55cca6a6ab32310f8c693bc41865d472bcff988d6.png",
+      "kind": "image"
+    },
+    {
+      "id": "smile-audio",
+      "path": "/v1/media/c792b89a6851e213e43182a61c1dadd8cb6371a2c5b5cdafd2a4e34c33099bda.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай и выбери правильную картинку.",
+      "hint": "Тим-лисёнок: это место, где живут люди.",
+      "type": "listen-and-select",
+      "wordId": "home",
+      "choices": [
+        "home",
+        "smile",
+        "child"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова с подходящими картинками.",
+      "hint": "Тим-лисёнок: ищи взрослого и малыша.",
+      "type": "match-pairs",
+      "wordIds": [
+        "parent",
+        "child"
+      ],
+      "imageOrder": [
+        "parent",
+        "child"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим-лисёнок: так бывает, когда тебе весело.",
+      "type": "build-word",
+      "wordId": "smile",
+      "tiles": [
+        {
+          "id": "t5",
+          "letter": "ב"
+        },
+        {
+          "id": "t2",
+          "letter": "י"
+        },
+        {
+          "id": "t1",
+          "letter": "ח"
+        },
+        {
+          "id": "t4",
+          "letter": "ך"
+        },
+        {
+          "id": "t6",
+          "letter": "ל"
+        },
+        {
+          "id": "t3",
+          "letter": "ו"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай и выбери правильную картинку.",
+      "hint": "Тим-лисёнок: это мама, папа или другой взрослый в семье.",
+      "type": "listen-and-select",
+      "wordId": "parent",
+      "choices": [
+        "smile",
+        "child",
+        "home",
+        "parent"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова с подходящими картинками.",
+      "hint": "Тим-лисёнок: найди место для жизни и радостное лицо.",
+      "type": "match-pairs",
+      "wordIds": [
+        "home",
+        "smile"
+      ],
+      "imageOrder": [
+        "home",
+        "smile"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим-лисёнок: это мальчик или девочка.",
+      "type": "build-word",
+      "wordId": "child",
+      "tiles": [
+        {
+          "id": "t2",
+          "letter": "ל"
+        },
+        {
+          "id": "t1",
+          "letter": "י"
+        },
+        {
+          "id": "t4",
+          "letter": "ה"
+        },
+        {
+          "id": "t3",
+          "letter": "ד"
+        },
+        {
+          "id": "t5",
+          "letter": "ר"
+        }
+      ]
+    }
+  ]
+}

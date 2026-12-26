@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 2,
+  "id": "he-podvodnyy-mir-morskie-obitateli-k0dv-01",
+  "version": 1,
+  "language": "he",
+  "title": "Друзья в волнах",
+  "presentation": {
+    "intro": "Привет! Я Тим-лисёнок. Давай познакомимся с добрыми жителями моря!",
+    "completionTitle": "Морские друзья найдены!",
+    "completionMessage": "Здорово! Теперь ты умеешь назвать на иврите дельфина, кита, краба и осьминога."
+  },
+  "texts": {
+    "en": {
+      "title": "Friends in the Waves",
+      "presentation": {
+        "intro": "Hi! I'm Tim the fox. Let's meet the kind sea animals!",
+        "completionTitle": "Sea Friends Found!",
+        "completionMessage": "Great! Now you can say dolphin, whale, crab, and octopus in Hebrew."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen to the word and choose the right picture.",
+          "hint": "Tim says: This friend jumps out of the water and likes to swim near ships."
+        },
+        "ex-2": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim says: Find the big swimmer and the friend with claws."
+        },
+        "ex-3": {
+          "prompt": "Build the word from the letters.",
+          "hint": "Tim says: This sea friend has smooth skin and a happy jump."
+        },
+        "ex-4": {
+          "prompt": "Listen to the word and choose the right picture.",
+          "hint": "Tim says: This huge friend has a tail and lives in the sea."
+        },
+        "ex-5": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim says: One friend hides on the sea floor, and the other waves long tentacles."
+        },
+        "ex-6": {
+          "prompt": "Build the word from the letters.",
+          "hint": "Tim says: This sea friend has eight long tentacles."
+        }
+      },
+      "words": {
+        "crab": {
+          "translation": "crab"
+        },
+        "whale": {
+          "translation": "whale"
+        },
+        "dolphin": {
+          "translation": "dolphin"
+        },
+        "octopus": {
+          "translation": "octopus"
+        }
+      }
+    },
+    "he": {
+      "title": "חברים בגלים",
+      "presentation": {
+        "intro": "שלום! אני טים השועל. בואו נכיר את החברים הטובים בים!",
+        "completionTitle": "חברי הים נמצאו!",
+        "completionMessage": "נהדר! עכשיו אפשר לומר בעברית דולפין, לווייתן, סרטן ותמנון."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב למילה ולבחור את התמונה הנכונה.",
+          "hint": "טים אומר: החבר הזה קופץ מהמים ואוהב לשחות ליד ספינות."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים אומר: למצוא את השחיין הגדול ואת החבר עם הצבתות."
+        },
+        "ex-3": {
+          "prompt": "לבנות את המילה מהאותיות.",
+          "hint": "טים אומר: לחבר הים הזה יש עור חלק וקפיצה שמחה."
+        },
+        "ex-4": {
+          "prompt": "להקשיב למילה ולבחור את התמונה הנכונה.",
+          "hint": "טים אומר: לחבר הענקי הזה יש זנב, והוא חי בים."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים אומר: חבר אחד מתחבא בקרקעית הים, והאחר מנופף במחושים ארוכים."
+        },
+        "ex-6": {
+          "prompt": "לבנות את המילה מהאותיות.",
+          "hint": "טים אומר: לחבר הים הזה יש שמונה מחושים ארוכים."
+        }
+      },
+      "words": {
+        "crab": {
+          "translation": "סרטן"
+        },
+        "whale": {
+          "translation": "לווייתן"
+        },
+        "dolphin": {
+          "translation": "דולפין"
+        },
+        "octopus": {
+          "translation": "תמנון"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "dolphin",
+      "text": "דולפין",
+      "spelling": "דולפין",
+      "translation": "дельфин",
+      "imageId": "dolphin-image",
+      "audioId": "dolphin-audio"
+    },
+    {
+      "id": "whale",
+      "text": "לווייתן",
+      "spelling": "לווייתן",
+      "translation": "кит",
+      "imageId": "whale-image",
+      "audioId": "whale-audio"
+    },
+    {
+      "id": "crab",
+      "text": "סרטן",
+      "spelling": "סרטן",
+      "translation": "краб",
+      "imageId": "crab-image",
+      "audioId": "crab-audio"
+    },
+    {
+      "id": "octopus",
+      "text": "תמנון",
+      "spelling": "תמנון",
+      "translation": "осьминог",
+      "imageId": "octopus-image",
+      "audioId": "octopus-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "dolphin-image",
+      "path": "/v1/media/f192f6a912dfd5975038e891d61716311f9a60d4aad727b777994d5f46c34f3d.png",
+      "kind": "image"
+    },
+    {
+      "id": "dolphin-audio",
+      "path": "/v1/media/2c483f9dc97b4865d334e2f501dd1769b5da77f0c1bbf4d82d624e7656d90968.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "whale-image",
+      "path": "/v1/media/12325d600c850765331909f411ed59452366d7e4bf42227e23bc57d618e596fb.png",
+      "kind": "image"
+    },
+    {
+      "id": "whale-audio",
+      "path": "/v1/media/7777c72b9324c5149140fb66600e543217017aa2e56480ba351699eecfbf2fd1.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "crab-image",
+      "path": "/v1/media/90b8ff5dc7420c07897fe54b5d4b1df3a2e14625de610299ecefbc67b9a71401.png",
+      "kind": "image"
+    },
+    {
+      "id": "crab-audio",
+      "path": "/v1/media/d216ac1c63a34f90ec5fea23528691a6ae8fe3ddbe51e031759a45f802d961ba.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "octopus-image",
+      "path": "/v1/media/aad94f4b5f6aa333418b492ff676040571dfa3d67e4e8d1082e88968abee57a2.png",
+      "kind": "image"
+    },
+    {
+      "id": "octopus-audio",
+      "path": "/v1/media/ec29a8b3a5aa6bc2f0f2a8b5417c5798c808553ff5c5c93169c9085fa3520af4.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай слово и выбери правильную картинку.",
+      "hint": "Тим говорит: этот друг прыгает из воды и любит плавать рядом с кораблями.",
+      "type": "listen-and-select",
+      "wordId": "dolphin",
+      "choices": [
+        "whale",
+        "dolphin",
+        "crab"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим говорит: найди большого пловца и друга с клешнями.",
+      "type": "match-pairs",
+      "wordIds": [
+        "whale",
+        "crab"
+      ],
+      "imageOrder": [
+        "whale",
+        "crab"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим говорит: у этого морского друга гладкая кожа и весёлый прыжок.",
+      "type": "build-word",
+      "wordId": "dolphin",
+      "tiles": [
+        {
+          "id": "t4",
+          "letter": "פ"
+        },
+        {
+          "id": "t1",
+          "letter": "ד"
+        },
+        {
+          "id": "t5",
+          "letter": "י"
+        },
+        {
+          "id": "t2",
+          "letter": "ו"
+        },
+        {
+          "id": "t8",
+          "letter": "ה"
+        },
+        {
+          "id": "t6",
+          "letter": "ן"
+        },
+        {
+          "id": "t7",
+          "letter": "ב"
+        },
+        {
+          "id": "t3",
+          "letter": "ל"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай слово и выбери правильную картинку.",
+      "hint": "Тим говорит: у этого огромного друга есть хвост, и он живёт в море.",
+      "type": "listen-and-select",
+      "wordId": "whale",
+      "choices": [
+        "whale",
+        "dolphin",
+        "crab",
+        "octopus"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим говорит: один друг прячется на дне, а другой машет длинными щупальцами.",
+      "type": "match-pairs",
+      "wordIds": [
+        "crab",
+        "octopus"
+      ],
+      "imageOrder": [
+        "crab",
+        "octopus"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим говорит: у этого морского друга восемь длинных щупалец.",
+      "type": "build-word",
+      "wordId": "octopus",
+      "tiles": [
+        {
+          "id": "t3",
+          "letter": "נ"
+        },
+        {
+          "id": "t5",
+          "letter": "ן"
+        },
+        {
+          "id": "t1",
+          "letter": "ת"
+        },
+        {
+          "id": "t6",
+          "letter": "ב"
+        },
+        {
+          "id": "t2",
+          "letter": "מ"
+        },
+        {
+          "id": "t4",
+          "letter": "ו"
+        },
+        {
+          "id": "t7",
+          "letter": "ה"
+        }
+      ]
+    }
+  ]
+}

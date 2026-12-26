@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 2,
+  "id": "he-moya-semya-71o1-02",
+  "version": 1,
+  "language": "he",
+  "title": "Брат и старшие родные",
+  "presentation": {
+    "intro": "Тим говорит: «Поищем родных на картинках и дружно повторим ивритские слова!»",
+    "completionTitle": "Семейные слова найдены!",
+    "completionMessage": "Теперь ты знаешь, как на иврите брат, бабушка, дедушка и вся семья. Молодец!"
+  },
+  "texts": {
+    "en": {
+      "title": "Brother and Older Family Members",
+      "presentation": {
+        "intro": "Tim says: “Let’s find family members in the pictures and say the Hebrew words together!”",
+        "completionTitle": "Family words found!",
+        "completionMessage": "Now you know how to say brother, grandma, grandpa, and the whole family in Hebrew. Great job!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen to the word and choose the right picture.",
+          "hint": "Tim: This is a boy in your family, not your mom or dad."
+        },
+        "ex-2": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim: Remember the older woman, the older man, and all the family together."
+        },
+        "ex-3": {
+          "prompt": "Build the word from the letters.",
+          "hint": "Tim: These are all your family members together."
+        },
+        "ex-4": {
+          "prompt": "Listen to the word and choose the right picture.",
+          "hint": "Tim: This is the older man in the family."
+        },
+        "ex-5": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim: Find the boy in the family and the older woman."
+        },
+        "ex-6": {
+          "prompt": "Build the word from the letters.",
+          "hint": "Tim: This is the older woman in the family. She may read you stories."
+        }
+      },
+      "words": {
+        "family": {
+          "translation": "family"
+        },
+        "brother": {
+          "translation": "brother"
+        },
+        "grandma": {
+          "translation": "grandma"
+        },
+        "grandpa": {
+          "translation": "grandpa"
+        }
+      }
+    },
+    "he": {
+      "title": "אח וקרובי משפחה מבוגרים",
+      "presentation": {
+        "intro": "טים אומר: ״בואו נחפש קרובי משפחה בתמונות ונחזור יחד על המילים בעברית!״",
+        "completionTitle": "מצאנו מילים של משפחה!",
+        "completionMessage": "עכשיו יודעים איך אומרים בעברית אח, סבתא, סבא וכל המשפחה. כל הכבוד!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב למילה ולבחור את התמונה המתאימה.",
+          "hint": "טים: זה ילד מהמשפחה, לא אמא ולא אבא."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים לתמונות המתאימות.",
+          "hint": "טים: להיזכר מי האישה המבוגרת, מי הגבר המבוגר וכל בני המשפחה יחד."
+        },
+        "ex-3": {
+          "prompt": "להרכיב את המילה מהאותיות.",
+          "hint": "טים: אלה כל בני המשפחה יחד."
+        },
+        "ex-4": {
+          "prompt": "להקשיב למילה ולבחור את התמונה המתאימה.",
+          "hint": "טים: זה הגבר המבוגר במשפחה."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים לתמונות המתאימות.",
+          "hint": "טים: למצוא את הילד במשפחה ואת האישה המבוגרת."
+        },
+        "ex-6": {
+          "prompt": "להרכיב את המילה מהאותיות.",
+          "hint": "טים: זו האישה המבוגרת במשפחה. היא יכולה לקרוא סיפורים."
+        }
+      },
+      "words": {
+        "family": {
+          "translation": "משפחה"
+        },
+        "brother": {
+          "translation": "אח"
+        },
+        "grandma": {
+          "translation": "סבתא"
+        },
+        "grandpa": {
+          "translation": "סבא"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "brother",
+      "text": "אח",
+      "spelling": "אח",
+      "translation": "брат",
+      "imageId": "brother-image",
+      "audioId": "brother-audio"
+    },
+    {
+      "id": "grandma",
+      "text": "סבתא",
+      "spelling": "סבתא",
+      "translation": "бабушка",
+      "imageId": "grandma-image",
+      "audioId": "grandma-audio"
+    },
+    {
+      "id": "grandpa",
+      "text": "סבא",
+      "spelling": "סבא",
+      "translation": "дедушка",
+      "imageId": "grandpa-image",
+      "audioId": "grandpa-audio"
+    },
+    {
+      "id": "family",
+      "text": "משפחה",
+      "spelling": "משפחה",
+      "translation": "семья",
+      "imageId": "family-image",
+      "audioId": "family-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "brother-image",
+      "path": "/v1/media/e4f43c2c71f2b4c150b9133acf4af1e4e23c6c66e60fc4b8a9794b0699d45a96.png",
+      "kind": "image"
+    },
+    {
+      "id": "brother-audio",
+      "path": "/v1/media/bb6121e20972514896b53010af030f4fca668b5064be867aed6136adc9ee5ce0.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "grandma-image",
+      "path": "/v1/media/d666615f8fcf329744703ada99f972cdf9c5cb3e27a47f53c0a43c030cc793ab.png",
+      "kind": "image"
+    },
+    {
+      "id": "grandma-audio",
+      "path": "/v1/media/bdaadef0e6c92b1e57fc84a70712a154d73fc8059d3fe75d53e80ca0819bba2f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "grandpa-image",
+      "path": "/v1/media/d57d6430c38e19e32f9cf88bdf92683daf7c79a10c6890aae005aaee7aec5eec.png",
+      "kind": "image"
+    },
+    {
+      "id": "grandpa-audio",
+      "path": "/v1/media/5259149f3fb37b487d35e7502efc233b2691f59fcd95f598ad723f82ff2c9a6a.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "family-image",
+      "path": "/v1/media/a48c30b794994123a90e59a4ee69019efbbce89a245b8afcbdf5b03f184e2662.png",
+      "kind": "image"
+    },
+    {
+      "id": "family-audio",
+      "path": "/v1/media/07218ee9807a624a2edbd9a6c184b7864d0138265c131b91f9ca200947d11766.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай слово и выбери нужную картинку.",
+      "hint": "Тим: Это мальчик из твоей семьи, не мама и не папа.",
+      "type": "listen-and-select",
+      "wordId": "brother",
+      "choices": [
+        "grandpa",
+        "grandma",
+        "brother"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова с подходящими картинками.",
+      "hint": "Тим: Вспомни, кто старшая женщина, старший мужчина и все родные вместе.",
+      "type": "match-pairs",
+      "wordIds": [
+        "grandma",
+        "grandpa",
+        "family"
+      ],
+      "imageOrder": [
+        "family",
+        "grandma",
+        "grandpa"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим: Это все родные люди вместе.",
+      "type": "build-word",
+      "wordId": "family",
+      "tiles": [
+        {
+          "id": "t1",
+          "letter": "מ"
+        },
+        {
+          "id": "t7",
+          "letter": "ל"
+        },
+        {
+          "id": "t4",
+          "letter": "ח"
+        },
+        {
+          "id": "t5",
+          "letter": "ה"
+        },
+        {
+          "id": "t2",
+          "letter": "ש"
+        },
+        {
+          "id": "t6",
+          "letter": "ק"
+        },
+        {
+          "id": "t3",
+          "letter": "פ"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай слово и выбери нужную картинку.",
+      "hint": "Тим: Это старший мужчина в семье.",
+      "type": "listen-and-select",
+      "wordId": "grandpa",
+      "choices": [
+        "grandpa",
+        "brother",
+        "family"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова с подходящими картинками.",
+      "hint": "Тим: Найди мальчика из семьи и старшую женщину.",
+      "type": "match-pairs",
+      "wordIds": [
+        "brother",
+        "grandma"
+      ],
+      "imageOrder": [
+        "grandma",
+        "brother"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим: Это старшая женщина в семье. Она может читать тебе сказки.",
+      "type": "build-word",
+      "wordId": "grandma",
+      "tiles": [
+        {
+          "id": "t1",
+          "letter": "ס"
+        },
+        {
+          "id": "t6",
+          "letter": "ח"
+        },
+        {
+          "id": "t3",
+          "letter": "ת"
+        },
+        {
+          "id": "t4",
+          "letter": "א"
+        },
+        {
+          "id": "t5",
+          "letter": "מ"
+        },
+        {
+          "id": "t2",
+          "letter": "ב"
+        }
+      ]
+    }
+  ]
+}

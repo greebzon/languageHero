@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 2,
+  "id": "he-ferma-zizo-03",
+  "version": 1,
+  "language": "he",
+  "title": "Что есть на ферме",
+  "presentation": {
+    "intro": "Тим говорит: «Пора осмотреть ферму: здесь есть полезные вещи и интересные места!»",
+    "completionTitle": "Ферма изучена!",
+    "completionMessage": "Ты отлично нашёл всё нужное на ферме и назвал это на иврите."
+  },
+  "texts": {
+    "en": {
+      "title": "What Is on the Farm",
+      "presentation": {
+        "intro": "Tim says: “Time to look around the farm: there are useful things and interesting places here!”",
+        "completionTitle": "Farm Explored!",
+        "completionMessage": "You found everything you needed on the farm and named it in Hebrew."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim says: it is a big machine that works on the farm."
+        },
+        "ex-2": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim says: find the barn, the field, and the big machine."
+        },
+        "ex-3": {
+          "prompt": "Build the word from letters.",
+          "hint": "Tim says: it is a person who works on the farm."
+        },
+        "ex-4": {
+          "prompt": "Listen and choose the right picture.",
+          "hint": "Tim says: plants grow there and animals walk there."
+        },
+        "ex-5": {
+          "prompt": "Match the words to the right pictures.",
+          "hint": "Tim says: look carefully at what is on the farm."
+        },
+        "ex-6": {
+          "prompt": "Build the word from letters.",
+          "hint": "Tim says: it is a big place where animals live or things are kept."
+        }
+      },
+      "words": {
+        "barn": {
+          "translation": "barn"
+        },
+        "field": {
+          "translation": "field"
+        },
+        "farmer": {
+          "translation": "farmer"
+        },
+        "tractor": {
+          "translation": "tractor"
+        }
+      }
+    },
+    "he": {
+      "title": "מה יש בחווה",
+      "presentation": {
+        "intro": "טים אומר: ״הגיע הזמן להסתכל בחווה: יש כאן דברים שימושיים ומקומות מעניינים!״",
+        "completionTitle": "החווה נלמדה!",
+        "completionMessage": "מצאתם את כל מה שצריך בחווה ואמרתם את השמות בעברית."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב ולבחור את התמונה הנכונה.",
+          "hint": "טים אומר: זו מכונה גדולה שעובדת בחווה."
+        },
+        "ex-2": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים אומר: למצוא את האסם, השדה והמכונה הגדולה."
+        },
+        "ex-3": {
+          "prompt": "לבנות את המילה מהאותיות.",
+          "hint": "טים אומר: זה אדם שעובד בחווה."
+        },
+        "ex-4": {
+          "prompt": "להקשיב ולבחור את התמונה הנכונה.",
+          "hint": "טים אומר: שם צומחים צמחים ומטיילים בעלי חיים."
+        },
+        "ex-5": {
+          "prompt": "לחבר את המילים לתמונות הנכונות.",
+          "hint": "טים אומר: להסתכל טוב מה יש בחווה."
+        },
+        "ex-6": {
+          "prompt": "לבנות את המילה מהאותיות.",
+          "hint": "טים אומר: זה מקום גדול שבו חיים בעלי חיים או שומרים דברים."
+        }
+      },
+      "words": {
+        "barn": {
+          "translation": "אסם"
+        },
+        "field": {
+          "translation": "שדה"
+        },
+        "farmer": {
+          "translation": "איכר"
+        },
+        "tractor": {
+          "translation": "טרקטור"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "barn",
+      "text": "אסם",
+      "spelling": "אסם",
+      "translation": "сарай",
+      "imageId": "barn-image",
+      "audioId": "barn-audio"
+    },
+    {
+      "id": "tractor",
+      "text": "טרקטור",
+      "spelling": "טרקטור",
+      "translation": "трактор",
+      "imageId": "tractor-image",
+      "audioId": "tractor-audio"
+    },
+    {
+      "id": "farmer",
+      "text": "איכר",
+      "spelling": "איכר",
+      "translation": "фермер",
+      "imageId": "farmer-image",
+      "audioId": "farmer-audio"
+    },
+    {
+      "id": "field",
+      "text": "שדה",
+      "spelling": "שדה",
+      "translation": "поле",
+      "imageId": "field-image",
+      "audioId": "field-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "barn-image",
+      "path": "/v1/media/dd9e60bfd9463ed2a0057bab6f61a581385e4da18627fb5190e461d2bf66eb77.png",
+      "kind": "image"
+    },
+    {
+      "id": "barn-audio",
+      "path": "/v1/media/222eb05facefdfc7387729051186b93723552b66a28b180e5c882d94bf5b2521.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "tractor-image",
+      "path": "/v1/media/943539c57ab1ccca7784a93faf9d6101dba071518968629ad1dacca7a4e0a0a3.png",
+      "kind": "image"
+    },
+    {
+      "id": "tractor-audio",
+      "path": "/v1/media/efefaec85ad31544a896c2ddef70eb7f77df0a490da78b2191bd32032bf7a602.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "farmer-image",
+      "path": "/v1/media/2f46e645414d72dc37cfac5cbe6d2aeca3fe52f58a8903d316d359ea8a3bf813.png",
+      "kind": "image"
+    },
+    {
+      "id": "farmer-audio",
+      "path": "/v1/media/4da3303af71d436dcb610e36b6e044660e1ad413939d0d2918775f50baca5154.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "field-image",
+      "path": "/v1/media/e5ad31f20369cb2bdafb72c091a934ce539cacc21a0805f71c017b2c57207322.png",
+      "kind": "image"
+    },
+    {
+      "id": "field-audio",
+      "path": "/v1/media/b99666b311a65babea74dc33aa4a9c18edd8961e7f81656d6d6ecd06d8a93f37.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай и выбери нужную картинку.",
+      "hint": "Тим говорит: это большая машина, которая работает на ферме.",
+      "type": "listen-and-select",
+      "wordId": "tractor",
+      "choices": [
+        "field",
+        "tractor",
+        "barn"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим говорит: найди сарай, поле и большую машину.",
+      "type": "match-pairs",
+      "wordIds": [
+        "barn",
+        "tractor",
+        "field"
+      ],
+      "imageOrder": [
+        "barn",
+        "field",
+        "tractor"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим говорит: это человек, который работает на ферме.",
+      "type": "build-word",
+      "wordId": "farmer",
+      "tiles": [
+        {
+          "id": "t1",
+          "letter": "א"
+        },
+        {
+          "id": "t3",
+          "letter": "כ"
+        },
+        {
+          "id": "t2",
+          "letter": "י"
+        },
+        {
+          "id": "t4",
+          "letter": "ר"
+        },
+        {
+          "id": "t5",
+          "letter": "ב"
+        },
+        {
+          "id": "t6",
+          "letter": "ל"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай и выбери нужную картинку.",
+      "hint": "Тим говорит: там растут растения и гуляют животные.",
+      "type": "listen-and-select",
+      "wordId": "field",
+      "choices": [
+        "tractor",
+        "barn",
+        "farmer",
+        "field"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Соедини слова с правильными картинками.",
+      "hint": "Тим говорит: внимательно посмотри, что есть на ферме.",
+      "type": "match-pairs",
+      "wordIds": [
+        "farmer",
+        "barn",
+        "tractor",
+        "field"
+      ],
+      "imageOrder": [
+        "barn",
+        "farmer",
+        "field",
+        "tractor"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово из букв.",
+      "hint": "Тим говорит: это большое место, где живут животные или хранят вещи.",
+      "type": "build-word",
+      "wordId": "barn",
+      "tiles": [
+        {
+          "id": "t3",
+          "letter": "ם"
+        },
+        {
+          "id": "t2",
+          "letter": "ס"
+        },
+        {
+          "id": "t5",
+          "letter": "ל"
+        },
+        {
+          "id": "t4",
+          "letter": "ב"
+        },
+        {
+          "id": "t1",
+          "letter": "א"
+        }
+      ]
+    }
+  ]
+}
