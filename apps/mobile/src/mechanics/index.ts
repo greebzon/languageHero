@@ -7,6 +7,9 @@ import { choice } from './choice';
 import { listenAndSelect } from './listen-and-select';
 import { matchPairs } from './match-pairs';
 import { memory } from './memory';
+import { sceneChoice } from './scene-choice';
+import { dialogue } from './dialogue';
+import { placeIt } from './place-it';
 import type { MobileMechanic } from './types';
 
 /* How the app shows each mechanic (the data side is in contracts/src/mechanics). The app asks
@@ -20,6 +23,9 @@ const MECHANICS: { [K in ExerciseType]: MobileMechanic<K> } = {
   memory,
   'catch-word': catchWord,
   'fill-gap': fillGap,
+  'scene-choice': sceneChoice,
+  dialogue,
+  'place-it': placeIt,
 };
 // One cast: TypeScript cannot correlate an exercise's `type` with the module it selects.
 export const mechanicFor = (type: ExerciseType) =>

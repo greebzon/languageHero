@@ -105,6 +105,7 @@ async function importLanguages(tx: Tx, catalog: Catalog, report: ImportReport) {
       title: language.title,
       direction: language.direction,
       titles: language.titles ?? {},
+      tierStars: language.tierStars ?? {},
       status: 'active',
       position,
       publishedAt: new Date(),
@@ -146,6 +147,7 @@ async function importCourses(
         ? (assetIdBySha.get(shaFromPath(course.cover.path)) ?? null)
         : null,
       unlockStars: 'unlockStars' in course ? (course.unlockStars ?? null) : null,
+      tier: ('tier' in course ? course.tier : undefined) ?? 'beginner',
       position,
       visibility: course.visibility,
       publishedRevision: catalog.revision,

@@ -12,6 +12,8 @@ import { loadBuildInput } from '../publishing/plan.js';
 import { cancelJob, claimTask, createJob, jobTasks, recoverLeases, retryTask } from './queue.js';
 import { runWorkerOnce, runWorkerUntilIdle } from './runner.js';
 import type { StageContext } from './stages.js';
+import { isDeepStrictEqual } from 'node:util';
+import { provisionalZones } from '../generation/places.js';
 
 const rates = { imageUsd: 0.04, ttsPer1kCharsUsd: 0.015, textPer1kTokensUsd: 0.01 };
 const modelConfig = {
@@ -112,9 +114,12 @@ test('a job runs through every stage and leaves a publishable draft set', async 
   const all = await db.query.assets.findMany({
     where: (a, { eq: e }) => e(a.status, 'draft'),
   });
+  // «Вставь слово» records its whole sentence.
+  const gaps = rows.flatMap((r) => r.document.exercises).filter((e) => e.type === 'fill-gap');
+  assert.ok(gaps.length > 0 && gaps.every((e) => e.type === 'fill-gap' && e.audioId));
   assert.equal(
     all.filter((a) => a.provenance.source === 'generated').length,
-    25, // cover + 8 pictures + 8 word recordings + 8 sentence recordings
+    25 + gaps.length, // cover + 8 pictures + 8 word and 8 sentence recordings + gap sentences
     JSON.stringify(all.map((a) => [a.kind, a.width, a.altText, a.provenance.source])),
   );
   const course = (await db.query.courses.findFirst({
@@ -163,6 +168,100 @@ test('a job runs through every stage and leaves a publishable draft set', async 
     where: (l, { eq: e }) => e(l.id, 'en-zoo-01'),
   }))!;
   assert.equal(edited.title, 'Правка админа');
+});
+
+test('«Какая картинка?» and «Ответь Тиму»: scenes are drawn, phrases and lines recorded', async (t) => {
+  const ctx0 = await createTestContext(t);
+  if (!ctx0) return;
+  const { db, contentRoot, storageRoot } = ctx0;
+  await importPublishedContent(db, contentRoot);
+  await makeCourse(db, 'en-phrases');
+  const ctx = context(db, storageRoot, new FakeProvider());
+  const { job } = await start(db, 'en-phrases', {
+    totalExercises: 12,
+    mix: ['scene-choice', 'dialogue', 'place-it', 'listen-and-select'],
+  });
+  const done = await drain(ctx, job.id);
+  assert.equal(done.status, 'awaiting-review', done.error ?? '');
+  const rows = await db.select().from(lessons).where(eq(lessons.courseId, 'en-phrases'));
+  const exercises = rows.flatMap((r) => r.document.exercises);
+  const scenes = exercises.filter((e) => e.type === 'scene-choice');
+  const talks = exercises.filter((e) => e.type === 'dialogue');
+  assert.ok(scenes.length > 0 && talks.length > 0, JSON.stringify(exercises.map((e) => e.type)));
+  // Every scene has its own picture, every phrase and line its recording.
+  for (const row of rows) {
+    const ids = new Map(row.document.media.map((m) => [m.id, m]));
+    for (const e of row.document.exercises) {
+      if (e.type === 'scene-choice') {
+        assert.equal(e.options.length, 3);
+        assert.ok(e.options.every((o) => ids.get(o.imageId)?.kind === 'image'));
+        assert.equal(ids.get(e.audioId)?.kind, 'audio');
+      }
+      if (e.type === 'dialogue') {
+        assert.equal(e.replies.length, 3);
+        assert.ok([e.audioId, ...e.replies.map((r) => r.audioId)].every((a) => ids.has(a)));
+      }
+      if (e.type === 'place-it') {
+        // Zones from the objects found on the drawn scene, not the provisional row.
+        assert.ok(e.zones.length >= 2, JSON.stringify(e));
+        assert.notDeepEqual(e.zones, provisionalZones(e.zones.length));
+        assert.equal(e.answerId, 'z1');
+        assert.equal(ids.get(e.sceneImageId)?.kind, 'image');
+        assert.equal(ids.get(e.itemImageId)?.kind, 'image');
+      }
+    }
+    assert.ok(
+      row.document.media.every((m) => m.assetId),
+      row.id,
+    );
+  }
+  const places = exercises.filter((e) => e.type === 'place-it');
+  assert.ok(places.length > 0);
+  // Every scene got its own zones (exercises are renumbered after the model's answer).
+  assert.ok(
+    places.every(
+      (e) => e.type === 'place-it' && !isDeepStrictEqual(e.zones, provisionalZones(e.zones.length)),
+    ),
+    JSON.stringify(places),
+  );
+  assert.equal(
+    done.output!.media!.images,
+    done.output!.words.length + scenes.length * 3 + places.length,
+    'a picture per word and per scene',
+  );
+  await db.update(courses).set({ visibility: 'published' }).where(eq(courses.id, 'en-phrases'));
+  assert.deepEqual(buildRelease(await loadBuildInput(db, 99)).errors, []);
+});
+
+test('a «Продвинутый» set builds on beginner words and keeps their pictures', async (t) => {
+  const ctx0 = await createTestContext(t);
+  if (!ctx0) return;
+  const { db, contentRoot, storageRoot } = ctx0;
+  await importPublishedContent(db, contentRoot);
+  await db
+    .insert(courses)
+    .values({ id: 'en-adv', languageCode: 'en', title: 'Adv', tier: 'advanced' });
+  const provider = new FakeProvider();
+  const ctx = context(db, storageRoot, provider);
+  // «fox» is a beginner word (the forest set); «big» is new.
+  const { job } = await start(db, 'en-adv', {
+    totalExercises: 6,
+    level: 'advanced',
+    targetWords: ['fox', 'big', 'small'],
+    mix: ['scene-choice', 'listen-and-select'],
+  });
+  const done = await drain(ctx, job.id);
+  assert.equal(done.status, 'awaiting-review', done.error ?? '');
+  const fox = done.output!.words.find((w) => w.spelling === 'fox');
+  assert.ok(fox?.image?.assetId, JSON.stringify(done.output!.words));
+  const images = provider.calls.filter((c) => c.stage === 'image').map((c) => c.targetId);
+  assert.ok(!images.includes(fox.key), 'no new picture for a known word');
+  // The plan told the model which words are known.
+  const plan = provider.calls.find((c) => c.stage === 'plan');
+  assert.ok(plan);
+  const [lesson] = await db.select().from(lessons).where(eq(lessons.courseId, 'en-adv'));
+  const media = lesson!.document.media.find((m) => m.id === `${fox.key}-image`);
+  assert.equal(media?.assetId, fox.image.assetId);
 });
 
 test('transient failures back off and recover; permanent ones fail the job until retried', async (t) => {

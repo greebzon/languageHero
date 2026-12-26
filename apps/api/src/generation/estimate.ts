@@ -15,12 +15,20 @@ export function estimate(input: GenerationInput, rates: CostRates, wordsPerLesso
     wordsPerLesson,
     requested: input.wordCount,
   });
-  const images = words + 1; // one illustration per word plus the cover
   // The closing sentence lesson: one recording per sentence, no pictures.
   const sentences = input.mix.includes('build-sentence') ? SENTENCE_LESSON_SIZE : 0;
-  const audios = words + sentences;
-  const ttsChars = words * 16 + sentences * 24;
-  const textTokens = 2500 + (distribution.length + (sentences ? 1 : 0)) * 3000;
+  // «Какая картинка?» draws three scenes and records the phrase; «Ответь Тиму» records the
+  // question and three replies. Their share of the exercises follows the mix.
+  const share = (type: GenerationInput['mix'][number]) =>
+    input.mix.includes(type) ? Math.ceil(input.totalExercises / input.mix.length) : 0;
+  const scenes = share('scene-choice');
+  const dialogues = share('dialogue');
+  // «Положи на место»: one scene, the instruction's recording and a vision call for the zones.
+  const places = share('place-it');
+  const images = words + 1 + scenes * 3 + places; // a picture per word and scene, plus the cover
+  const audios = words + sentences + scenes + dialogues * 4 + places;
+  const ttsChars = words * 16 + sentences * 24 + (scenes + places) * 24 + dialogues * 4 * 24;
+  const textTokens = 2500 + (distribution.length + (sentences ? 1 : 0)) * 3000 + places * 1500;
   const estimatedUsd =
     images * rates.imageUsd +
     (ttsChars / 1000) * rates.ttsPer1kCharsUsd +

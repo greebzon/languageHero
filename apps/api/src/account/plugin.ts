@@ -28,14 +28,17 @@ import {
   visibleCatalog,
   BASE_MECHANICS,
   BOSS_LESSON_ID,
+  CHECKPOINT_LESSON_ID,
   REVIEW_LESSON_ID,
   type Catalog,
 } from '@lingvohero/contracts';
 import {
   buyItem,
   claimQuest,
+  checkpointAllowed,
   cleanOutfit,
   composeBoss,
+  composeCheckpoint,
   composeReview,
   courseCards,
   dayKey,
@@ -46,6 +49,8 @@ import {
   shopItem,
   shopItemsFrom,
   starsFor,
+  updateMemory,
+  wordResults,
   DEFAULT_SHOP_ITEMS,
   DEFAULT_MASCOT_LEVELS,
   wallClock,
@@ -65,6 +70,7 @@ import {
 import { readCatalog, readLesson } from '../content.js';
 import type { Mailer } from './mail.js';
 import { loadJournal } from './treasury.js';
+import { memoryFor, saveMemory } from './memory.js';
 import { clientKey } from '../net.js';
 import { availableMascots, progression } from './progression.js';
 
@@ -123,6 +129,7 @@ const FAULTS = {
   age_invalid: 'Такой возраст выбрать нельзя.',
   review_invalid: 'Это повторение собрано из слов, которых нет в пройденных уроках.',
   boss_invalid: 'Испытание открывается, когда пройдены все уроки сета.',
+  checkpoint_invalid: 'Закрепление открывается, когда пройдены все его сеты.',
   mascot_unknown: 'Этот друг сейчас недоступен.',
   outfit_invalid: 'Надеть можно только свои вещи, каждую на своё место.',
   item_unknown: 'Такого товара нет.',
@@ -259,6 +266,13 @@ export async function accountPlugin(app: FastifyInstance, o: AccountOptions) {
       },
       learning: user.learning,
       journal: await loadJournal(tx, user, treasury),
+      memory: await memoryFor(
+        tx,
+        user.id,
+        user.learning,
+        dayKey(wallClock(now(), user.tzOffset)),
+        cachedLesson,
+      ),
     };
   }
   async function issue(
@@ -612,12 +626,15 @@ export async function accountPlugin(app: FastifyInstance, o: AccountOptions) {
     input: z.infer<typeof attemptSchema>,
     state: LearningState,
     visible: Catalog,
+    stars: number,
   ) {
     const lesson = input.boss
       ? await bossLesson(input, state, visible)
-      : input.review
-        ? await reviewLesson(input, state)
-        : await cachedLesson(input.lessonId, input.version);
+      : input.checkpoint
+        ? await checkpointLesson(input, state, visible, stars)
+        : input.review
+          ? await reviewLesson(input, state)
+          : await cachedLesson(input.lessonId, input.version);
     return { lesson, state: replayLesson(input, state, lesson) };
   }
   /* A set's challenge is assembled from every lesson of the set, once the child finished them
@@ -647,10 +664,41 @@ export async function accountPlugin(app: FastifyInstance, o: AccountOptions) {
       throw new Fault(422, 'boss_invalid');
     }
   }
-  /* The first win of a set: a chest (an item the child does not have yet, coins when every
-     item is owned) and the set's crown, once per set. */
-  async function grantBossReward(tx: Tx, user: User, courseId: string) {
-    const key = `boss:${courseId}`;
+  /* «Закрепление»: the device chose its words and tasks; the server checks they are allowed
+     (every covered set complete, words and sentence lessons of those sets) and builds the same
+     lesson from the same packages. */
+  async function checkpointLesson(
+    input: z.infer<typeof attemptSchema>,
+    state: LearningState,
+    visible: Catalog,
+    stars: number,
+  ) {
+    const checkpoint = input.checkpoint!;
+    if (
+      input.lessonId !== CHECKPOINT_LESSON_ID ||
+      input.version !== 1 ||
+      !checkpointAllowed(visible, state, stars, checkpoint)
+    )
+      throw new Fault(422, 'checkpoint_invalid');
+    const entries = [];
+    for (const w of checkpoint.words)
+      entries.push({
+        lesson: await cachedLesson(w.lessonId, w.version),
+        courseId: w.courseId,
+        wordId: w.wordId,
+      });
+    const sentences = [];
+    for (const s of checkpoint.sentences) sentences.push(await cachedLesson(s.lessonId, s.version));
+    try {
+      return composeCheckpoint(entries, checkpoint.tasks, sentences, checkpoint.seed);
+    } catch {
+      throw new Fault(422, 'checkpoint_invalid');
+    }
+  }
+  /* The first win of a set's challenge (its crown) or the first pass of a «Закрепление» (its
+     mark): a chest, an item the child does not have yet (coins when every item is owned). */
+  async function grantChest(tx: Tx, user: User, kind: 'boss' | 'checkpoint', ref: string) {
+    const key = `${kind}:${ref}`;
     const [done] = await tx
       .select()
       .from(coinLedger)
@@ -666,8 +714,8 @@ export async function accountPlugin(app: FastifyInstance, o: AccountOptions) {
       .values({
         userId: user.id,
         key,
-        kind: 'boss',
-        ref: courseId,
+        kind,
+        ref,
         day: dayKey(wallClock(now(), user.tzOffset)),
         coins: item ? 0 : BOSS_COINS,
         itemId: item?.id ?? null,
@@ -713,6 +761,7 @@ export async function accountPlugin(app: FastifyInstance, o: AccountOptions) {
         difficulty: input.difficulty,
         review: input.review,
         boss: input.boss,
+        checkpoint: input.checkpoint,
       },
     );
     for (const event of input.events) {
@@ -747,6 +796,10 @@ export async function accountPlugin(app: FastifyInstance, o: AccountOptions) {
         const visible = visibleCatalog(catalog, locale, input.mechanics ?? BASE_MECHANICS);
         let state = current.learning;
         let stars = await starTotal(tx, user.id);
+        // Word memory: today in the child's calendar; verified runs move the words' boxes.
+        const today = dayKey(wallClock(now(), input.tzOffset ?? current.tzOffset));
+        const memoryBefore = await memoryFor(tx, user.id, state, today, cachedLesson);
+        let memory = memoryBefore;
         const accepted: string[] = [];
         const rejected: { id: string; code: FaultCode; message: string }[] = [];
         function assertAccessible(lessonId: string, version: number) {
@@ -779,9 +832,9 @@ export async function accountPlugin(app: FastifyInstance, o: AccountOptions) {
             continue;
           }
           try {
-            if (!attempt.review && !attempt.boss)
+            if (!attempt.review && !attempt.boss && !attempt.checkpoint)
               assertAccessible(attempt.lessonId, attempt.version);
-            const { state: result, lesson } = await replay(attempt, state, visible);
+            const { state: result, lesson } = await replay(attempt, state, visible, stars);
             if (!result.session?.finished) throw new Fault(422, 'lesson_unfinished');
             // A challenge lost at its last heart: verified, but no stars, no completion.
             if (result.session.lost) {
@@ -798,14 +851,17 @@ export async function accountPlugin(app: FastifyInstance, o: AccountOptions) {
               version: attempt.version,
               stars: runStars,
               // A review or a challenge teaches no new words (they count with their lessons).
-              words: attempt.review || attempt.boss ? 0 : lesson.words.length,
+              words: attempt.review || attempt.boss || attempt.checkpoint ? 0 : lesson.words.length,
               payloadHash: hash,
               createdAt: now(),
             });
             // XP and coins come once per lesson of the map; a review earns stars only.
-            if (!attempt.review && !attempt.boss)
+            if (!attempt.review && !attempt.boss && !attempt.checkpoint)
               await applyReward(tx, user.id, attempt.lessonId, 'verified');
-            if (attempt.boss) await grantBossReward(tx, current, attempt.boss.courseId);
+            if (attempt.boss) await grantChest(tx, current, 'boss', attempt.boss.courseId);
+            if (attempt.checkpoint)
+              await grantChest(tx, current, 'checkpoint', attempt.checkpoint.id);
+            memory = updateMemory(memory, wordResults(result.session), today);
             stars += runStars;
             state = reconcileCourseAccess(visible, { ...result, session: state.session }, stars);
             accepted.push(attempt.id);
@@ -818,6 +874,7 @@ export async function accountPlugin(app: FastifyInstance, o: AccountOptions) {
             else throw error;
           }
         }
+        await saveMemory(tx, user.id, memoryBefore, memory);
         const key = `${user.id}:${input.deviceId}`;
         const [device] = await tx.select().from(devices).where(eq(devices.key, key));
         /* The lesson in progress, verified; undefined when it cannot be accepted yet. A long
@@ -828,7 +885,7 @@ export async function accountPlugin(app: FastifyInstance, o: AccountOptions) {
           if (!incoming || incoming.finished || !incoming.attemptId || !incoming.events)
             return null;
           try {
-            if (!incoming.review && !incoming.boss)
+            if (!incoming.review && !incoming.boss && !incoming.checkpoint)
               assertAccessible(incoming.lesson.id, incoming.lesson.version);
             const { state: restored } = await replay(
               {
@@ -838,10 +895,12 @@ export async function accountPlugin(app: FastifyInstance, o: AccountOptions) {
                 difficulty: incoming.difficulty,
                 review: incoming.review,
                 boss: incoming.boss,
+                checkpoint: incoming.checkpoint,
                 events: incoming.events,
               },
               state,
               visible,
+              stars,
             );
             if (restored.session?.finished) throw new Fault(422, 'session_finished');
             return learn(restored, { type: 'draft', answer: incoming.draft }).session;

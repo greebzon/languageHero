@@ -53,6 +53,15 @@ export async function solve(page: Page, exercise: CourseExercise, lesson: Course
     case 'fill-gap':
       await tap(`gap-option-${exercise.answerId}`);
       break;
+    case 'scene-choice':
+      await tap(`scene-option-${exercise.answerId}`);
+      break;
+    case 'dialogue':
+      await tap(`reply-${exercise.answerId}`);
+      break;
+    case 'place-it':
+      await tap(`zone-${exercise.answerId}`);
+      break;
     case 'catch-word':
       // The bubbles keep floating, so they are never «stable» for Playwright.
       for (const round of exercise.rounds)

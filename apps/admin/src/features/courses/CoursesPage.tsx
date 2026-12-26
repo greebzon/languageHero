@@ -1,10 +1,13 @@
+import { Fragment } from 'react';
 import { Link, useSearchParams } from 'react-router';
+import { TIERS } from '@lingvohero/contracts';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { api, describeError } from '../../app/api';
 import type { Course } from '../../app/types';
 import { Badge, Notice } from '../../components/ui';
 import { useLanguages } from '../languages/LanguagesPage';
 import { previewUrl } from '../media/AssetPicker';
+import { TIER_LABELS } from './tiers';
 
 export function useCourses(language?: string) {
   return useQuery({
@@ -27,11 +30,13 @@ export function CoursesPage() {
       api(`/languages/${language}/course-order`, { method: 'PUT', body: { ids } }),
     onSuccess: () => queryClient.invalidateQueries({ queryKey: ['courses'] }),
   });
-  const items = courses.data?.items ?? [];
+  // Grouped by tier the way the app shows them; inside a tier, in the panel's order.
+  const all = courses.data?.items ?? [];
+  const items = TIERS.flatMap((tier) => all.filter((c) => c.tier === tier));
   const move = (index: number, delta: number) => {
     const ids = items.map((c) => c.id);
     const target = index + delta;
-    if (target < 0 || target >= ids.length) return;
+    if (target < 0 || target >= ids.length || items[target]!.tier !== items[index]!.tier) return;
     [ids[index], ids[target]] = [ids[target]!, ids[index]!];
     reorder.mutate(ids);
   };
@@ -60,8 +65,9 @@ export function CoursesPage() {
         </label>
         {language && (
           <span className="muted small">
-            Порядок в списке — порядок открытия сетов в приложении: следующий открывается после
-            прохождения предыдущего.
+            Сеты сгруппированы по уровням сложности. Внутри уровня порядок в списке — порядок
+            открытия: следующий сет открывается после прохождения предыдущего (если у сета не задан
+            свой порог звёзд). Сам уровень открывается по звёздам — пороги в разделе «Языки».
           </span>
         )}
       </div>
@@ -81,55 +87,64 @@ export function CoursesPage() {
           </thead>
           <tbody>
             {items.map((course, index) => (
-              <tr key={course.id}>
-                {language && (
+              <Fragment key={course.id}>
+                {course.tier !== items[index - 1]?.tier && (
+                  <tr>
+                    <th colSpan={language ? 6 : 5} className="small">
+                      {TIER_LABELS[course.tier]}
+                    </th>
+                  </tr>
+                )}
+                <tr>
+                  {language && (
+                    <td>
+                      <span className="row">
+                        <button
+                          className="btn light sm"
+                          type="button"
+                          aria-label="Выше"
+                          disabled={items[index - 1]?.tier !== course.tier || reorder.isPending}
+                          onClick={() => move(index, -1)}
+                        >
+                          ↑
+                        </button>
+                        <button
+                          className="btn light sm"
+                          type="button"
+                          aria-label="Ниже"
+                          disabled={items[index + 1]?.tier !== course.tier || reorder.isPending}
+                          onClick={() => move(index, 1)}
+                        >
+                          ↓
+                        </button>
+                      </span>
+                    </td>
+                  )}
                   <td>
                     <span className="row">
-                      <button
-                        className="btn light sm"
-                        type="button"
-                        aria-label="Выше"
-                        disabled={index === 0 || reorder.isPending}
-                        onClick={() => move(index, -1)}
-                      >
-                        ↑
-                      </button>
-                      <button
-                        className="btn light sm"
-                        type="button"
-                        aria-label="Ниже"
-                        disabled={index === items.length - 1 || reorder.isPending}
-                        onClick={() => move(index, 1)}
-                      >
-                        ↓
-                      </button>
+                      {course.cover && (
+                        <img className="thumb" src={previewUrl(course.cover.url, 320)} alt="" />
+                      )}
+                      <span>
+                        <Link to={`/courses/${course.id}`}>{course.title}</Link>
+                        <div className="muted small">
+                          <code>{course.id}</code>
+                        </div>
+                      </span>
                     </span>
                   </td>
-                )}
-                <td>
-                  <span className="row">
-                    {course.cover && (
-                      <img className="thumb" src={previewUrl(course.cover.url, 320)} alt="" />
-                    )}
-                    <span>
-                      <Link to={`/courses/${course.id}`}>{course.title}</Link>
-                      <div className="muted small">
-                        <code>{course.id}</code>
-                      </div>
-                    </span>
-                  </span>
-                </td>
-                <td>
-                  <code>{course.languageCode}</code>
-                </td>
-                <td>
-                  <Badge value={course.visibility} />
-                </td>
-                <td>{course.lessonCount}</td>
-                <td className="muted small">
-                  {course.publishedRevision ? `#${course.publishedRevision}` : '—'}
-                </td>
-              </tr>
+                  <td>
+                    <code>{course.languageCode}</code>
+                  </td>
+                  <td>
+                    <Badge value={course.visibility} />
+                  </td>
+                  <td>{course.lessonCount}</td>
+                  <td className="muted small">
+                    {course.publishedRevision ? `#${course.publishedRevision}` : '—'}
+                  </td>
+                </tr>
+              </Fragment>
             ))}
             {items.length === 0 && (
               <tr>

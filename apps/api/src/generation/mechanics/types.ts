@@ -5,6 +5,7 @@ import type {
   GenerationWord,
 } from '@lingvohero/contracts';
 import type { LessonDto, LessonTranslationDto } from '../dto.js';
+import type { Place } from '../places.js';
 
 export type ExerciseDto = LessonDto['exercises'][number];
 export type TranslationItem = LessonTranslationDto['exercises'][number];
@@ -19,6 +20,12 @@ export type BuildContext = {
   word(key: string): GenerationWord;
   /** Seed for deterministic shuffles and choices of this exercise. */
   seed: string;
+  /** Asks for a recording of `text` in the lesson; returns its media id. */
+  speech(text: string): string;
+  /** Asks for a picture drawn from an English description; returns its media id. */
+  scene(prompt: string): string;
+  /** Asks for the zones of `places` on a scene picture, once it is drawn (stage `zones`). */
+  locate(sceneImageId: string, places: Place[]): void;
 };
 export type RetranslateContext = { words: GenerationWord[]; seed: string };
 
@@ -49,5 +56,6 @@ export type GenerationMechanic<K extends ExerciseType> = {
     i: number,
     word: string,
     others: string[],
-  ): Omit<ExerciseDto, 'type' | 'sentence'> & { sentence?: string };
+  ): Omit<ExerciseDto, 'type' | 'sentence' | 'scenes' | 'replies' | 'places'> &
+    Partial<Pick<ExerciseDto, 'sentence' | 'scenes' | 'replies' | 'places'>>;
 };

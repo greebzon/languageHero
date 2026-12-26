@@ -5,6 +5,8 @@ import type {
   DraftTexts,
   ExerciseType,
   LanguageTitles,
+  Tier,
+  TierStars,
   LanguageStatus,
   LessonDocument,
   LessonPresentation,
@@ -19,6 +21,7 @@ export type Language = {
   direction: 'ltr' | 'rtl';
   locale: string | null;
   titles: LanguageTitles;
+  tierStars: TierStars;
   status: LanguageStatus;
   position: number;
   publishedAt: string | null;
@@ -50,6 +53,7 @@ export type Course = {
   texts: CourseTexts;
   coverAssetId: string | null;
   unlockStars: number | null;
+  tier: Tier;
   position: number;
   visibility: CourseVisibility;
   editRevision: number;
@@ -100,7 +104,7 @@ export type BuildIssue = {
 export type BuildWarning = { entity: BuildIssue['entity']; id: string; message: string };
 
 export type CatalogDiff = {
-  languages: { added: string[]; removed: string[] };
+  languages: { added: string[]; removed: string[]; changed?: string[] };
   courses: { added: string[]; removed: string[]; changed: string[] };
   previews: { added: string[]; removed: string[] };
   lessons: { id: string; title: string; from: number | null; to: number }[];

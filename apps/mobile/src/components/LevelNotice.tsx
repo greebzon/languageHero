@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { Modal, View } from 'react-native';
 import { router, usePathname } from 'expo-router';
 import { useAccount } from '../account/AccountProvider';
@@ -6,6 +6,25 @@ import { useShopCatalog } from '../content/shop';
 import { useT } from '../i18n';
 import { mascotText } from '../i18n/content';
 import { Heading, Label, ToyButton } from './ui';
+
+/* Whether the level notice is on screen: other celebrations (a tier opened on the home screen)
+   wait for it instead of stacking a second dialog on top. */
+let noticeOpen = false;
+const listeners = new Set<() => void>();
+function setNoticeOpen(open: boolean) {
+  if (open === noticeOpen) return;
+  noticeOpen = open;
+  for (const listener of listeners) listener();
+}
+export function useLevelNoticeOpen() {
+  return useSyncExternalStore(
+    (listener) => {
+      listeners.add(listener);
+      return () => listeners.delete(listener);
+    },
+    () => noticeOpen,
+  );
+}
 
 /** Celebrate server-confirmed changes, never an optimistic/offline grant. */
 export function LevelNotice() {
@@ -27,6 +46,7 @@ export function LevelNotice() {
       setNotice({ level: profile.level, ids, leveledUp: profile.level > old.level });
     previous.current = profile;
   }, [profile]);
+  useEffect(() => setNoticeOpen(!!notice), [notice]);
   return (
     <Modal
       visible={!!notice && pathname !== '/lesson'}

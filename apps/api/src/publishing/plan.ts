@@ -34,7 +34,8 @@ import { canonicalJson, sha256 } from './hash.js';
 
 export type PublicationRow = typeof publications.$inferSelect;
 export type CatalogDiff = {
-  languages: { added: string[]; removed: string[] };
+  /** `changed`: the name or the tier thresholds changed. Optional for older stored plans. */
+  languages: { added: string[]; removed: string[]; changed?: string[] };
   courses: { added: string[]; removed: string[]; changed: string[] };
   previews: { added: string[]; removed: string[] };
   lessons: { id: string; title: string; from: number | null; to: number }[];
@@ -157,8 +158,17 @@ export function diffCatalogs(base: Catalog | null, next: Catalog): CatalogDiff {
       description: c.description,
       cover: c.cover?.path,
       unlockStars: c.unlockStars,
+      tier: c.tier,
       lessons: c.lessons.map((l) => ({ ...l, requiredTypes: [...l.requiredTypes].sort() })),
     });
+  const languageEssence = (l: Catalog['languages'][number]) =>
+    canonicalJson({ title: l.title, titles: l.titles, tierStars: l.tierStars });
+  const changedLanguages = next.languages
+    .filter((language) => {
+      const old = base?.languages.find((l) => l.code === language.code);
+      return old && languageEssence(old) !== languageEssence(language);
+    })
+    .map((l) => l.code);
   const changed = next.courses
     .filter((course) => {
       const old = base?.courses.find((c) => c.id === course.id);
@@ -176,6 +186,7 @@ export function diffCatalogs(base: Catalog | null, next: Catalog): CatalogDiff {
     languages: {
       added: added(baseLanguages, nextLanguages),
       removed: added(nextLanguages, baseLanguages),
+      changed: changedLanguages,
     },
     courses: {
       added: added(baseCourses, nextCourses),

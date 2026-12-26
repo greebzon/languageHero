@@ -19,7 +19,8 @@ export type JobRow = typeof generationJobs.$inferSelect;
 export type TaskRow = typeof generationTasks.$inferSelect;
 
 /** Stage order: a stage may start only when every task of the earlier stages has succeeded.
- *  Course jobs use the first eight; asset jobs (mascots, shop items) the last five. */
+ *  Course jobs use the first nine (`zones` only with «Положи на место»); asset jobs (mascots,
+ *  shop items) the next five. */
 export const STAGES: GenerationStage[] = [
   'plan',
   'text',
@@ -28,6 +29,7 @@ export const STAGES: GenerationStage[] = [
   'cover',
   'image',
   'audio',
+  'zones',
   'assemble',
   'mascot-base',
   'mascot-portrait',
@@ -46,6 +48,7 @@ export const PARALLEL_STAGES = new Set<GenerationStage>([
   'text',
   'image',
   'audio',
+  'zones',
   'outfit-layer',
   'lesson-texts',
   'mascot-texts',

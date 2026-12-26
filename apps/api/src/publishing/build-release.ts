@@ -83,11 +83,20 @@ export function buildRelease(input: BuildInput): BuildOutput {
   const catalog: Catalog = {
     schemaVersion: 2,
     revision: input.revision,
-    languages: active.map(({ code, title, direction, titles }) => {
+    languages: active.map(({ code, title, direction, titles, tierStars }) => {
       const named = Object.fromEntries(
         Object.entries(titles ?? {}).filter(([, value]) => value?.trim()),
       );
-      return { code, title, direction, ...(Object.keys(named).length ? { titles: named } : {}) };
+      const thresholds = Object.fromEntries(
+        Object.entries(tierStars ?? {}).filter(([, value]) => typeof value === 'number'),
+      );
+      return {
+        code,
+        title,
+        direction,
+        ...(Object.keys(named).length ? { titles: named } : {}),
+        ...(Object.keys(thresholds).length ? { tierStars: thresholds } : {}),
+      };
     }),
     courses: [],
     previews: [],
@@ -140,6 +149,7 @@ export function buildRelease(input: BuildInput): BuildOutput {
           description: course.description,
           cover,
           ...cardTexts(course),
+          ...(course.tier && course.tier !== 'beginner' ? { tier: course.tier } : {}),
         });
       continue;
     }
@@ -233,6 +243,7 @@ export function buildRelease(input: BuildInput): BuildOutput {
       ...texts,
       locales,
       ...(course.unlockStars === null ? {} : { unlockStars: course.unlockStars }),
+      ...(course.tier && course.tier !== 'beginner' ? { tier: course.tier } : {}),
       lessons: refs,
     });
   }

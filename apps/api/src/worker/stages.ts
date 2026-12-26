@@ -1,3 +1,5 @@
+import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
 import { and, asc, eq, inArray, ne, sql } from 'drizzle-orm';
 import {
   OVERLAY_LOCALES,
@@ -14,10 +16,11 @@ import type {
 } from '@lingvohero/contracts';
 import { storeAsset } from '../admin/asset-store.js';
 import { AdminError } from '../admin/errors.js';
-import { wavPeak } from '../admin/media.js';
+import { mediaFilename, wavPeak } from '../admin/media.js';
 import { loadAssetRefs } from '../admin/routes/shared.js';
 import type { Db } from '../db/client.js';
 import {
+  assets,
   courses,
   generationJobs,
   generationTasks,
@@ -39,6 +42,7 @@ import {
   lessonTranslationDtoSchema,
   planDtoSchema,
   toJsonSchema,
+  type LessonMedia,
 } from '../generation/dto.js';
 import type { CostRates } from '../generation/estimate.js';
 import { needsLetters, sentenceOf, wordLessonMix } from '../generation/mechanics/index.js';
@@ -53,6 +57,7 @@ import {
 import {
   coverPrompt,
   imagePrompt,
+  scenePrompt,
   lessonPrompt,
   lessonTranslationPrompt,
   planPrompt,
@@ -71,6 +76,7 @@ import {
   type RequestContext,
 } from '../generation/provider.js';
 import { reviewMaterial } from '../generation/review.js';
+import { sceneObjectsSchema, zonesFrom, type ZonesResult } from '../generation/places.js';
 import { toCourseLesson } from '../publishing/convert.js';
 import { canonicalJson, sha256 } from '../publishing/hash.js';
 import { addTasks, addUsage, type JobRow, type TaskRow } from './queue.js';
@@ -126,6 +132,8 @@ export async function runStage(ctx: StageContext, task: TaskRow): Promise<StageR
       return image(env);
     case 'audio':
       return audio(env);
+    case 'zones':
+      return zones(env);
     case 'assemble':
       return assemble(env);
     default:
@@ -236,12 +244,21 @@ async function plan(env: Env): Promise<StageResult> {
   const { job, course, language, ctx } = env;
   const distribution = distribute(job.input.totalExercises, job.input.lessonSize);
   const existing = await ctx.db
-    .select({ document: lessons.document })
+    .select({ document: lessons.document, tier: courses.tier })
     .from(lessons)
     .innerJoin(courses, eq(courses.id, lessons.courseId))
     .where(eq(courses.languageCode, course.languageCode));
+  // «Новичок» avoids the words the language already has; a higher tier avoids its own tier's
+  // words and builds on the beginner ones instead (their pictures are reused).
+  const tier = job.input.level;
+  const known =
+    tier === 'beginner' ? new Map() : knownWords(existing.filter((l) => l.tier === 'beginner'));
   const existingWords = [
-    ...new Set(existing.flatMap((l) => l.document.words.map((w) => w.spelling))),
+    ...new Set(
+      existing
+        .filter((l) => tier === 'beginner' || l.tier === tier)
+        .flatMap((l) => l.document.words.map((w) => w.spelling)),
+    ),
   ].slice(0, 200);
   const payload: PlanPayload = {
     language: language.code,
@@ -253,6 +270,7 @@ async function plan(env: Env): Promise<StageResult> {
     }),
     targetWords: job.input.targetWords,
     existingWords,
+    knownWords: [...known.keys()].slice(0, 150),
     level: job.input.level,
     ageRange: job.input.ageRange,
     style: job.input.style,
@@ -265,7 +283,13 @@ async function plan(env: Env): Promise<StageResult> {
     payload,
     (d) => planDtoSchema.parse(d),
   );
-  const { words, keyMap } = material(() => buildVocabulary(data, payload.wordCount));
+  const built = material(() => buildVocabulary(data, payload.wordCount));
+  const { keyMap } = built;
+  // A known word keeps the picture the child saw it with in «Новичок».
+  const words = built.words.map((w) => {
+    const image = known.get(w.spelling);
+    return image ? { ...w, image } : w;
+  });
   const plans: GenerationLessonPlan[] = material(() =>
     buildLessonPlans(data, words, distribution, course.id, keyMap).map((plan, index, all) => ({
       ...plan,
@@ -300,6 +324,7 @@ async function text(env: Env): Promise<StageResult> {
   if (!output || !lesson) throw permanent('Урок отсутствует в плане');
   const feedback = (task.output?.feedback as string | undefined) ?? null;
   const payload: LessonPayload = {
+    level: job.input.level,
     language: language.code,
     languageTitle: language.title,
     topic: job.input.topic,
@@ -318,11 +343,31 @@ async function text(env: Env): Promise<StageResult> {
     payload,
     (d) => lessonDtoSchema.parse(d),
   );
-  const exercises = material(() => buildExercises(data, lesson, output.words, keyMap, payload.mix));
-  const document = buildDocument(lesson, output.words, exercises);
+  // Phrases, dialogue lines and scenes the exercises ask for are recorded and drawn later.
+  const media: LessonMedia = { speech: [], scenes: [] };
+  const exercises = material(() =>
+    buildExercises(data, lesson, output.words, keyMap, payload.mix, media),
+  );
+  const withMedia = {
+    ...lesson,
+    places: media.places?.length ? media.places : undefined,
+    ...(media.speech.length ? { sentences: media.speech } : { sentences: undefined }),
+    ...(media.scenes.length ? { scenes: media.scenes } : { scenes: undefined }),
+  };
+  const document = buildDocument(withMedia, output.words, exercises);
   await updateOutput(env.ctx.db, job.id, (current) => ({
     ...current,
-    lessons: current.lessons.map((l) => (l.lessonId === lesson.lessonId ? { ...l, document } : l)),
+    lessons: current.lessons.map((l) =>
+      l.lessonId === lesson.lessonId
+        ? {
+            ...l,
+            sentences: withMedia.sentences,
+            scenes: withMedia.scenes,
+            places: withMedia.places,
+            document,
+          }
+        : l,
+    ),
   }));
   return { output: { exercises: exercises.length, feedback }, requestId };
 }
@@ -335,6 +380,7 @@ async function sentenceText(env: Env): Promise<StageResult> {
   if (!output || !lesson) throw permanent('Урок отсутствует в плане');
   const feedback = (task.output?.feedback as string | undefined) ?? null;
   const payload: SentencesPayload = {
+    level: job.input.level,
     language: language.code,
     languageTitle: language.title,
     topic: job.input.topic,
@@ -452,16 +498,34 @@ async function mediaPlan(env: Env): Promise<StageResult> {
             quality: model.imageQuality,
           }),
         },
-        ...words.map((w, i) => ({
-          stage: 'image' as const,
-          targetId: w.key,
-          position: i,
-          inputHash: hash('image', w.key, {
-            prompt: imagePrompt(w, job.input.style),
-            quality: model.imageQuality,
-          }),
-        })),
+        ...words
+          .filter((w) => !w.image)
+          .map((w, i) => ({
+            stage: 'image' as const,
+            targetId: w.key,
+            position: i,
+            inputHash: hash('image', w.key, {
+              prompt: imagePrompt(w, job.input.style),
+              quality: model.imageQuality,
+            }),
+          })),
+        // Scenes of «Какая картинка?» (`<lesson id>/<key>`).
+        ...job.output.lessons.flatMap((l) =>
+          (l.scenes ?? []).map((s) => ({
+            stage: 'image' as const,
+            targetId: `${l.lessonId}/${s.key}`,
+            position: words.length,
+            inputHash: hash('image', `${l.lessonId}/${s.key}`, {
+              prompt: scenePrompt(s.prompt, job.input.style),
+              quality: model.imageQuality,
+            }),
+          })),
+        ),
       ];
+  const sceneCount = translated
+    ? 0
+    : job.output.lessons.reduce((n, l) => n + (l.scenes?.length ?? 0), 0);
+  const wordPictures = words.filter((w) => !w.image).length;
   // Recordings: every word, and every sentence of the sentence lesson (`<lesson id>/<key>`).
   const speech = [
     ...words.map((w) => ({ targetId: w.key, text: w.speechText })),
@@ -484,6 +548,17 @@ async function mediaPlan(env: Env): Promise<StageResult> {
         provider,
       }),
     })),
+    // «Положи на место»: the zones of each scene, once it is drawn.
+    ...(translated
+      ? []
+      : job.output.lessons.flatMap((l) =>
+          // Keyed by the scene: exercises are renumbered after the model's answer, the media
+          // keys they point to are not.
+          (l.places ?? []).map((p) => ({
+            stage: 'zones' as const,
+            targetId: `${l.lessonId}/${p.sceneKey}`,
+          })),
+        )),
     { stage: 'assemble' as const, targetId: 'assemble' },
   ];
   await ctx.db.transaction(async (tx) => {
@@ -494,7 +569,7 @@ async function mediaPlan(env: Env): Promise<StageResult> {
         output: {
           ...job.output!,
           media: {
-            images: translated ? 0 : words.length,
+            images: translated ? 0 : wordPictures + sceneCount,
             audios: speech.length,
             cover: !translated,
           },
@@ -503,7 +578,7 @@ async function mediaPlan(env: Env): Promise<StageResult> {
       .where(eq(generationJobs.id, job.id));
   });
   return {
-    output: { images: translated ? 0 : words.length, audios: speech.length },
+    output: { images: translated ? 0 : wordPictures + sceneCount, audios: speech.length },
     requestId: null,
   };
 }
@@ -529,11 +604,16 @@ async function image(env: Env): Promise<StageResult> {
   const reused = await reusable(env);
   if (reused) return { output: reused, requestId: null };
   const word = job.output?.words.find((w) => w.key === task.targetId);
-  if (task.stage === 'image' && !word) throw permanent('Слово отсутствует в плане');
+  const scene = job.output?.lessons
+    .flatMap((l) => (l.scenes ?? []).map((s) => ({ ...s, id: `${l.lessonId}/${s.key}` })))
+    .find((s) => s.id === task.targetId);
+  if (task.stage === 'image' && !word && !scene) throw permanent('Слово отсутствует в плане');
   const prompt =
     task.stage === 'cover'
       ? coverPrompt(job.input.topic, job.input.style)
-      : imagePrompt(word!, job.input.style);
+      : scene
+        ? scenePrompt(scene.prompt, job.input.style)
+        : imagePrompt(word!, job.input.style);
   const result = await ctx.provider.generateImage({
     context: env.context,
     model: job.modelConfig.image,
@@ -552,7 +632,14 @@ async function image(env: Env): Promise<StageResult> {
       promptVersion: job.promptVersion,
       prompt: prompt.slice(0, 500),
     },
-    { altText: word ? word.text : `Обложка: ${job.input.topic}`, generationTaskId: task.id },
+    {
+      altText: word
+        ? word.text
+        : scene
+          ? scene.prompt.slice(0, 200)
+          : `Обложка: ${job.input.topic}`,
+      generationTaskId: task.id,
+    },
   );
   return { output: { assetId: asset.id }, requestId: result.requestId };
 }
@@ -605,6 +692,64 @@ async function audio(env: Env): Promise<StageResult> {
 }
 
 /**
+ * «Положи на место»: finds the objects of the places on the drawn scene (a vision call) and
+ * derives the zones from them. A scene where the right place cannot be found is not an error of
+ * the job: the exercise is left out at assemble, with a warning.
+ */
+async function zones(env: Env): Promise<StageResult> {
+  const { job, task, ctx } = env;
+  const slash = task.targetId.indexOf('/');
+  const lessonId = task.targetId.slice(0, slash);
+  const sceneKey = task.targetId.slice(slash + 1);
+  const place = job.output?.lessons
+    .find((l) => l.lessonId === lessonId)
+    ?.places?.find((p) => p.sceneKey === sceneKey);
+  if (!place) throw permanent('Задание отсутствует в плане');
+  const [scene] = await ctx.db
+    .select()
+    .from(generationTasks)
+    .where(
+      and(
+        eq(generationTasks.jobId, job.id),
+        eq(generationTasks.stage, 'image'),
+        eq(generationTasks.targetId, `${lessonId}/${place.sceneKey}`),
+        eq(generationTasks.status, 'succeeded'),
+      ),
+    );
+  const assetId = scene?.output?.assetId as string | undefined;
+  const row = assetId
+    ? await ctx.db.query.assets.findFirst({ where: eq(assets.id, assetId) })
+    : undefined;
+  if (!row) throw permanent('Картинка сцены не готова');
+  const bytes = await readFile(join(ctx.storageRoot, mediaFilename(row.sha256, 'png')));
+  const objects = [...new Set(place.places.map((p) => p.object))];
+  const result = await ctx.provider.generateText({
+    context: env.context,
+    model: job.modelConfig.text,
+    schemaName: 'scene_objects',
+    schema: toJsonSchema(sceneObjectsSchema),
+    system:
+      'You locate objects in a picture and answer strictly in the JSON schema. Coordinates are fractions of the image width and height between 0 and 1; x and y are the top-left corner of the box, w and h its size. An object that is not clearly in the picture has found = false and a zero box.',
+    user: `Find these objects in the picture, one entry each, using exactly these names: ${objects.join(', ')}. Each box should tightly cover the whole object.`,
+    payload: { objects },
+    images: [bytes],
+    maxOutputTokens: 600,
+  });
+  if (!result.ok)
+    return {
+      output: { zones: null, reason: `модель не разметила сцену: ${result.refusal}` },
+      requestId: null,
+    };
+  await chargeText(env, result.usage);
+  const parsed = sceneObjectsSchema.safeParse(result.data);
+  if (!parsed.success)
+    throw new ProviderError('Разметка сцены не по схеме', 'retryable', null, result.requestId);
+  const computed: ZonesResult = zonesFrom(place.places, parsed.data);
+  // The boxes found are kept: zones can be derived again without another vision call.
+  return { output: { ...computed, objects: parsed.data.objects }, requestId: result.requestId };
+}
+
+/**
  * Writes the draft lessons. A lesson the admin edited since the last assemble is not overwritten:
  * the AI version is kept in the job for a manual "apply" and the job ends with a warning.
  */
@@ -632,17 +777,32 @@ async function assemble(env: Env): Promise<StageResult> {
     ...job.output.words.flatMap((w) => (w.image ? [w.image.assetId] : [])),
   ]);
   const warnings: string[] = [];
+  // «Положи на место»: the zones found on the drawn scenes replace the provisional ones.
+  const located = await ctx.db
+    .select()
+    .from(generationTasks)
+    .where(
+      and(
+        eq(generationTasks.jobId, job.id),
+        eq(generationTasks.stage, 'zones'),
+        eq(generationTasks.status, 'succeeded'),
+      ),
+    );
+  const zonesOf = new Map(located.map((t) => [t.targetId, t.output as unknown as ZonesResult]));
   const conflicts: NonNullable<GenerationOutput['conflicts']> = [];
   const written: { lessonId: string; editRevision: number }[] = [];
   await ctx.db.transaction(async (tx) => {
     for (const [index, plan] of job.output!.lessons.entries()) {
       if (!plan.document) throw permanent(`Урок ${plan.lessonId} без текста`);
-      const document: LessonDocument = buildDocument(
-        plan,
-        job.output!.words,
-        plan.document.exercises,
-        assetIds,
-      );
+      const exercises = plan.document.exercises.flatMap((e): DraftExercise[] => {
+        if (e.type !== 'place-it') return [e];
+        const found = zonesOf.get(`${plan.lessonId}/${e.sceneImageId.replace(/-image$/, '')}`);
+        if (!found) return [e];
+        if (found.zones) return [{ ...e, zones: found.zones, answerId: found.answerId }];
+        warnings.push(`Задание «${e.prompt}» (${plan.lessonId}) убрано: ${found.reason}`);
+        return [];
+      });
+      const document: LessonDocument = buildDocument(plan, job.output!.words, exercises, assetIds);
       const built = toCourseLesson(
         document,
         {
@@ -929,4 +1089,19 @@ async function translateText(env: Env): Promise<StageResult> {
     lessons: current.lessons.map((l) => (l.lessonId === lesson.lessonId ? { ...l, document } : l)),
   }));
   return { output: { exercises: exercises.length }, requestId };
+}
+
+/** The words of the given lessons by spelling, with the picture each was shown with. */
+function knownWords(rows: { document: LessonDocument }[]) {
+  const known = new Map<string, NonNullable<GenerationWord['image']>>();
+  for (const { document } of rows)
+    for (const word of document.words) {
+      const media = document.media.find((m) => m.id === word.imageId && m.kind === 'image');
+      if (media?.assetId && !known.has(word.spelling))
+        known.set(word.spelling, {
+          assetId: media.assetId,
+          ...(media.region ? { region: media.region } : {}),
+        });
+    }
+  return known;
 }

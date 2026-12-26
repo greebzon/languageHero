@@ -77,6 +77,7 @@ const language = (
   direction: 'ltr',
   locale: null,
   titles: {},
+  tierStars: {},
   status,
   position,
   publishedAt: null,
@@ -98,6 +99,7 @@ const course = (
   texts: {},
   coverAssetId: null,
   unlockStars: null,
+  tier: 'beginner',
   position: 0,
   visibility,
   editRevision: 1,
@@ -178,6 +180,45 @@ test('builds a release from active languages, published sets and previews only',
     ],
   );
   assert.ok(out.warnings.some((w) => w.id === 'en-a' && /обложк/.test(w.message)));
+});
+
+test('tiers: a set and a preview carry their tier, a language its thresholds', () => {
+  const out = buildRelease({
+    revision: 6,
+    languages: [language('en', 'active', 0, { tierStars: { advanced: 40 } })],
+    courses: [
+      course('en-a', 'en', 'published', { position: 0 }),
+      course('en-b', 'en', 'published', { position: 1, tier: 'advanced' }),
+      course('en-p', 'en', 'preview', {
+        position: 2,
+        tier: 'master',
+        description: 'Soon',
+        coverAssetId: cover.id,
+      }),
+    ],
+    lessons: [lesson('en-a-1', 'en-a'), lesson('en-b-1', 'en-b')],
+    assets,
+  });
+  assert.deepEqual(out.errors, []);
+  const catalog = out.release!.catalog;
+  assert.deepEqual(catalog.languages[0]!.tierStars, { advanced: 40 });
+  // A beginner set says nothing: older releases and clients read it the same way.
+  assert.deepEqual(
+    catalog.courses.map((c) => [c.id, c.tier]),
+    [
+      ['en-a', undefined],
+      ['en-b', 'advanced'],
+    ],
+  );
+  assert.equal(catalog.previews![0]!.tier, 'master');
+  const plain = buildRelease({
+    revision: 7,
+    languages: [language('en', 'active')],
+    courses: [course('en-a', 'en', 'published')],
+    lessons: [lesson('en-a-1', 'en-a')],
+    assets,
+  });
+  assert.equal('tierStars' in plain.release!.catalog.languages[0]!, false);
 });
 
 test('keeps the version of an unchanged lesson and bumps a changed one', () => {

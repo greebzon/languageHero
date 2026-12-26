@@ -49,8 +49,14 @@ export const lessonDtoSchema = z.object({
       distractorLetters: z.string(),
       /* A mechanic's variant (the preset of a `choice`), "" when it has none. */
       variant: z.string(),
-      /* fill-gap: the sentence with ___ for the word, "" for every other type. */
+      /* fill-gap: the sentence with ___; scene-choice: the phrase; dialogue: Тим's question. */
       sentence: z.string(),
+      /* scene-choice: English descriptions of the scenes, the right one first; [] otherwise. */
+      scenes: z.array(z.string()),
+      /* dialogue: the replies, the right one first; [] otherwise. */
+      replies: z.array(z.string()),
+      /* place-it: «<preposition> the <object>», the right place first; [] otherwise. */
+      places: z.array(z.string()),
     }),
   ),
 });
@@ -163,12 +169,20 @@ export function buildLessonPlans(
 }
 
 /** Model exercises → draft exercises with server-assigned ids, options and letter tiles. */
+/** Recordings and pictures the exercises of a lesson asked for (beyond its words). */
+export type LessonMedia = {
+  speech: { key: string; text: string }[];
+  scenes: { key: string; prompt: string }[];
+  places?: NonNullable<GenerationLessonPlan['places']>;
+};
+
 export function buildExercises(
   dto: LessonDto,
   lesson: GenerationLessonPlan,
   words: GenerationWord[],
   keyMap: Map<string, string>,
   mix: GenerationInput['mix'],
+  media: LessonMedia = { speech: [], scenes: [] },
 ): DraftExercise[] {
   const problems: string[] = [];
   const allowed = new Set(lesson.wordKeys);
@@ -191,6 +205,23 @@ export function buildExercises(
       },
       word: (key) => byKey.get(key)!,
       seed: `${lesson.lessonId}:${id}`,
+      speech: (text) => {
+        const key = `${id}-line-${media.speech.filter((s) => s.key.startsWith(`${id}-`)).length + 1}`;
+        media.speech.push({ key, text });
+        return `${key}-audio`;
+      },
+      locate: (sceneImageId, places) => {
+        (media.places ??= []).push({
+          exerciseId: id,
+          sceneKey: sceneImageId.replace(/-image$/, ''),
+          places,
+        });
+      },
+      scene: (prompt) => {
+        const key = `${id}-scene-${media.scenes.filter((s) => s.key.startsWith(`${id}-`)).length + 1}`;
+        media.scenes.push({ key, prompt });
+        return `${key}-image`;
+      },
     });
     if (typeof built === 'string') problems.push(`exercise ${index + 1} ${built}`);
     else exercises.push(built);
@@ -230,11 +261,17 @@ export function buildDocument(
         },
         { id: `${w.key}-audio`, kind: 'audio' as const, assetId: assetIds[`audio:${w.key}`] ?? '' },
       ]),
-      // Recordings of the sentence lesson's sentences (audio tasks `<lesson id>/<key>`).
+      // Recordings of the lesson's sentences, phrases and dialogue lines (audio tasks
+      // `<lesson id>/<key>`), and the pictures of its scenes (image tasks `<lesson id>/<key>`).
       ...(lesson.sentences ?? []).map((s) => ({
         id: `${s.key}-audio`,
         kind: 'audio' as const,
         assetId: assetIds[`audio:${lesson.lessonId}/${s.key}`] ?? '',
+      })),
+      ...(lesson.scenes ?? []).map((s) => ({
+        id: `${s.key}-image`,
+        kind: 'image' as const,
+        assetId: assetIds[`image:${lesson.lessonId}/${s.key}`] ?? '',
       })),
     ],
     exercises,

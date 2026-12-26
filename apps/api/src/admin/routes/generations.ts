@@ -35,6 +35,7 @@ const stageLabels: Record<GenerationStage, string> = {
   cover: 'Обложка',
   image: 'Иллюстрации',
   audio: 'Озвучка',
+  zones: 'Места на сценах',
   assemble: 'Сборка уроков',
   'mascot-base': 'Тело маскота',
   'mascot-portrait': 'Портрет маскота',
@@ -216,6 +217,8 @@ export async function generationRoutes(
       courseId: course.id,
       input: {
         ...input,
+        // The set's tier decides what the lessons teach; the wizard does not choose it.
+        level: course.tier,
         // Resolved here so the worker needs no environment to agree on the vocabulary size.
         wordCount: wordCountFor(distribution, input.targetWords.length, {
           wordsPerLesson: generation.limits.wordsPerLesson,

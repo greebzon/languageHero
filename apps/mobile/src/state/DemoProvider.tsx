@@ -25,7 +25,19 @@ import {
   pickReviewWords,
   restoreLearningState,
   reviewPool,
+  reviewOrder,
+  memoryWords,
+  dueWords,
+  isWeak,
+  updateMemory,
+  wordResults,
+  tierOf,
+  checkpointCards,
+  composeCheckpoint,
+  planCheckpoint,
+  type CheckpointCandidate,
   REVIEW_MIN_WORDS,
+  REVIEW_WORDS,
   coinBalance,
   composeBoss,
   dayKey,
@@ -46,9 +58,13 @@ import {
   catalogSchema,
   courseLessonSchema,
   visibleCatalog,
+  wordMemorySchema,
   type Catalog,
   type CourseLesson,
   type LearningState,
+  type ReviewWord,
+  type Tier,
+  type WordMemory,
 } from '@lingvohero/contracts';
 import {
   apiUrl,
@@ -86,12 +102,22 @@ type ContextValue = {
   refreshing: boolean;
   catalogStatus: 'saved' | 'live' | 'unavailable';
   startLesson: (id: string) => Promise<boolean>;
-  /** «Повторение» from the finished lessons of the current language (resumes one in progress). */
-  startReview: () => Promise<boolean>;
-  /** Enough finished lessons in the current language for a review. */
-  canReview: boolean;
+  /**
+   * «Повторение» of the current language (resumes one in progress): due words first, then weak
+   * ones, then the rest; limited to a tier's lessons when `tier` is given, to weak words with
+   * `weakOnly`.
+   */
+  startReview: (options?: { tier?: Tier; weakOnly?: boolean }) => Promise<boolean>;
+  /** Finished lessons in the current language (in the tier, when given) to review. */
+  canReview: (tier?: Tier) => boolean;
+  /** Words of finished lessons due for review today and weak ones (in the tier, when given). */
+  reviewCounts: (tier?: Tier) => { due: number; weak: number };
+  /* «Умное повторение»: the server's word memory, extended for lessons not synced yet. */
+  memory: WordMemory;
   /** «Испытание сета» from every lesson of a finished set (resumes one in progress). */
   startBoss: (courseId: string) => Promise<boolean>;
+  /** «Закрепление» by its id once its sets are complete (resumes one in progress). */
+  startCheckpoint: (id: string) => Promise<boolean>;
   /** The set whose challenge was just won for the first time (the chest is on its way). */
   freshCrown: string | null;
   loadingLesson: boolean;
@@ -137,6 +163,8 @@ export function DemoProvider({ children }: { children: ReactNode }) {
     deviceId: string;
     rejected: { id: string; message: string }[];
     journal: Journal;
+    /** Word memory (the server's, plus the runs still waiting to be synced). */
+    memory: WordMemory;
     /** Languages picked offline that the server has not stored yet. */
     addedLanguages?: string[];
     /** The set crowned by the challenge just won (cleared when the next lesson starts). */
@@ -154,6 +182,7 @@ export function DemoProvider({ children }: { children: ReactNode }) {
       deviceId: randomUUID(),
       rejected: [],
       journal: auth.account!.journal ?? emptyJournal(),
+      memory: auth.account!.memory ?? {},
     };
   });
   const state = record.state;
@@ -166,6 +195,7 @@ export function DemoProvider({ children }: { children: ReactNode }) {
         if (next === current.state) return current;
         let pending = current.pending;
         let journal = current.journal;
+        let memory = current.memory;
         const s = next.session;
         // A new run clears the «first win» note of the last challenge.
         let freshCrown =
@@ -181,6 +211,7 @@ export function DemoProvider({ children }: { children: ReactNode }) {
                 ...(s.difficulty ? { difficulty: s.difficulty } : {}),
                 ...(s.review ? { review: s.review } : {}),
                 ...(s.boss ? { boss: s.boss } : {}),
+                ...(s.checkpoint ? { checkpoint: s.checkpoint } : {}),
                 events: s.events,
               },
             ];
@@ -192,11 +223,23 @@ export function DemoProvider({ children }: { children: ReactNode }) {
             };
             freshCrown = s.boss.courseId;
           }
+          // The first pass of a «Закрепление»: its mark, and the chest note on the result.
+          if (s.checkpoint && !journal.checkpoints[s.checkpoint.id]) {
+            journal = {
+              ...journal,
+              checkpoints: { ...journal.checkpoints, [s.checkpoint.id]: dayKey(new Date()) },
+            };
+            freshCrown = s.checkpoint.id;
+          }
+          // The words of the run move in the memory now; the server does the same when it
+          // verifies the attempt, and its copy replaces this one after the sync.
+          if (!s.lost) memory = updateMemory(memory, wordResults(s), dayKey(new Date()));
           if (!s.lost)
             journal = recordLesson(journal, {
               // A review teaches no new words: they count once, with their own lessons.
-              firstTime: !s.review && !s.boss && !current.state.progress[s.lesson.id],
-              words: s.review || s.boss ? 0 : s.lesson.words.length,
+              firstTime:
+                !s.review && !s.boss && !s.checkpoint && !current.state.progress[s.lesson.id],
+              words: s.review || s.boss || s.checkpoint ? 0 : s.lesson.words.length,
               perfect: s.mistakes === 0,
               stars: starsFor(s.mistakes),
               at: new Date(),
@@ -207,6 +250,7 @@ export function DemoProvider({ children }: { children: ReactNode }) {
           state: next,
           pending,
           journal,
+          memory,
           freshCrown,
           sequence: current.sequence + 1,
         };
@@ -312,7 +356,13 @@ export function DemoProvider({ children }: { children: ReactNode }) {
           const saved = JSON.parse(raw) as Record;
           const restored = restoreLearningState(saved.state);
           if (restored && Array.isArray(saved.pending) && typeof saved.deviceId === 'string')
-            setRecord({ ...saved, state: restored, journal: restoreJournal(saved.journal) });
+            setRecord({
+              ...saved,
+              state: restored,
+              journal: restoreJournal(saved.journal),
+              // Saved by an older app, or damaged: the server's copy until the next sync.
+              memory: wordMemorySchema.safeParse(saved.memory).data ?? auth.account!.memory ?? {},
+            });
           else setStorageError(true);
         }
         setLegacyAvailable(
@@ -434,6 +484,7 @@ export function DemoProvider({ children }: { children: ReactNode }) {
           ...current,
           pending,
           journal: result.journal,
+          memory: result.memory ?? current.memory,
           rejected: [
             ...current.rejected,
             ...result.rejected.map((r) => ({ id: r.id, message: serverText(r) ?? r.message })),
@@ -635,12 +686,23 @@ export function DemoProvider({ children }: { children: ReactNode }) {
       setLoadingLesson(false);
     }
   }
-  /* The lessons of the current language the child finished, newest last. */
-  const finishedRefs = visible.courses
-    .filter((c) => c.language === language)
-    .flatMap((c) => c.lessons)
-    .filter((l) => state.progress[l.id]);
-  async function startReview() {
+  /* The lessons of the current language the child finished, newest last (in one tier). */
+  const finishedRefsOf = (tier?: Tier) =>
+    visible.courses
+      .filter((c) => c.language === language && (!tier || tierOf(c) === tier))
+      .flatMap((c) => c.lessons)
+      .filter((l) => state.progress[l.id]);
+  /** Remembered words of the finished lessons (of one tier). */
+  const reviewableWords = (tier?: Tier) =>
+    memoryWords(record.memory, language, new Set(finishedRefsOf(tier).map((l) => l.id)));
+  function reviewCounts(tier?: Tier) {
+    const words = reviewableWords(tier);
+    return {
+      due: dueWords(words, dayKey(new Date())).length,
+      weak: words.filter((w) => isWeak(w.entry)).length,
+    };
+  }
+  async function startReview(options: { tier?: Tier; weakOnly?: boolean } = {}) {
     if (startBusy.current) return false;
     startBusy.current = true;
     setLoadingLesson(true);
@@ -651,19 +713,48 @@ export function DemoProvider({ children }: { children: ReactNode }) {
         await prepareLesson(resumable.lesson);
         return true;
       }
-      const sources: CourseLesson[] = [];
-      for (const ref of finishedRefs.slice(-12)) {
-        let lesson = packages.current.get(packageKey(ref));
+      const refs = finishedRefsOf(options.tier);
+      const refById = new Map(refs.map((r) => [r.id, r]));
+      const sources = new Map<string, CourseLesson>();
+      const load = async (ref: (typeof refs)[number]) => {
+        let lesson = sources.get(ref.id) ?? packages.current.get(packageKey(ref));
         if (!lesson) lesson = await fetchLesson(ref, language);
         packages.current.set(packageKey(lesson), lesson);
-        sources.push(lesson);
+        sources.set(ref.id, lesson);
+        return lesson;
+      };
+      const seed = randomUUID();
+      const words: ReviewWord[] = [];
+      const take = (lesson: CourseLesson, wordId: string) => {
+        if (words.length >= REVIEW_WORDS || words.some((w) => w.wordId === wordId)) return;
+        if (!lesson.words.some((w) => w.id === wordId)) return; // gone from a newer version
+        words.push({ lessonId: lesson.id, version: lesson.version, wordId });
+      };
+      // Due words first, then weak ones, then the rest (word memory). A few packages at most:
+      // the words of one review come from a handful of lessons.
+      for (const w of reviewOrder(
+        reviewableWords(options.tier),
+        dayKey(new Date()),
+        seed,
+        options.weakOnly,
+      )) {
+        if (words.length >= REVIEW_WORDS) break;
+        const ref = refById.get(w.lessonId);
+        if (!ref || (sources.size >= REVIEW_WORDS && !sources.has(ref.id))) continue;
+        take(await load(ref), w.wordId);
+      }
+      // Too few remembered words (the memory has not reached this device yet, or only one or two
+      // are weak): the newest finished lessons fill the review up.
+      if (words.length < REVIEW_MIN_WORDS) {
+        const recent = [];
+        for (const ref of refs.slice(-12)) recent.push(await load(ref));
+        for (const w of pickReviewWords(reviewPool(recent), state.progress, seed))
+          take(sources.get(w.lessonId)!, w.wordId);
       }
       setLibrary([...packages.current.values()]);
-      const seed = randomUUID();
-      const words = pickReviewWords(reviewPool(sources), state.progress, seed);
       if (words.length < REVIEW_MIN_WORDS) throw new Error('Too few words to review');
       const lesson = composeReview(
-        words.map((w) => ({ lesson: sources.find((l) => l.id === w.lessonId)!, wordId: w.wordId })),
+        words.map((w) => ({ lesson: sources.get(w.lessonId)!, wordId: w.wordId })),
         seed,
       );
       await prepareLesson(lesson);
@@ -676,6 +767,138 @@ export function DemoProvider({ children }: { children: ReactNode }) {
             attemptId: randomUUID(),
             difficulty: difficultyFor(auth.account?.profile.birthYear, current.recent),
             review: { seed, words },
+          },
+        ),
+      );
+      return true;
+    } catch {
+      setLessonError(true);
+      return false;
+    } finally {
+      startBusy.current = false;
+      setLoadingLesson(false);
+    }
+  }
+  /* «Закрепление»: its words and tasks are planned from the word memory (due and weak words of
+     the covered sets, mechanics they were seen in least); the server rebuilds the same lesson
+     from the plan the session carries. */
+  async function startCheckpoint(id: string) {
+    if (startBusy.current) return false;
+    startBusy.current = true;
+    setLoadingLesson(true);
+    setLessonError(false);
+    try {
+      const resumable = resumableSession(state, catalog);
+      if (resumable?.checkpoint?.id === id) {
+        await prepareLesson(resumable.lesson);
+        return true;
+      }
+      const card = checkpointCards(
+        visible,
+        state,
+        language,
+        record.journal.stars,
+        record.journal.checkpoints,
+      ).find((c) => c.id === id);
+      if (!card?.unlocked) throw new Error('The sets of this practice are not finished');
+      const courses = visible.courses.filter((c) => card.courseIds.includes(c.id));
+      const refOf = new Map(
+        courses.flatMap((c) => c.lessons.map((l) => [l.id, { ref: l, courseId: c.id }] as const)),
+      );
+      const load = async (ref: Catalog['courses'][number]['lessons'][number]) => {
+        let lesson = packages.current.get(packageKey(ref));
+        if (!lesson) lesson = await fetchLesson(ref, language);
+        packages.current.set(packageKey(lesson), lesson);
+        return lesson;
+      };
+      // Remembered words of the covered sets; without enough of them (memory not here yet), the
+      // last two lessons of every set give their words.
+      let candidates: CheckpointCandidate[] = memoryWords(
+        record.memory,
+        language,
+        new Set(refOf.keys()),
+      ).map((w) => {
+        const { ref, courseId } = refOf.get(w.lessonId)!;
+        return {
+          courseId,
+          lessonId: ref.id,
+          version: ref.version,
+          wordId: w.wordId,
+          phrase: false,
+          entry: w.entry,
+        };
+      });
+      if (new Set(candidates.map((c) => c.courseId)).size < 2 || candidates.length < 6) {
+        const byWord = new Map(candidates.map((c) => [c.wordId, c]));
+        for (const course of courses)
+          for (const ref of course.lessons.slice(-2)) {
+            const lesson = await load(ref);
+            for (const word of lesson.words)
+              if (!byWord.has(word.id))
+                byWord.set(word.id, {
+                  courseId: course.id,
+                  lessonId: lesson.id,
+                  version: lesson.version,
+                  wordId: word.id,
+                  phrase: word.spelling.trim().includes(' '),
+                });
+          }
+        candidates = [...byWord.values()];
+      }
+      const seed = randomUUID();
+      const plan = planCheckpoint(candidates, dayKey(new Date()), seed);
+      if (!plan) throw new Error('Too few words for a practice round');
+      // The packages of the chosen words; a word gone from a newer version drops out.
+      const entries = [];
+      for (const w of plan.words) {
+        const lesson = await load(refOf.get(w.lessonId)!.ref);
+        if (lesson.words.some((x) => x.id === w.wordId))
+          entries.push({ lesson, courseId: w.courseId, wordId: w.wordId });
+      }
+      const words = entries.map((e) => ({
+        courseId: e.courseId,
+        lessonId: e.lesson.id,
+        version: e.lesson.version,
+        wordId: e.wordId,
+      }));
+      const tasks = plan.tasks.filter((t) => words.some((w) => w.wordId === t.wordId));
+      if (words.length < 4 || tasks.length < 6)
+        throw new Error('Too few words for a practice round');
+      // Phrases from the sets' sentence lessons (the last lesson of a generated set).
+      const sentences: { courseId: string; lesson: CourseLesson }[] = [];
+      for (const courseId of new Set(words.map((w) => w.courseId))) {
+        const last = courses.find((c) => c.id === courseId)!.lessons.at(-1)!;
+        const lesson = await load(last);
+        if (lesson.exercises.some((e) => e.type === 'build-sentence') && sentences.length < 2)
+          sentences.push({ courseId, lesson });
+      }
+      setLibrary([...packages.current.values()]);
+      const lesson = composeCheckpoint(
+        entries,
+        tasks,
+        sentences.map((x) => x.lesson),
+        seed,
+      );
+      await prepareLesson(lesson);
+      setState((current) =>
+        learn(
+          { ...current, session: null },
+          {
+            type: 'start',
+            lesson,
+            attemptId: randomUUID(),
+            difficulty: difficultyFor(auth.account?.profile.birthYear, current.recent),
+            checkpoint: {
+              id,
+              seed,
+              words,
+              tasks,
+              sentences: sentences.map(({ courseId, lesson: l }) => ({
+                courseId,
+                lessonId: l.id,
+                version: l.version,
+              })),
+            },
           },
         ),
       );
@@ -784,8 +1007,11 @@ export function DemoProvider({ children }: { children: ReactNode }) {
         catalogStatus,
         startLesson,
         startReview,
-        canReview: finishedRefs.length > 0,
+        canReview: (tier?: Tier) => finishedRefsOf(tier).length > 0,
+        reviewCounts,
+        memory: record.memory,
         startBoss,
+        startCheckpoint,
         freshCrown: record.freshCrown ?? null,
         loadingLesson,
         lessonError,

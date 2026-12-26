@@ -3,6 +3,7 @@ export * from './course';
 export * from './admin';
 export * from './shop';
 export * from './locales';
+export * from './memory';
 
 export const choiceSchema = z.object({
   id: z.string().min(1),

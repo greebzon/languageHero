@@ -99,6 +99,20 @@
       "when": 1791030387424,
       "tag": "0013_birth_year",
       "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1798278259675,
+      "tag": "0014_tiers",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1798280344781,
+      "tag": "0015_word_memory",
+      "breakpoints": true
     }
   ]
 }

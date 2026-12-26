@@ -2,7 +2,7 @@ import type { GenerationInput, GenerationWord, Locale } from '@lingvohero/contra
 import { GENERATION_MECHANICS } from './mechanics/index.js';
 
 /** Bump when a prompt changes: artifacts are keyed by it, so old outputs are never reused. */
-export const PROMPT_VERSION = 'v5';
+export const PROMPT_VERSION = 'v6';
 
 /* Children of any gender read these texts: Russian past-tense verbs and short adjectives mark
    gender («ты собрал», «ты готов»), so the model is told to avoid them. */
@@ -17,6 +17,8 @@ export type PlanPayload = {
   wordCount: number;
   targetWords: string[];
   existingWords: string[];
+  /** Words the child learned in the earlier tiers (above «Новичок»: the base to build on). */
+  knownWords?: string[];
   level: string;
   ageRange: string;
   style: string | null;
@@ -24,9 +26,13 @@ export type PlanPayload = {
 
 export function planPrompt(payload: PlanPayload) {
   const system = `You design short game lessons that teach ${payload.languageTitle} (${payload.language}) vocabulary to Russian-speaking children aged ${payload.ageRange}, level ${payload.level}. Explanations, hints, titles and translations are in Russian; the target words and speech texts are in ${payload.languageTitle}. Keep everything gentle, concrete and playful. Never include violence, fear, brands or text inside images. ${NEUTRAL_RUSSIAN} Answer strictly in the requested JSON schema.`;
+  const known = payload.level !== 'beginner' && (payload.knownWords?.length ?? 0) > 0;
   const user = [
     `Topic: "${payload.topic}".`,
-    `Create exactly ${payload.wordCount} vocabulary words (nouns or simple adjectives a child can picture), each with:`,
+    known
+      ? `Level ${payload.level}: the children finished the beginner sets and know these words: ${payload.knownWords!.join(', ')}. This set teaches how to put words together into phrases ("a big red apple", "the cat can jump", "the ball is under the table"). About half of the vocabulary must be known words from that list, spelled exactly the same; the rest are new words that combine with them and fit the topic: adjectives (sizes, colours), verbs a child can picture (run, jump, swim, fly), or things for places (table, box, bed, basket).`
+      : '',
+    `Create exactly ${payload.wordCount} vocabulary words (${known ? 'nouns, adjectives or verbs' : 'nouns or simple adjectives'} a child can picture), each with:`,
     `- key: short lowercase latin identifier (a-z, digits, dashes), unique;`,
     `- text: the word as shown to the child (may include an article, e.g. "A fox");`,
     `- spelling: the bare word in lowercase letters only, max 12 characters, no spaces (used for letter tiles);`,
@@ -50,6 +56,8 @@ export function planPrompt(payload: PlanPayload) {
 }
 
 export type LessonPayload = {
+  /** The set's tier: above «Новичок» the exercises put the words into phrases. */
+  level?: string;
   language: string;
   languageTitle: string;
   topic: string;
@@ -72,7 +80,11 @@ export function lessonPrompt(payload: LessonPayload) {
     `Produce exactly ${payload.exerciseCount} exercises using only these mechanics: ${payload.mix.map((m) => GENERATION_MECHANICS[m].label).join('; ')}. Use every allowed mechanic at least once when the count allows, alternate them, and practise every word of the lesson at least once.`,
     `Field rules per type:`,
     ...payload.mix.map((m) => `- ${m}: ${GENERATION_MECHANICS[m].rules}`),
-    `sentence = "" for every type except fill-gap.`,
+    payload.level && payload.level !== 'beginner'
+      ? `Level ${payload.level}: the children know single words already. Put the lesson words together into short natural phrases and sentences wherever a type has a sentence, and give 3 wrong options wherever a type asks for choiceKeys.`
+      : '',
+    `In phrases and sentences about people use "I", "you", "a boy" or "a girl": Тим (Tim) is the fox who talks to the child, never a person in a sentence or a picture.`,
+    `sentence = "" for every type except fill-gap, scene-choice, dialogue and place-it; scenes = [] except for scene-choice and place-it; replies = [] except for dialogue; places = [] except for place-it.`,
     `prompt: what the child must do (Russian, max 120 chars, no answer inside). hint: a friendly clue from Тим the fox (Russian, max 200 chars) that does not spell out the word.`,
     payload.feedback
       ? `The previous attempt was rejected: ${payload.feedback}. Fix exactly that.`
@@ -84,6 +96,8 @@ export function lessonPrompt(payload: LessonPayload) {
 }
 
 export type SentencesPayload = {
+  /** The set's tier: above «Новичок» the sentences combine words more richly. */
+  level?: string;
   language: string;
   languageTitle: string;
   topic: string;
@@ -99,6 +113,9 @@ export function sentencesPrompt(payload: SentencesPayload) {
     `Topic: "${payload.topic}". The child already knows these ${payload.languageTitle} words; use them exactly in this form:\n${words}`,
     `First list in helperWords the few other words the sentences need (at most 12 for all sentences together: pronouns, articles, "is", "and", simple verbs such as "see", "like", "have", simple adjectives), in lowercase. Every word of every sentence must be one of the known words or one of the helper words.`,
     `Then write exactly ${payload.perBand} sentences with ageBand "6-7" (2–4 words, very simple, like "I see a cat") and exactly ${payload.perBand} with ageBand "8-9" (3–6 words, like "The cat is big"). Each uses at least one known word, is natural ${payload.languageTitle}, has no punctuation inside, and no two sentences are the same.`,
+    payload.level && payload.level !== 'beginner'
+      ? `Level ${payload.level}: the sentences describe and place things ("the red ball is under the bed", "the small cat can jump"), with natural articles ("I like the ball", not "I like a ball") and a lowercase first word.`
+      : '',
     `For each: text — the sentence in ${payload.languageTitle}; translation — its Russian translation (max 100 chars); hint — a friendly Russian clue from Тим the fox (max 150 chars) that does not give away the word order; extraWords — 1–2 known or helper words that are not in the sentence (they become wrong tiles).`,
     payload.feedback
       ? `The previous attempt was rejected: ${payload.feedback}. Fix exactly that.`
@@ -116,6 +133,10 @@ export const styleBrief = (style: string | null) =>
 export const coverPrompt = (topic: string, style: string | null) =>
   `A cheerful cover illustration for a children's language-learning adventure about "${topic}". Wide landscape scene with a small friendly orange fox cub named Tim wearing round glasses and teal headphones, exploring the scene. ${styleBrief(style)}. Absolutely no text or letters in the image.`;
 
+/* A scene of «Какая картинка?»: what the phrase (or its changed variant) describes, drawn in the
+   set's style; the scenes of one task must look alike except for the detail that differs. */
+export const scenePrompt = (description: string, style: string | null) =>
+  `${description}. One simple scene, clearly readable, plain light background, ${styleBrief(style)}. Absolutely no text or letters in the image.`;
 export const imagePrompt = (word: GenerationWord, style: string | null) =>
   `${word.imagePrompt}. Single subject, centred, plain light background, ${styleBrief(style)}. Absolutely no text or letters in the image.`;
 

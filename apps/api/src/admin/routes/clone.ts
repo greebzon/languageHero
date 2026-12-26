@@ -68,6 +68,19 @@ export async function cloneRoutes(app: FastifyInstance, options: AdminOptions) {
           'empty_lesson',
           `Урок «${empty.title}» пустой — заполните или удалите его перед переводом`,
         );
+      // Their phrases, lines and scenes belong to the source language: a translation would have
+      // to say and draw them again, which the translation job does not do yet.
+      const spoken = sourceLessons.find((l) =>
+        l.document.exercises.some(
+          (e) => e.type === 'scene-choice' || e.type === 'dialogue' || e.type === 'place-it',
+        ),
+      );
+      if (spoken)
+        throw new AdminError(
+          422,
+          'untranslatable',
+          `В уроке «${spoken.title}» есть «Какая картинка?», «Ответь Тиму» или «Положи на место» — такие сеты пока можно только копировать, не переводить`,
+        );
     }
     const newLessonIds = sourceLessons.map(
       (_, i) => `${input.id}-${String(i + 1).padStart(2, '0')}`,
@@ -98,6 +111,7 @@ export async function cloneRoutes(app: FastifyInstance, options: AdminOptions) {
           description: source.description,
           coverAssetId: source.coverAssetId,
           unlockStars: source.unlockStars,
+          tier: source.tier,
           position: last ? last.position + 1 : 0,
           visibility: 'draft',
         })

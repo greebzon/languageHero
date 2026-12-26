@@ -65,15 +65,31 @@ export class FakeProvider implements GenerationProvider {
                   ? courseTextsFor(request.payload as CourseTextsPayload)
                   : request.schemaName === 'mascot_texts' || request.schemaName === 'item_texts'
                     ? wardrobeTextsFor(request.payload as WardrobeTextsPayload)
-                    : request.schemaName === 'mascot_slots'
+                    : request.schemaName === 'scene_objects'
                       ? {
-                          head: { x: 0.28, y: 0.04, w: 0.44, h: 0.22 },
-                          eyes: { x: 0.32, y: 0.2, w: 0.36, h: 0.1 },
-                          outfit: { x: 0.26, y: 0.38, w: 0.48, h: 0.32 },
-                          back: { x: 0.12, y: 0.3, w: 0.76, h: 0.45 },
-                          companion: { x: 0.74, y: 0.3, w: 0.22, h: 0.22 },
+                          // Every object found, side by side along the floor.
+                          objects: (request.payload as { objects: string[] }).objects.map(
+                            (name, i, all) => ({
+                              name,
+                              found: true,
+                              box: {
+                                x: 0.05 + (i * 0.9) / all.length,
+                                y: 0.45,
+                                w: 0.8 / all.length,
+                                h: 0.3,
+                              },
+                            }),
+                          ),
                         }
-                      : lessonFor(request.payload as LessonPayload);
+                      : request.schemaName === 'mascot_slots'
+                        ? {
+                            head: { x: 0.28, y: 0.04, w: 0.44, h: 0.22 },
+                            eyes: { x: 0.32, y: 0.2, w: 0.36, h: 0.1 },
+                            outfit: { x: 0.26, y: 0.38, w: 0.48, h: 0.32 },
+                            back: { x: 0.12, y: 0.3, w: 0.76, h: 0.45 },
+                            companion: { x: 0.74, y: 0.3, w: 0.22, h: 0.22 },
+                          }
+                        : lessonFor(request.payload as LessonPayload);
     return {
       ok: true as const,
       data,
@@ -221,6 +237,9 @@ function lessonFor(payload: LessonPayload) {
     return {
       type,
       sentence: '',
+      scenes: [] as string[],
+      replies: [] as string[],
+      places: [] as string[],
       ...GENERATION_MECHANICS[type].fake(
         i,
         word,

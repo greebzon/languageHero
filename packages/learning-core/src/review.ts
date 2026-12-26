@@ -30,7 +30,8 @@ type Kind =
   | 'spell'
   | 'name-picture'
   | 'catch'
-  | 'first-sound';
+  | 'first-sound'
+  | 'odd-one-out';
 /** The order of tasks: never the same mechanic twice in a row. */
 const PLAN: Kind[] = [
   'listen',
@@ -69,6 +70,7 @@ const TEXTS: Record<
       spell: ['Собери слово', 'Начни с первой буквы'],
       'name-picture': ['Как это называется?', 'Прочитай слова по очереди'],
       'first-sound': ['С какой буквы начинается слово?', 'Послушай первый звук слова'],
+      'odd-one-out': ['Что лишнее?', 'Три картинки из одной темы, а одна — из другой. Найди её!'],
     },
   },
   en: {
@@ -86,6 +88,10 @@ const TEXTS: Record<
       spell: ['Build the word', 'Start with the first letter'],
       'name-picture': ['What is it called?', 'Read the words one by one'],
       'first-sound': ['Which letter does the word start with?', 'Listen to the first sound'],
+      'odd-one-out': [
+        'Which one does not belong?',
+        'Three pictures share a topic, one is from another. Find it!',
+      ],
     },
   },
   he: {
@@ -103,6 +109,7 @@ const TEXTS: Record<
       spell: ['מרכיבים את המילה', 'מתחילים מהאות הראשונה'],
       'name-picture': ['איך קוראים לזה?', 'קוראים את המילים אחת אחרי השנייה'],
       'first-sound': ['באיזו אות המילה מתחילה?', 'מקשיבים לצליל הראשון'],
+      'odd-one-out': ['מה לא שייך?', 'שלוש תמונות מאותו נושא, ואחת מנושא אחר. מוצאים אותה!'],
     },
   },
 };
@@ -179,6 +186,11 @@ export function composeWordLesson(
       texts: Partial<Record<'en' | 'he', Record<string, { prompt: string; hint: string }>>>;
     };
     extraAt?: number;
+    /** The exact tasks (kind and word) instead of `plan` over the words in turn. */
+    tasks?: { kind: TaskKind; wordId: string }[];
+    /** The group (set) of each word: distractors come from other groups, and «Что лишнее?»
+        needs three words of one group. */
+    groupOf?: (wordId: string) => string;
   },
 ): CourseLesson {
   const rand = seeded(`${spec.id}:${seed}`);
@@ -206,16 +218,35 @@ export function composeWordLesson(
   const order = shuffled(ids);
   let turn = 0;
   const target = () => order[turn++ % order.length]!;
-  const others = (id: string, n: number) => shuffled(ids.filter((x) => x !== id)).slice(0, n);
+  const groupOf = spec.groupOf;
+  const others = (id: string, n: number) => {
+    const pool = shuffled(ids.filter((x) => x !== id));
+    if (!groupOf) return pool.slice(0, n);
+    // Words of other sets first: the child tells them apart from a different topic.
+    const own = groupOf(id);
+    return [
+      ...pool.filter((x) => groupOf(x) !== own),
+      ...pool.filter((x) => groupOf(x) === own),
+    ].slice(0, n);
+  };
   const spelling = (id: string) =>
     Array.from(words.find((w) => w.id === id)!.spelling.normalize('NFC'));
+  // A phrase («a big red apple») is not spelled letter by letter, nor told by its first letter.
+  const phrase = (id: string) =>
+    words
+      .find((w) => w.id === id)!
+      .spelling.trim()
+      .includes(' ');
 
   const exercises: (CourseExercise & { kind: Kind })[] = [];
-  for (const [index, planned] of spec.plan.entries()) {
+  const items: { kind: TaskKind; wordId?: string }[] =
+    spec.tasks ?? spec.plan.map((kind) => ({ kind }));
+  for (const [index, item] of items.entries()) {
+    const planned = item.kind;
     const id = `${spec.id}-${index + 1}`;
     const [prompt, hint] = TEXTS.ru.tasks[planned];
     const base = { id, prompt, hint };
-    const w = target();
+    const w = item.wordId ?? target();
     const build = (kind: Kind): CourseExercise | null => {
       if (kind === 'listen')
         return {
@@ -265,6 +296,25 @@ export function composeWordLesson(
           as: 'yes-no',
           options: [{ id: 'yes' }, { id: 'no' }],
           answerId: yes ? 'yes' : 'no',
+        };
+      }
+      if ((kind === 'spell' || kind === 'first-sound') && phrase(w)) return null;
+      if (kind === 'odd-one-out') {
+        if (!groupOf) return null;
+        // Three words of one other set and the odd one: the set is the topic to notice.
+        const groups = new Map<string, string[]>();
+        for (const x of shuffled(ids))
+          if (groupOf(x) !== groupOf(w))
+            groups.set(groupOf(x), [...(groups.get(groupOf(x)) ?? []), x]);
+        const three = [...groups.values()].find((g) => g.length >= 3)?.slice(0, 3);
+        if (!three) return null;
+        return {
+          ...base,
+          type: 'choice',
+          show: [],
+          as: 'image',
+          options: shuffled([w, ...three]).map((x) => ({ id: x, wordId: x })),
+          answerId: w,
         };
       }
       if (kind === 'spell') {

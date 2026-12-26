@@ -54,6 +54,7 @@ export function CoursePage() {
           description: value.description || null,
           coverAssetId: value.coverAssetId,
           unlockStars: value.unlockStars,
+          tier: value.tier,
           visibility: value.visibility,
           texts: value.texts,
           editRevision: query.data!.course.editRevision,

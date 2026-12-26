@@ -1,10 +1,11 @@
 import { sql } from 'drizzle-orm';
-import type { LearningState, Locale, Outfit } from '@lingvohero/contracts';
+import type { LearningState, Locale, Outfit, Tier, TierStars } from '@lingvohero/contracts';
 import {
   index,
   integer,
   jsonb,
   pgTable,
+  primaryKey,
   real,
   text,
   timestamp,
@@ -119,6 +120,27 @@ export const learnerAttempts = pgTable(
   },
   (table) => [index('learner_attempts_user').on(table.userId)],
 );
+/* «Умное повторение»: what the child remembers of each word (learning-core `memory.ts`), updated
+   from verified attempts in /sync and seeded once from old progress. */
+export const learnerWords = pgTable(
+  'learner_words',
+  {
+    userId: uuid('user_id')
+      .notNull()
+      .references(() => learnerAccounts.id, { onDelete: 'cascade' }),
+    language: text('language').notNull(),
+    wordId: text('word_id').notNull(),
+    lessonId: text('lesson_id').notNull(),
+    lessonVersion: integer('lesson_version').notNull(),
+    box: integer('box').notNull(),
+    dueDay: text('due_day').notNull(),
+    lastDay: text('last_day').notNull(),
+    seen: integer('seen').notNull(),
+    misses: integer('misses').notNull(),
+    kinds: jsonb('kinds').$type<Record<string, number>>().notNull().default({}),
+  },
+  (table) => [primaryKey({ columns: [table.userId, table.language, table.wordId] })],
+);
 export const learnerDevices = pgTable('learner_devices', {
   key: text('key').primaryKey(),
   userId: uuid('user_id')
@@ -149,7 +171,7 @@ export const learnerLedger = pgTable(
       .references(() => learnerAccounts.id, { onDelete: 'cascade' }),
     key: text('key').notNull(),
     kind: text('kind')
-      .$type<'quest' | 'trophy' | 'purchase' | 'chest' | 'freeze' | 'boss'>()
+      .$type<'quest' | 'trophy' | 'purchase' | 'chest' | 'freeze' | 'boss' | 'checkpoint'>()
       .notNull(),
     ref: text('ref').notNull(),
     day: text('day').notNull(),
@@ -186,6 +208,8 @@ export const languages = pgTable('languages', {
   direction: text('direction').$type<'ltr' | 'rtl'>().notNull().default('ltr'),
   locale: text('locale'),
   titles: jsonb('titles').$type<LanguageTitles>().notNull().default({}),
+  /** Stars that open the tiers above «Новичок» in this language; {} = the app's defaults. */
+  tierStars: jsonb('tier_stars').$type<TierStars>().notNull().default({}),
   status: text('status').$type<LanguageStatus>().notNull().default('draft'),
   position: integer('position').notNull().default(0),
   publishedAt: timestamp('published_at', { withTimezone: true }),
@@ -257,6 +281,8 @@ export const courses = pgTable('courses', {
   /** Stars a child needs to open the set (0 = open from the start); null keeps the old rule:
       the set opens once the previous one is complete. */
   unlockStars: integer('unlock_stars'),
+  /** Difficulty tier («Новичок», «Продвинутый», ...) the set belongs to on the home screen. */
+  tier: text('tier').$type<Tier>().notNull().default('beginner'),
   position: integer('position').notNull().default(0),
   visibility: text('visibility').$type<CourseVisibility>().notNull().default('draft'),
   editRevision: integer('edit_revision').notNull().default(1),
@@ -395,6 +421,7 @@ export type GenerationStage =
   | 'cover'
   | 'image'
   | 'audio'
+  | 'zones'
   | 'assemble'
   | 'mascot-base'
   | 'mascot-portrait'

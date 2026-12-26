@@ -8,6 +8,9 @@ import { choice } from './choice';
 import { listenAndSelect } from './listen-and-select';
 import { matchPairs } from './match-pairs';
 import { memory } from './memory';
+import { sceneChoice } from './scene-choice';
+import { dialogue } from './dialogue';
+import { placeIt } from './place-it';
 import type { Fail, LessonRefs } from './shared';
 
 /* The registry of exercise mechanics. A mechanic is described once per layer: here (data
@@ -24,6 +27,9 @@ export const courseExerciseSchema = z.discriminatedUnion('type', [
   memory.exercise,
   catchWord.exercise,
   fillGap.exercise,
+  sceneChoice.exercise,
+  dialogue.exercise,
+  placeIt.exercise,
 ]);
 export const draftExerciseSchema = z.discriminatedUnion('type', [
   listenAndSelect.draft,
@@ -34,6 +40,9 @@ export const draftExerciseSchema = z.discriminatedUnion('type', [
   memory.draft,
   catchWord.draft,
   fillGap.draft,
+  sceneChoice.draft,
+  dialogue.draft,
+  placeIt.draft,
 ]);
 /* Answers carry no tag: the exercise they answer tells the mechanic, and mechanics may share a
    shape (`choice` reuses `{choiceId}`), so saved sessions stay valid. */
@@ -67,6 +76,9 @@ const MECHANICS: { [K in ExerciseType]: Module<K> } = {
   memory,
   'catch-word': catchWord,
   'fill-gap': fillGap,
+  'scene-choice': sceneChoice,
+  dialogue,
+  'place-it': placeIt,
 };
 export const MECHANIC_TYPES = Object.keys(MECHANICS) as ExerciseType[];
 export const exerciseTypeSchema = z.enum(MECHANIC_TYPES as [ExerciseType, ...ExerciseType[]]);
@@ -113,6 +125,7 @@ export function catalogForMechanics(catalog: Catalog, supported: readonly string
 }
 
 export * from './choice';
+export { zoneBoxSchema, type ZoneBox } from './place-it';
 export { sentenceKey, tilesForm } from './build-sentence';
 export { memoryCard, memoryCards } from './memory';
 export { CATCH_MISSES, catchProgress } from './catch-word';

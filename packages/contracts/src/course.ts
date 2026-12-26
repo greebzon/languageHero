@@ -15,6 +15,18 @@ export type Locale = z.infer<typeof localeSchema>;
 export const BASE_LOCALE: Locale = 'ru';
 export const OVERLAY_LOCALES = LOCALES.filter((l) => l !== BASE_LOCALE) as Exclude<Locale, 'ru'>[];
 export const overlayLocaleSchema = z.enum(['en', 'he']);
+/* Difficulty tiers («уровни сложности»): the home screen groups sets by them. A set without a
+   tier is a beginner one (releases made before tiers existed). `level` is taken by XP levels. */
+export const TIERS = ['beginner', 'advanced', 'master', 'pro'] as const;
+export const tierSchema = z.enum(TIERS);
+export type Tier = z.infer<typeof tierSchema>;
+/** Stars that open each tier above the first, per learning language (absent: the defaults). */
+export const tierStarsSchema = z.object({
+  advanced: z.number().int().nonnegative().optional(),
+  master: z.number().int().nonnegative().optional(),
+  pro: z.number().int().nonnegative().optional(),
+});
+export type TierStars = z.infer<typeof tierStarsSchema>;
 export const mediaSchema = z
   .object({
     id,
@@ -153,6 +165,8 @@ export const catalogSchema = z
         direction: z.enum(['ltr', 'rtl']),
         /* The language's name in other interface locales («Немецкий» → German, גרמנית). */
         titles: z.partialRecord(localeSchema, z.string().min(1).max(100)).optional(),
+        /* Stars that open the tiers of this language; a missing tier uses `DEFAULT_TIER_STARS`. */
+        tierStars: tierStarsSchema.optional(),
       }),
     ),
     previews: z
@@ -167,6 +181,8 @@ export const catalogSchema = z
             'Cover must be a full image',
           ),
           texts: z.partialRecord(overlayLocaleSchema, cardTextsSchema).optional(),
+          /* The tier the coming set will belong to; absent = beginner. */
+          tier: tierSchema.optional(),
         }),
       )
       .optional(),
@@ -187,6 +203,8 @@ export const catalogSchema = z
            threshold set, or a release made before thresholds existed): the set opens when the
            previous one is complete. */
         unlockStars: z.number().int().nonnegative().optional(),
+        /* Difficulty tier; absent = beginner. The set opens only once its tier is open. */
+        tier: tierSchema.optional(),
         lessons: z
           .array(
             z.object({
@@ -299,6 +317,45 @@ export const bossSchema = z.object({
     .max(30),
 });
 export type Boss = z.infer<typeof bossSchema>;
+/* «Закрепление»: after every three sets of a tier (and at the tier's end) a lesson where words of
+   different sets meet in mechanics the child saw them in least. The device chooses the words and
+   the task of each (by its word memory); the session carries that choice, so the server builds
+   the same lesson and only checks that it is allowed. Sentences come from the sets' sentence
+   lessons («Собери фразу» and «Вставь слово» from the same phrases). */
+export const CHECKPOINT_LESSON_ID = 'checkpoint';
+export const CHECKPOINT_KINDS = [
+  'listen',
+  'find-picture',
+  'name-picture',
+  'pairs',
+  'memory',
+  'is-it',
+  'spell',
+  'catch',
+  'first-sound',
+  'odd-one-out',
+] as const;
+export type CheckpointKind = (typeof CHECKPOINT_KINDS)[number];
+const checkpointRef = z.object({
+  courseId: id,
+  lessonId: id,
+  version: z.number().int().positive(),
+});
+export const checkpointSchema = z.object({
+  /** `checkpoint-<last set>` for three sets, `checkpoint-<language>-<tier>` for a whole tier. */
+  id: z.string().regex(/^checkpoint-[a-z0-9-]{1,100}$/),
+  seed: z.string().min(1).max(100),
+  words: z
+    .array(checkpointRef.extend({ wordId: id }))
+    .min(4)
+    .max(12),
+  tasks: z
+    .array(z.object({ kind: z.enum(CHECKPOINT_KINDS), wordId: id }))
+    .min(6)
+    .max(12),
+  sentences: z.array(checkpointRef).max(4),
+});
+export type Checkpoint = z.infer<typeof checkpointSchema>;
 export type ReviewWord = z.infer<typeof reviewWordSchema>;
 export type Review = z.infer<typeof reviewSchema>;
 export const learningStateSchema = z.object({
@@ -324,6 +381,8 @@ export const learningStateSchema = z.object({
       review: reviewSchema.optional(),
       /** Present for a set's challenge; `lost` once its hearts ran out. */
       boss: bossSchema.optional(),
+      /** Present for «Закрепление»: no progress entry, no XP or coins, stars still count. */
+      checkpoint: checkpointSchema.optional(),
       lost: z.boolean().optional(),
       events: z
         .array(

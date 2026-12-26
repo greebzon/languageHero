@@ -88,9 +88,21 @@ export function demoRewards(state: DemoState) {
   // A single completion flag is the source of truth; repeat play cannot mint coins.
   return { xp: state.completed ? 100 : 0, coins: state.completed ? 30 : 0, stars: state.bestStars };
 }
-export { courseCards, reconcileCourseAccess, resumableSession } from './catalog';
+export {
+  courseCards,
+  DEFAULT_TIER_STARS,
+  reconcileCourseAccess,
+  resumableSession,
+  tierCards,
+  tierOf,
+  tierThreshold,
+  type CourseCard,
+  type TierCard,
+} from './catalog';
 export * from './stats';
 export * from './age';
 export * from './review';
+export * from './memory';
+export * from './checkpoint';
 export * from './boss';
 export { adaptExercise, solveExercise, LIMITS, type Limits } from './mechanics';

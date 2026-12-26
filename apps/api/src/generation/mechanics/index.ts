@@ -7,6 +7,9 @@ import { choice } from './choice.js';
 import { listenAndSelect } from './listen-and-select.js';
 import { matchPairs } from './match-pairs.js';
 import { memory } from './memory.js';
+import { sceneChoice } from './scene-choice.js';
+import { dialogue } from './dialogue.js';
+import { placeIt } from './place-it.js';
 import type { GenerationMechanic, RetranslateContext, TranslationItem } from './types.js';
 
 /* Generation side of each mechanic (contracts/src/mechanics holds the data side). */
@@ -19,6 +22,9 @@ export const GENERATION_MECHANICS: { [K in ExerciseType]: GenerationMechanic<K> 
   memory,
   'catch-word': catchWord,
   'fill-gap': fillGap,
+  'scene-choice': sceneChoice,
+  dialogue,
+  'place-it': placeIt,
 };
 /** The requested mechanics a word lesson may use. */
 export const wordLessonMix = <T extends ExerciseType>(mix: readonly T[]) =>

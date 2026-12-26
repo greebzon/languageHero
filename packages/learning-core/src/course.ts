@@ -8,6 +8,7 @@ import {
   type LearningState,
   type Review,
   type Boss,
+  type Checkpoint,
   BOSS_HEARTS,
 } from '@lingvohero/contracts';
 import { adaptExercise, assessExercise, type Assessment } from './mechanics';
@@ -56,6 +57,8 @@ export type LearningAction =
       review?: Review;
       /** A set's challenge (`composeBoss`): what it was assembled from. */
       boss?: Boss;
+      /** «Закрепление» (`composeCheckpoint`): its words, tasks and sentence lessons. */
+      checkpoint?: Checkpoint;
     }
   | { type: 'draft'; answer: Answer | null }
   | { type: 'answer' }
@@ -80,6 +83,7 @@ export function learn(state: LearningState, action: LearningAction): LearningSta
           : {}),
         ...(action.review ? { review: action.review } : {}),
         ...(action.boss ? { boss: action.boss } : {}),
+        ...(action.checkpoint ? { checkpoint: action.checkpoint } : {}),
         events: [],
         lesson: action.lesson,
         queue: playableIndices(action.lesson, action.difficulty),
@@ -146,9 +150,10 @@ export function learn(state: LearningState, action: LearningAction): LearningSta
   return {
     ...state,
     recent: [...(state.recent ?? []), starsFor(session.mistakes)].slice(-RECENT_RUNS),
-    // A review or a challenge is not a lesson of the map: no progress entry (no XP or coins).
+    // A review, a challenge or a «Закрепление» is not a lesson of the map: no progress entry
+    // (no XP or coins).
     progress:
-      session.review || session.boss
+      session.review || session.boss || session.checkpoint
         ? state.progress
         : {
             ...state.progress,
@@ -192,7 +197,7 @@ export function restoreLearningState(value: unknown): LearningState | null {
         !s.lost &&
         (!s.correct ||
           s.exerciseIndex !== s.queue.length - 1 ||
-          (!s.review && !s.boss && !state.progress[s.lesson.id]))) ||
+          (!s.review && !s.boss && !s.checkpoint && !state.progress[s.lesson.id]))) ||
       (s.correct && (!s.draft || assess(currentExercise(s), s.draft, s.lesson) !== 'correct'))
     )
       return null;

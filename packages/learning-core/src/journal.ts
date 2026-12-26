@@ -72,6 +72,7 @@ export function emptyJournal(): Journal {
     claimedQuests: {},
     trophies: {},
     bosses: {},
+    checkpoints: {},
     bonusCoins: 0,
     spentCoins: 0,
     stars: 0,
@@ -87,6 +88,7 @@ export function restoreJournal(value: unknown): Journal {
     claimedQuests: j.claimedQuests ?? {},
     trophies: j.trophies ?? {},
     bosses: j.bosses ?? {},
+    checkpoints: j.checkpoints ?? {},
     bonusCoins: typeof j.bonusCoins === 'number' ? j.bonusCoins : 0,
     spentCoins: typeof j.spentCoins === 'number' ? j.spentCoins : 0,
     stars: typeof j.stars === 'number' ? j.stars : 0,
@@ -203,7 +205,7 @@ export function wallClock(utc: Date, tzOffset: number): Date {
   return new Date(shifted.getTime() + shifted.getTimezoneOffset() * 60000);
 }
 export type LedgerEntry = {
-  kind: 'quest' | 'trophy' | 'purchase' | 'chest' | 'freeze' | 'boss';
+  kind: 'quest' | 'trophy' | 'purchase' | 'chest' | 'freeze' | 'boss' | 'checkpoint';
   ref: string;
   day: string;
   coins: number;
@@ -228,6 +230,7 @@ export function buildJournal(completions: Completion[], ledger: LedgerEntry[]): 
   const claimedQuests: Record<string, string[]> = {};
   const trophies: Record<string, string> = {};
   const bosses: Record<string, string> = {};
+  const checkpoints: Record<string, string> = {};
   const items: string[] = [];
   let bonusCoins = 0;
   let spentCoins = 0;
@@ -240,9 +243,11 @@ export function buildJournal(completions: Completion[], ledger: LedgerEntry[]): 
     } else if (entry.kind === 'trophy') {
       trophies[entry.ref] = entry.day;
       bonusCoins += entry.coins;
-    } else if (entry.kind === 'boss') {
-      // A set's challenge won: its crown, and the chest's item (or coins when nothing is left).
-      bosses[entry.ref] = entry.day;
+    } else if (entry.kind === 'boss' || entry.kind === 'checkpoint') {
+      // A set's challenge won (its crown) or a «Закрепление» passed (its mark), and the chest's
+      // item (or coins when nothing is left).
+      if (entry.kind === 'boss') bosses[entry.ref] = entry.day;
+      else checkpoints[entry.ref] = entry.day;
       bonusCoins += entry.coins;
       if (entry.itemId) items.push(entry.itemId);
     } else if (entry.kind === 'freeze') {
@@ -261,6 +266,7 @@ export function buildJournal(completions: Completion[], ledger: LedgerEntry[]): 
     claimedQuests,
     trophies,
     bosses,
+    checkpoints,
     bonusCoins,
     spentCoins,
     stars: journal.stars,

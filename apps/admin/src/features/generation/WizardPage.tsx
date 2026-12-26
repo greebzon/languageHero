@@ -4,6 +4,7 @@ import { useMutation, useQuery } from '@tanstack/react-query';
 import { ApiError, api, describeError } from '../../app/api';
 import type { GenerationEstimate, GenerationSettings, GenerationView } from '../../app/types';
 import { Crumbs, Field, GeneralErrors, Notice } from '../../components/ui';
+import { DEFAULT_MIX } from '@lingvohero/contracts';
 import { MECHANIC_LIST } from '../../mechanics';
 import { useCourse } from '../courses/CoursePage';
 
@@ -39,7 +40,7 @@ export function WizardPage() {
     lessonSize: 6,
     wordCount: '' as string | number,
     targetWords: '',
-    mix: MECHANIC_LIST.map((m) => m.type) as string[],
+    mix: [...DEFAULT_MIX.beginner] as string[],
     style: '',
   });
   const [advanced, setAdvanced] = useState(false);
@@ -47,6 +48,11 @@ export function WizardPage() {
     if (course.data?.course.topic && !form.topic)
       setForm((f) => ({ ...f, topic: course.data!.course.topic! }));
   }, [course.data, form.topic]);
+  // The set's tier decides which mechanics are ticked at first.
+  const tier = course.data?.course.tier;
+  useEffect(() => {
+    if (tier) setForm((f) => ({ ...f, mix: [...DEFAULT_MIX[tier]] }));
+  }, [tier]);
   useEffect(() => {
     if (settings.data) setForm((f) => ({ ...f, lessonSize: settings.data.limits.lessonSize }));
   }, [settings.data]);

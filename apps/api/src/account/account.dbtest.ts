@@ -3,17 +3,21 @@ import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
 import { eq } from 'drizzle-orm';
 import {
+  mapExerciseWords,
   releaseSchema,
   type Answer,
   type CourseLesson,
   type Difficulty,
   type Review,
   type Boss,
+  type Checkpoint,
 } from '@lingvohero/contracts';
 import {
   coinBalance,
   composeBoss,
+  composeCheckpoint,
   composeReview,
+  planCheckpoint,
   currentExercise,
   dayKey,
   learn,
@@ -21,6 +25,7 @@ import {
   priceFor,
   solveExercise,
   shopItem,
+  addDays,
   wallClock,
 } from '@lingvohero/learning-core';
 import seedData from '../../../../content/seed.json' with { type: 'json' };
@@ -32,6 +37,7 @@ import {
   learnerLedger,
   learnerMascots,
   learnerSessions,
+  learnerWords,
 } from '../db/schema.js';
 import { publishRelease } from '../content.js';
 const seed = releaseSchema.parse(seedData);
@@ -84,6 +90,7 @@ function attempt(
   difficulty?: Pick<Difficulty, 'ageBand'>,
   review?: Review,
   boss?: Boss,
+  checkpoint?: Checkpoint,
 ) {
   const id = randomUUID();
   let state = learn(newLearningState(), {
@@ -93,6 +100,7 @@ function attempt(
     difficulty,
     review,
     boss,
+    checkpoint,
   });
   while (!state.session!.finished) {
     const ex = currentExercise(state.session!);
@@ -108,6 +116,7 @@ function attempt(
     ...(state.session!.difficulty ? { difficulty: state.session!.difficulty } : {}),
     ...(review ? { review } : {}),
     ...(boss ? { boss } : {}),
+    ...(checkpoint ? { checkpoint } : {}),
     events: state.session!.events!,
   };
 }
@@ -860,6 +869,216 @@ test('stars: every completion counts, repeats too, and the total opens a set by 
   assert.ok(again.json().learning.unlockedCourseIds.includes('en-bonus'));
   // The repeat paid no second reward: XP counts each lesson once.
   assert.equal(again.json().profile.xp, 200);
+});
+
+test('tiers: a set of a closed tier is locked until the star total opens the tier', async (t) => {
+  const ctx = await createTestContext(t);
+  if (!ctx) return;
+  // An «advanced» set that opens with its tier (no own threshold); the tier needs 4 stars.
+  const release = structuredClone(seed);
+  release.catalog.revision += 300;
+  release.catalog.languages.find((l) => l.code === 'en')!.tierStars = { advanced: 4 };
+  const forest = release.catalog.courses[0]!;
+  const phrases = { ...structuredClone(release.lessons[0]!), id: 'phrases-01', version: 1 };
+  release.lessons.push(phrases);
+  release.catalog.courses.push({
+    ...structuredClone(forest),
+    id: 'en-phrases',
+    tier: 'advanced',
+    lessons: [{ ...structuredClone(forest.lessons[0]!), id: 'phrases-01', version: 1 }],
+  });
+  await publishRelease(releaseSchema.parse(release), ctx.contentRoot);
+  const user = await login(ctx, 'tiers@example.test');
+  const body = { deviceId: randomUUID(), session: null, soundEnabled: true };
+  const first = release.lessons[0]!;
+  // Three stars: the beginner lesson counts, the advanced one is refused.
+  const once = await call(
+    ctx,
+    '/sync',
+    { ...body, sequence: 1, attempts: [attempt(first), attempt(phrases)] },
+    user.token,
+  );
+  assert.equal(once.statusCode, 200, once.body);
+  assert.equal(once.json().journal.stars, 3);
+  assert.equal(once.json().rejected.length, 1);
+  assert.equal(once.json().rejected[0].code, 'lesson_locked');
+  // A repeat brings six stars: the tier and its first set open.
+  const again = await call(
+    ctx,
+    '/sync',
+    { ...body, sequence: 2, attempts: [attempt(first), attempt(phrases)] },
+    user.token,
+  );
+  assert.equal(again.statusCode, 200, again.body);
+  assert.deepEqual(again.json().rejected, []);
+  assert.ok(again.json().learning.unlockedCourseIds.includes('en-phrases'));
+  assert.ok(again.json().learning.progress['phrases-01']);
+});
+
+/** A run of the seed's first lesson with one wrong answer the first time `wrong` is asked. */
+function attemptWithMistake(lesson: CourseLesson, wrong: string) {
+  const id = randomUUID();
+  let state = learn(newLearningState(), { type: 'start', lesson, attemptId: id });
+  let missed = false;
+  while (!state.session!.finished) {
+    const ex = currentExercise(state.session!);
+    if (!missed && ex.type === 'listen-and-select' && ex.wordId === wrong) {
+      missed = true;
+      const choiceId = ex.choices.find((c) => c !== wrong)!;
+      state = learn(state, { type: 'draft', answer: { choiceId } });
+      state = learn(state, { type: 'answer' });
+    }
+    state = learn(state, { type: 'draft', answer: solveExercise(ex, lesson) });
+    state = learn(state, { type: 'answer' });
+    state = learn(state, { type: 'next' });
+  }
+  return { id, lessonId: lesson.id, version: lesson.version, events: state.session!.events! };
+}
+
+test('word memory: verified runs move the words, a resent run changes nothing, old progress seeds it', async (t) => {
+  const ctx = await createTestContext(t);
+  if (!ctx) return;
+  const user = await login(ctx, 'memory@example.test');
+  const lesson = seed.lessons[0]!;
+  const today = dayKey(wallClock(new Date(), 0));
+  const run = attemptWithMistake(lesson, 'bear');
+  const body = { deviceId: randomUUID(), session: null, soundEnabled: true, tzOffset: 0 };
+  const synced = await call(ctx, '/sync', { ...body, sequence: 1, attempts: [run] }, user.token);
+  assert.equal(synced.statusCode, 200, synced.body);
+  const memory = synced.json().memory;
+  assert.deepEqual(
+    [memory['en/bear'].box, memory['en/bear'].misses, memory['en/bear'].due],
+    [0, 1, today],
+  );
+  assert.deepEqual([memory['en/fox'].box, memory['en/fox'].due], [1, addDays(today, 1)]);
+  assert.equal(memory['en/fox'].lessonId, lesson.id);
+  assert.equal(
+    (await ctx.db.select().from(learnerWords).where(eq(learnerWords.userId, user.profile.id)))
+      .length,
+    lesson.words.length,
+  );
+  // The same attempt again (a retry after a lost response) is not a second run.
+  const resent = await call(ctx, '/sync', { ...body, sequence: 2, attempts: [run] }, user.token);
+  assert.deepEqual(resent.json().memory, memory);
+  // Every profile read carries it.
+  assert.deepEqual((await call(ctx, '/me', undefined, user.token, 'GET')).json().memory, memory);
+
+  // An account that finished lessons before word memory existed gets it from its progress.
+  const old = await login(ctx, 'old-memory@example.test');
+  const [row] = await ctx.db
+    .select()
+    .from(learnerAccounts)
+    .where(eq(learnerAccounts.id, old.profile.id));
+  await ctx.db
+    .update(learnerAccounts)
+    .set({
+      learning: {
+        ...row!.learning,
+        progress: { [lesson.id]: { bestStars: 3, completedVersion: lesson.version } },
+      },
+    })
+    .where(eq(learnerAccounts.id, old.profile.id));
+  const seeded = (await call(ctx, '/me', undefined, old.token, 'GET')).json().memory;
+  assert.deepEqual(Object.keys(seeded).sort(), lesson.words.map((w) => `en/${w.id}`).sort());
+  assert.equal(seeded['en/owl'].box, 2);
+});
+
+/** A copy of a lesson as another set's lesson with its own words (`fox` → `fox-2`). */
+function renamedLesson(lesson: CourseLesson, id: string): CourseLesson {
+  const rename = (w: string) => `${w}-2`;
+  return {
+    ...structuredClone(lesson),
+    id,
+    version: 1,
+    texts: undefined,
+    words: lesson.words.map((w) => ({ ...w, id: rename(w.id) })),
+    exercises: lesson.exercises.map((e) => mapExerciseWords(e, rename)),
+  };
+}
+
+test('«Закрепление»: only of complete sets, rebuilt from its plan, a chest once, words remembered', async (t) => {
+  const ctx = await createTestContext(t);
+  if (!ctx) return;
+  // Two sets of «Новичок»: the forest and a second one with words of its own.
+  const release = structuredClone(seed);
+  release.catalog.revision += 400;
+  const forest = release.catalog.courses[0]!;
+  const second = renamedLesson(release.lessons[0]!, 'second-01');
+  release.lessons.push(second);
+  const { titles: _titles, ...ref } = structuredClone(forest.lessons[0]!);
+  release.catalog.courses.push({
+    ...structuredClone(forest),
+    id: 'en-second',
+    texts: undefined,
+    locales: ['ru'],
+    lessons: [{ ...ref, id: second.id, version: 1 }],
+  });
+  await publishRelease(releaseSchema.parse(release), ctx.contentRoot);
+  const user = await login(ctx, 'checkpoint@example.test');
+  const body = { deviceId: randomUUID(), session: null, soundEnabled: true, tzOffset: 0 };
+  const groups = [
+    { courseId: forest.id, lesson: release.lessons[0]! },
+    { courseId: 'en-second', lesson: second },
+  ];
+  const plan = planCheckpoint(
+    groups.flatMap(({ courseId, lesson }) =>
+      lesson.words.map((w) => ({
+        courseId,
+        lessonId: lesson.id,
+        version: lesson.version,
+        wordId: w.id,
+        phrase: false,
+      })),
+    ),
+    dayKey(new Date()),
+    'cp-seed',
+  )!;
+  const checkpoint = { id: 'checkpoint-en-beginner', seed: 'cp-seed', ...plan, sentences: [] };
+  const lessonOf = (id: string) => groups.find((g) => g.lesson.id === id)!.lesson;
+  const lesson = composeCheckpoint(
+    plan.words.map((w) => ({
+      lesson: lessonOf(w.lessonId),
+      courseId: w.courseId,
+      wordId: w.wordId,
+    })),
+    plan.tasks,
+    [],
+    'cp-seed',
+  );
+  const run = () => ({
+    ...attempt(lesson, undefined, undefined, undefined, checkpoint),
+    lessonId: 'checkpoint',
+    version: 1,
+  });
+  // The sets are not finished yet.
+  const early = await call(ctx, '/sync', { ...body, sequence: 1, attempts: [run()] }, user.token);
+  assert.equal(early.json().rejected[0]?.code, 'checkpoint_invalid');
+  // Every lesson of both sets, then the «Закрепление».
+  const lessons = [
+    ...release.lessons.filter((l) => forest.lessons.some((r) => r.id === l.id)),
+    second,
+  ];
+  const done = await call(
+    ctx,
+    '/sync',
+    { ...body, sequence: 2, attempts: [...lessons.map((l) => attempt(l)), run()] },
+    user.token,
+  );
+  assert.equal(done.statusCode, 200, done.body);
+  assert.deepEqual(done.json().rejected, []);
+  assert.ok(done.json().journal.checkpoints['checkpoint-en-beginner']);
+  // Its words moved in the memory, from the lessons they come from.
+  assert.equal(done.json().memory['en/fox-2'].lessonId, second.id);
+  // A second pass: stars again, no second chest; and no progress entry of its own.
+  const again = await call(ctx, '/sync', { ...body, sequence: 3, attempts: [run()] }, user.token);
+  assert.deepEqual(again.json().rejected, []);
+  assert.equal(again.json().journal.stars, done.json().journal.stars + 3);
+  const chests = await ctx.db
+    .select()
+    .from(learnerLedger)
+    .where(eq(learnerLedger.userId, user.profile.id));
+  assert.equal(chests.filter((c) => c.kind === 'checkpoint').length, 1);
+  assert.equal(again.json().learning.progress.checkpoint, undefined);
 });
 
 test('age: the birth year the age question sends comes back with every profile', async (t) => {

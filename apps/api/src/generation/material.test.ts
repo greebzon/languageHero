@@ -16,6 +16,7 @@ import {
   lessonDtoSchema,
   planDtoSchema,
   toJsonSchema,
+  type LessonMedia,
 } from './dto.js';
 import { fakePng, fakeWav } from './fake-media.js';
 import { FakeProvider } from './fake-provider.js';
@@ -119,13 +120,17 @@ test('fake provider material maps into valid lessons that pass review', async ()
       payload,
     });
     assert.ok(result.ok);
+    // Recordings and scenes the exercises ask for go into the plan, as in the text stage.
+    const media: LessonMedia = { speech: [], scenes: [] };
     const exercises = buildExercises(
       lessonDtoSchema.parse(result.data),
       lesson,
       words,
       keyMap,
       wordLessonMix(input.mix),
+      media,
     );
+    Object.assign(lesson, { sentences: media.speech, scenes: media.scenes });
     lesson.document = buildDocument(lesson, words, exercises);
   }
   const output: GenerationOutput = { words, lessons, distribution };

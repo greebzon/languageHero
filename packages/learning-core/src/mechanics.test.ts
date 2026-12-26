@@ -510,3 +510,129 @@ test('fill the gap: one right word in a sentence, options of lesson words', () =
   );
   assert.equal(parses([{ ...gap, audioId: 'fox-image' } as CourseExercise]), false);
 });
+
+test('«Какая картинка?»: one scene fits the heard phrase; fewer scenes for the younger group', () => {
+  const scene: CourseExercise = {
+    id: 'scene',
+    type: 'scene-choice',
+    prompt: 'Какая картинка?',
+    hint: 'Послушай всю фразу',
+    phrase: 'a small fox',
+    audioId: 'fox-audio',
+    options: ['fox', 'bear', 'rabbit', 'owl'].map((w) => ({ id: w, imageId: `${w}-image` })),
+    answerId: 'fox',
+    wordIds: ['fox'],
+  };
+  const pkg = courseLessonSchema.parse(lesson([scene]));
+  const ex = pkg.exercises[0]!;
+  assert.equal(assess(ex, { choiceId: 'fox' }, pkg), 'correct');
+  assert.equal(assess(ex, { choiceId: 'owl' }, pkg), 'wrong');
+  assert.equal(assess(ex, { choiceId: 'cat' }, pkg), 'invalid');
+  assert.equal(assess(ex, solveExercise(ex, pkg), pkg), 'correct');
+  assert.deepEqual(exerciseWords(ex), ['fox']);
+  assert.deepEqual(exerciseWords(mapExerciseWords(ex, (w) => `${w}-2`)), ['fox-2']);
+  const eased = currentExercise(
+    learn(newLearningState(), { type: 'start', lesson: pkg, difficulty: { ageBand: '6-7' } })
+      .session!,
+  );
+  assert.ok(eased.type === 'scene-choice' && eased.options.length === 3);
+  assert.ok(eased.type === 'scene-choice' && eased.options.some((o) => o.id === 'fox'));
+  // Broken data: a recording used as a picture, two scenes with one picture, no right scene.
+  assert.equal(
+    parses([{ ...scene, options: [{ id: 'a', imageId: 'fox-audio' }, scene.options[1]!] }]),
+    false,
+  );
+  assert.equal(
+    parses([{ ...scene, options: [scene.options[0]!, { id: 'b', imageId: 'fox-image' }] }]),
+    false,
+  );
+  assert.equal(parses([{ ...scene, answerId: 'cat' } as CourseExercise]), false);
+  assert.equal(parses([{ ...scene, audioId: 'fox-image' } as CourseExercise]), false);
+});
+
+test('«Ответь Тиму»: the reply that answers the question; two replies for the younger group', () => {
+  const talk: CourseExercise = {
+    id: 'talk',
+    type: 'dialogue',
+    prompt: 'Ответь Тиму',
+    hint: 'Тим спрашивает про зверька',
+    question: 'Is it a fox?',
+    audioId: 'fox-audio',
+    replies: [
+      { id: 'yes', text: 'Yes, it is a fox', audioId: 'fox-audio' },
+      { id: 'red', text: 'I like red', audioId: 'bear-audio' },
+      { id: 'day', text: 'It is Monday', audioId: 'owl-audio' },
+    ],
+    answerId: 'yes',
+    wordIds: ['fox'],
+  };
+  const pkg = courseLessonSchema.parse(lesson([talk]));
+  const ex = pkg.exercises[0]!;
+  assert.equal(assess(ex, { choiceId: 'yes' }, pkg), 'correct');
+  assert.equal(assess(ex, { choiceId: 'red' }, pkg), 'wrong');
+  assert.equal(assess(ex, { choiceId: 'no' }, pkg), 'invalid');
+  assert.equal(assess(ex, solveExercise(ex, pkg), pkg), 'correct');
+  const eased = currentExercise(
+    learn(newLearningState(), { type: 'start', lesson: pkg, difficulty: { ageBand: '6-7' } })
+      .session!,
+  );
+  assert.ok(eased.type === 'dialogue' && eased.replies.length === 2);
+  assert.ok(eased.type === 'dialogue' && eased.replies.some((r) => r.id === 'yes'));
+  // Broken data: two replies that read the same, a reply without a recording.
+  assert.equal(
+    parses([
+      {
+        ...talk,
+        replies: [...talk.replies, { id: 'yes2', text: 'yes, it is a FOX', audioId: 'fox-audio' }],
+      },
+    ]),
+    false,
+  );
+  assert.equal(
+    parses([
+      { ...talk, replies: [{ ...talk.replies[0]!, audioId: 'fox-image' }, talk.replies[1]!] },
+    ]),
+    false,
+  );
+});
+
+test('«Положи на место»: the zone the instruction names; two places for the younger group', () => {
+  const place: CourseExercise = {
+    id: 'place',
+    type: 'place-it',
+    prompt: 'Положи на место',
+    hint: 'Куда просит Тим?',
+    instruction: 'Put the fox under the tree',
+    audioId: 'fox-audio',
+    sceneImageId: 'owl-image',
+    itemImageId: 'fox-image',
+    zones: [
+      { id: 'z1', box: { x: 0.1, y: 0.5, w: 0.3, h: 0.3 } },
+      { id: 'z2', box: { x: 0.5, y: 0.5, w: 0.3, h: 0.3 } },
+      { id: 'z3', box: { x: 0.3, y: 0.1, w: 0.3, h: 0.2 } },
+    ],
+    answerId: 'z1',
+    wordIds: ['fox'],
+  };
+  const pkg = courseLessonSchema.parse(lesson([place]));
+  const ex = pkg.exercises[0]!;
+  assert.equal(assess(ex, { choiceId: 'z1' }, pkg), 'correct');
+  assert.equal(assess(ex, { choiceId: 'z2' }, pkg), 'wrong');
+  assert.equal(assess(ex, { choiceId: 'z9' }, pkg), 'invalid');
+  assert.equal(assess(ex, solveExercise(ex, pkg), pkg), 'correct');
+  const eased = currentExercise(
+    learn(newLearningState(), { type: 'start', lesson: pkg, difficulty: { ageBand: '6-7' } })
+      .session!,
+  );
+  assert.ok(eased.type === 'place-it' && eased.zones.length === 2);
+  assert.ok(eased.type === 'place-it' && eased.zones.some((z) => z.id === 'z1'));
+  // Broken data: a zone outside the scene, a recording as the item, no right zone.
+  assert.equal(
+    parses([
+      { ...place, zones: [...place.zones, { id: 'z4', box: { x: 0.8, y: 0.8, w: 0.3, h: 0.3 } }] },
+    ]),
+    false,
+  );
+  assert.equal(parses([{ ...place, itemImageId: 'fox-audio' }]), false);
+  assert.equal(parses([{ ...place, answerId: 'z9' }]), false);
+});

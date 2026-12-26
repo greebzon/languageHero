@@ -12,7 +12,16 @@ import { colors, fonts } from '../src/theme';
 
 export default function ResultScreen() {
   const { account } = useAccount();
-  const { state, dispatch, storageError, coins, startReview, startBoss, freshCrown } = useDemo();
+  const {
+    state,
+    dispatch,
+    storageError,
+    coins,
+    startReview,
+    startBoss,
+    startCheckpoint,
+    freshCrown,
+  } = useDemo();
   const { t } = useT();
   const lesson = useLocalizedLesson(state.session?.lesson);
   // «Repeat» of a review or a challenge starts a new run while this screen is still up.
@@ -24,6 +33,7 @@ export default function ResultScreen() {
   const original = state.session.lesson;
   const review = !!state.session.review;
   const boss = state.session.boss;
+  const checkpoint = state.session.checkpoint;
   const lost = !!state.session.lost;
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: colors.background }}>
@@ -73,6 +83,12 @@ export default function ResultScreen() {
               <Label style={s.chestText}>{t('result.bossChest')}</Label>
             </View>
           )}
+          {checkpoint && freshCrown === checkpoint.id && (
+            <View style={s.chest} testID="checkpoint-chest">
+              <Label style={s.chestIcon}>🎁</Label>
+              <Label style={s.chestText}>{t('result.checkpointChest')}</Label>
+            </View>
+          )}
           <View style={s.stats}>
             <Stat icon="flash" value={String(rewards.xp)} label={t('result.xp')} />
             <Stat icon="book" value={String(lesson.words.length)} label={t('result.words')} />
@@ -96,12 +112,21 @@ export default function ResultScreen() {
           />
           <ToyButton
             testID="repeat"
-            title={lost ? t('result.bossRetry') : boss ? t('result.bossAgain') : t('result.repeat')}
+            title={
+              lost
+                ? t('result.bossRetry')
+                : boss
+                  ? t('result.bossAgain')
+                  : checkpoint
+                    ? t('result.checkpointAgain')
+                    : t('result.repeat')
+            }
             tone={lost ? 'green' : 'light'}
             onPress={() => {
               // A review or a challenge is assembled anew; a lesson replays its own package.
               // The new run sends this screen on to the lesson (see the redirect above).
               if (boss) void startBoss(boss.courseId);
+              else if (checkpoint) void startCheckpoint(checkpoint.id);
               else if (review) void startReview();
               else {
                 dispatch({ type: 'start', lesson: original });

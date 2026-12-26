@@ -5,10 +5,12 @@ import {
   learningStateSchema,
   reviewSchema,
   bossSchema,
+  checkpointSchema,
   localeSchema,
   type Locale,
 } from './course';
 import type { Outfit } from './shop';
+import type { WordMemory } from './memory';
 
 export const emailSchema = z.string().trim().toLowerCase().email().max(254);
 /* A mascot id from the shop catalog (the app bundles fox/bear/rabbit/owl as fallback). */
@@ -53,6 +55,8 @@ export const attemptSchema = z.object({
   review: reviewSchema.optional(),
   /** A set's challenge: the set, its lessons and the seed (`lessonId` is `boss`). */
   boss: bossSchema.optional(),
+  /** «Закрепление»: its words, tasks and sentence lessons (`lessonId` is `checkpoint`). */
+  checkpoint: checkpointSchema.optional(),
   events: z
     .array(
       z.discriminatedUnion('type', [
@@ -94,6 +98,8 @@ export const journalSchema = z.object({
   trophies: z.record(z.string(), z.string()),
   /** Sets whose challenge was won (set id → day): their crown. */
   bosses: z.record(z.string(), z.string()).default({}),
+  /** «Закрепления» passed (checkpoint id → day of the first pass). */
+  checkpoints: z.record(z.string(), z.string()).default({}),
   bonusCoins: z.number().int().nonnegative(),
   spentCoins: z.number().int().nonnegative(),
   /** Stars of every verified completion, repeats included: what opens sets. */
@@ -134,4 +140,6 @@ export type AccountSnapshot = {
   profile: AccountProfile;
   learning: z.infer<typeof learningStateSchema>;
   journal: Journal;
+  /** What the child remembers of each word; absent in snapshots saved by older apps. */
+  memory?: WordMemory;
 };

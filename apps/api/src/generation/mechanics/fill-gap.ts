@@ -15,7 +15,7 @@ export const fillGap: GenerationMechanic<'fill-gap'> = {
   effort: 2,
   label: 'fill-gap (a short sentence with one missing word; pick the word that fits)',
   rules:
-    'wordKey = the word that fills the gap; sentence = a short, very simple sentence (3–6 words) in the language being learned with ___ where that word goes (like "I see a ___"); choiceKeys = 1–3 other keys as wrong options; pairKeys = []; distractorLetters = ""; variant = "".',
+    'wordKey = the word that fills the gap; sentence = a short, very simple sentence (3–6 words) in the language being learned with ___ where that word goes (like "I see a ___"); the child also hears the whole sentence; choiceKeys = 1–3 other keys as wrong options; pairKeys = []; distractorLetters = ""; variant = "".',
   build(item, ctx) {
     const wordId = ctx.key(item.wordKey);
     if (!wordId) return `refers to unknown word "${item.wordKey}"`;
@@ -40,6 +40,9 @@ export const fillGap: GenerationMechanic<'fill-gap'> = {
       ...gap,
       options,
       answerId: wordId,
+      // The whole sentence is heard: when the options are of one kind (colours, sizes), the
+      // recording tells which one is meant.
+      audioId: ctx.speech(filledGap(gap, ctx.word(wordId).spelling)),
     };
   },
   sentenceOf: (exercise) => `${exercise.before} ___ ${exercise.after}`.trim(),

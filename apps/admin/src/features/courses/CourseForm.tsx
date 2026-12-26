@@ -1,11 +1,12 @@
 import { useState, type FormEvent } from 'react';
-import type { CourseTexts, CourseVisibility } from '@lingvohero/contracts';
+import type { CourseTexts, CourseVisibility, Tier } from '@lingvohero/contracts';
 import { ApiError, describeError } from '../../app/api';
 import type { Asset, Course } from '../../app/types';
 import { Field, GeneralErrors, Notice, prefixedId, randomSuffix } from '../../components/ui';
 import { AssetPicker, previewUrl } from '../media/AssetPicker';
 import { CoverGenerator } from './CoverGenerator';
 import { useLanguages } from '../languages/LanguagesPage';
+import { tierOptions } from './tiers';
 
 export type CourseFormValue = {
   id: string;
@@ -17,6 +18,8 @@ export type CourseFormValue = {
   /** Stars a child needs to open the set (every completion counts, repeats too); null = after
       the previous set. */
   unlockStars: number | null;
+  /** Difficulty tier: the home screen groups sets by it, generation follows it. */
+  tier: Tier;
   visibility: CourseVisibility;
   /* The card in the other interface languages (filled by «Перевести тексты» or by hand). */
   texts: CourseTexts;
@@ -51,6 +54,7 @@ export function CourseForm({
     description: course?.description ?? '',
     coverAssetId: course?.coverAssetId ?? null,
     unlockStars: course?.unlockStars ?? null,
+    tier: course?.tier ?? 'beginner',
     visibility: course?.visibility ?? 'draft',
     texts: course?.texts ?? {},
   });
@@ -84,6 +88,7 @@ export function CourseForm({
           'description',
           'coverAssetId',
           'unlockStars',
+          'tier',
           'visibility',
         ]}
       />
@@ -205,8 +210,21 @@ export function CourseForm({
         {course && <CoverGenerator courseId={course.id} />}
       </Field>
       <Field
+        label="Уровень сложности"
+        hint="На главном экране сеты сгруппированы по уровням; уровень открывается, когда ребёнок наберёт нужное число звёзд (пороги — в разделе «Языки»). Генерация пишет уроки под уровень"
+        error={errors.tier}
+      >
+        <select value={form.tier} onChange={(e) => set('tier', e.target.value as Tier)}>
+          {tierOptions.map((t) => (
+            <option key={t.value} value={t.value}>
+              {t.label} — {t.hint}
+            </option>
+          ))}
+        </select>
+      </Field>
+      <Field
         label="Звёзд для открытия"
-        hint="0 — открыт сразу; пусто — откроется после завершения предыдущего сета. Звёзды ребёнок получает за каждое прохождение урока (1–3), повторные тоже считаются"
+        hint="0 — открыт сразу, как только открыт его уровень; пусто — откроется после завершения предыдущего сета того же уровня. Звёзды ребёнок получает за каждое прохождение урока (1–3), повторные тоже считаются"
         error={errors.unlockStars}
       >
         <input

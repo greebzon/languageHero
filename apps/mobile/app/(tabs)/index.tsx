@@ -1,13 +1,23 @@
-import { useState } from 'react';
+import { Fragment, useState } from 'react';
 import { Image, Modal, Pressable, StyleSheet, View } from 'react-native';
-import { router } from 'expo-router';
-import { courseCards, learningRewards, resumableSession } from '@lingvohero/learning-core';
-import { localizeLesson, type Media } from '@lingvohero/contracts';
+import { router, usePathname } from 'expo-router';
+import {
+  checkpointCards,
+  courseCards,
+  learningRewards,
+  resumableSession,
+  tierCards,
+} from '@lingvohero/learning-core';
+import { localizeLesson, type Media, type Tier } from '@lingvohero/contracts';
 import { Screen } from '../../src/components/Screen';
 import { MenuButton } from '../../src/components/MenuButton';
 import { FriendProgress } from '../../src/components/FriendProgress';
 import { MascotFace } from '../../src/components/MascotPicker';
 import { Forest } from '../../src/components/Forest';
+import { TIER_LOOK, TierStrip } from '../../src/components/TierStrip';
+import { CheckpointCard } from '../../src/components/CheckpointCard';
+import { useTierChoice } from '../../src/state/tierChoice';
+import { useLevelNoticeOpen } from '../../src/components/LevelNotice';
 import { Badge, Heading, Icon, Label, Progress, Tim, ToyButton } from '../../src/components/ui';
 import { coverSource } from '../../src/content/client';
 import { useDemo } from '../../src/state/DemoProvider';
@@ -31,15 +41,44 @@ export default function WorldsScreen() {
     startLesson,
     startReview,
     canReview,
+    reviewCounts,
     startBoss,
+    startCheckpoint,
     loadingLesson,
     lessonError,
   } = useDemo();
   const { t, tn, locale, isRTL } = useT();
   const [message, setMessage] = useState<string | null>(null);
-  const cards = courseCards(catalog, state, language, journal.stars);
-  const previews = (catalog.previews ?? []).filter((c) => c.language === language);
-  const current = cards.find((c) => c.unlocked && !c.complete) ?? cards.find((c) => c.unlocked);
+  // Every set of the language, tier by tier: «Продолжить» and «Играть дальше» follow them all.
+  const allCards = courseCards(catalog, state, language, journal.stars);
+  const tiers = tierCards(catalog, state, language, journal.stars);
+  const current =
+    allCards.find((c) => c.unlocked && !c.complete) ?? allCards.find((c) => c.unlocked);
+  const { chosen, choose, wasSeen, markSeen } = useTierChoice(account!.profile.id, language);
+  // The list shows one tier: the child's choice, else the tier the child is playing now.
+  const selected: Tier = chosen ?? current?.tier ?? 'beginner';
+  const shown = tiers.find((tier) => tier.tier === selected)!;
+  const cards = shown.cards;
+  const previews = shown.previews;
+  // Tiers opened since the child last looked (with sets to play): celebrated once.
+  const fresh = wasSeen
+    ? tiers.filter((t) => t.tier !== 'beginner' && t.unlocked && !t.soon && !wasSeen(t.tier))
+    : [];
+  // Only on the map itself (the tab stays mounted under a lesson or its result) and never on
+  // top of the level notice.
+  const onMap = usePathname() === '/';
+  const levelNotice = useLevelNoticeOpen();
+  const celebrate = onMap && !levelNotice ? fresh.at(-1) : undefined;
+  const look = TIER_LOOK[selected];
+  const counts = reviewCounts(selected);
+  // «Закрепления» of the tier on screen, each after the last set it covers.
+  const checkpoints = checkpointCards(
+    catalog,
+    state,
+    language,
+    journal.stars,
+    journal.checkpoints,
+  ).filter((c) => c.tier === selected);
   const resume = resumableSession(state, fullCatalog);
   const rewards = learningRewards(state);
   // A lesson started in another learning language waits there; switching takes the child back.
@@ -53,8 +92,12 @@ export default function WorldsScreen() {
   async function challenge(courseId: string) {
     if (await startBoss(courseId)) router.push('/lesson');
   }
-  async function review() {
-    if (await startReview()) router.push('/lesson');
+  async function practice(id: string) {
+    if (await startCheckpoint(id)) router.push('/lesson');
+  }
+  // A review of the tier on screen: its due words first, or only its weak ones.
+  async function review(weakOnly = false) {
+    if (await startReview({ tier: selected, weakOnly })) router.push('/lesson');
   }
   return (
     <Screen
@@ -149,29 +192,80 @@ export default function WorldsScreen() {
           )}
         </View>
 
-        {canReview && !elsewhere && (
-          <View style={s.review}>
-            <View style={s.row}>
-              <Icon name="refresh-circle" size={34} color="#6A3FB5" />
-              <View style={s.flex}>
-                <Heading style={s.reviewTitle}>{t('home.review.title')}</Heading>
-                <Label style={s.small}>{t('home.review.text')}</Label>
-              </View>
-            </View>
-            <ToyButton
-              testID="start-review"
-              title={loadingLesson ? t('common.preparingLesson') : t('home.review.start')}
-              tone="light"
-              icon="refresh"
-              disabled={loadingLesson}
-              onPress={() => void review()}
-            />
-          </View>
-        )}
         {lessonError && (
           <Label accessibilityLiveRegion="polite" style={s.error}>
             {t('app.errors.lesson')}
           </Label>
+        )}
+        <TierStrip tiers={tiers} selected={selected} stars={journal.stars} onSelect={choose} />
+        <View style={[s.tierAbout, { backgroundColor: look.tint }]} testID="tier-about">
+          <Icon name={look.icon} size={22} color={look.dark} />
+          <Label style={[s.copy, s.flex]}>{t(`home.tiers.about.${selected}`)}</Label>
+        </View>
+        {canReview(selected) && !elsewhere && (
+          <View style={s.review} testID="review-card">
+            <View style={s.row}>
+              <Icon name="refresh-circle" size={34} color="#6A3FB5" />
+              <View style={s.flex}>
+                <Heading style={s.reviewTitle}>{t('home.review.title')}</Heading>
+                <Label style={s.small} testID="review-due">
+                  {counts.due ? tn('home.review.due', counts.due) : t('home.review.fresh')}
+                </Label>
+              </View>
+              {counts.due > 0 && (
+                <View style={s.dueBadge}>
+                  <Label style={s.dueText}>{t('home.review.dueBadge', { n: counts.due })}</Label>
+                </View>
+              )}
+            </View>
+            <ToyButton
+              testID="start-review"
+              title={loadingLesson ? t('common.preparingLesson') : t('home.review.start')}
+              tone={counts.due ? 'green' : 'light'}
+              icon="refresh"
+              disabled={loadingLesson}
+              onPress={() => void review()}
+            />
+            {counts.weak >= 3 && (
+              <Pressable
+                testID="review-weak"
+                accessibilityRole="button"
+                disabled={loadingLesson}
+                onPress={() => void review(true)}
+                style={s.details}
+              >
+                <Icon name="fitness-outline" size={18} color="#6A3FB5" />
+                <Label style={[s.detailsText, { color: '#6A3FB5' }]}>
+                  {t('home.review.weak', { n: counts.weak })}
+                </Label>
+                <Icon name="arrow-forward" size={16} color="#6A3FB5" />
+              </Pressable>
+            )}
+          </View>
+        )}
+        {!shown.unlocked && !shown.soon && (
+          <View style={s.tierLocked} testID="tier-locked">
+            <View style={s.lockCircle}>
+              <Icon name="lock-closed-outline" size={26} color="#855300" />
+            </View>
+            <View style={s.flex}>
+              <Heading style={s.reviewTitle}>
+                {t('home.tiers.lockedTitle', { name: t(`home.tiers.names.${selected}`) })}
+              </Heading>
+              <Label style={s.small}>
+                {t('home.tiers.lockedText', { total: shown.threshold, need: shown.starsNeeded })}
+              </Label>
+            </View>
+          </View>
+        )}
+        {shown.soon && (
+          <View style={s.tierSoon} testID="tier-soon">
+            <Tim size={56} />
+            <View style={s.flex}>
+              <Heading style={s.reviewTitle}>{t('home.soon')}</Heading>
+              <Label style={s.small}>{t('home.tiers.soonText')}</Label>
+            </View>
+          </View>
         )}
         <View style={s.sectionTitle}>
           <Icon name="book-outline" size={24} color="#006E2F" />
@@ -185,8 +279,9 @@ export default function WorldsScreen() {
           const percent = Math.round((completed / course.lessons.length) * 100);
           const isCurrent = current?.course.id === course.id && !complete;
           const previous = cards.slice(0, index).find((c) => !c.complete);
-          const lockedMessage =
-            course.unlockStars === undefined
+          const lockedMessage = !shown.unlocked
+            ? t('home.tiers.lockedText', { total: shown.threshold, need: shown.starsNeeded })
+            : course.unlockStars === undefined
               ? t('home.lockedMessage', {
                   title: previous?.course.title ?? t('home.previousAdventure'),
                 })
@@ -205,136 +300,154 @@ export default function WorldsScreen() {
             </View>
           );
           return (
-            <View
-              key={course.id}
-              testID={`course-${course.id}`}
-              style={[s.card, isCurrent && s.activeCard]}
-            >
-              {(!complete || course.cover) && (
-                <View style={[s.cover, course.cover && s.illustratedCover]}>
-                  <Cover cover={course.cover} />
-                  {(!course.cover || !unlocked) && <View style={s.coverShade} />}
-                  <View style={[s.coverBadges, course.cover && s.illustratedBadges]}>
-                    <View style={[s.tag, !unlocked && s.lockedTag]}>
-                      <Icon
-                        name={complete ? 'checkmark-circle' : unlocked ? 'flash' : 'lock-closed'}
-                        size={14}
-                        color={unlocked ? '#004B1E' : '#FFFFFF'}
+            <Fragment key={course.id}>
+              <View testID={`course-${course.id}`} style={[s.card, isCurrent && s.activeCard]}>
+                {(!complete || course.cover) && (
+                  <View style={[s.cover, course.cover && s.illustratedCover]}>
+                    <Cover cover={course.cover} />
+                    {(!course.cover || !unlocked) && <View style={s.coverShade} />}
+                    <View style={[s.coverBadges, course.cover && s.illustratedBadges]}>
+                      <View style={[s.tag, !unlocked && s.lockedTag]}>
+                        <Icon
+                          name={complete ? 'checkmark-circle' : unlocked ? 'flash' : 'lock-closed'}
+                          size={14}
+                          color={unlocked ? '#004B1E' : '#FFFFFF'}
+                        />
+                        <Label style={[s.tagText, !unlocked && { color: '#FFFFFF' }]}>
+                          {complete
+                            ? t('home.setDone')
+                            : isCurrent
+                              ? t('home.currentSet')
+                              : unlocked
+                                ? t('home.canPlay')
+                                : !shown.unlocked
+                                  ? t('home.closedStars', { total: shown.threshold })
+                                  : course.unlockStars === undefined
+                                    ? t('home.closed')
+                                    : t('home.closedStars', { total: course.unlockStars })}
+                        </Label>
+                      </View>
+                      <Badge
+                        icon="star"
+                        value={fraction(stars, course.lessons.length * 3, isRTL)}
                       />
-                      <Label style={[s.tagText, !unlocked && { color: '#FFFFFF' }]}>
-                        {complete
-                          ? t('home.setDone')
-                          : isCurrent
-                            ? t('home.currentSet')
-                            : unlocked
-                              ? t('home.canPlay')
-                              : course.unlockStars === undefined
-                                ? t('home.closed')
-                                : t('home.closedStars', { total: course.unlockStars })}
-                      </Label>
                     </View>
-                    <Badge icon="star" value={fraction(stars, course.lessons.length * 3, isRTL)} />
-                  </View>
-                  {!course.cover && caption}
-                </View>
-              )}
-              {course.cover && caption}
-              {complete && !course.cover && (
-                <View style={s.completedHeader}>
-                  <View style={s.between}>
-                    <Badge
-                      icon="checkmark-circle"
-                      value={t('home.setDone')}
-                      tint="#DBF6E6"
-                      color="#006E2F"
-                    />
-                    <Badge icon="star" value={fraction(stars, course.lessons.length * 3, isRTL)} />
-                  </View>
-                  <Heading style={s.cardTitle}>{course.title}</Heading>
-                  {course.description && <Label style={s.copy}>{course.description}</Label>}
-                </View>
-              )}
-              <View style={s.cardBody}>
-                {!complete && unlocked && (
-                  <View style={s.next}>
-                    <View style={s.nextIcon}>
-                      <Icon name="leaf-outline" color="#FFFFFF" size={22} />
-                    </View>
-                    <View style={s.flex}>
-                      <Label style={s.nextLabel}>{t('home.nextLabel')}</Label>
-                      <Label style={s.nextTitle}>
-                        {t('home.nextLesson', {
-                          index: course.lessons.indexOf(card.next) + 1,
-                          title: refTitle(card.next, locale),
-                        })}
-                      </Label>
-                    </View>
+                    {!course.cover && caption}
                   </View>
                 )}
-                <View style={s.between}>
-                  <Label style={s.small}>
-                    {tn('home.progress', course.lessons.length, { done: completed })}
-                  </Label>
-                  <Label style={s.percent}>{percent}%</Label>
-                </View>
-                <Progress value={completed / course.lessons.length} color="#22C55E" />
-                {unlocked ? (
-                  <>
-                    <ToyButton
-                      testID={isCurrent ? 'start-lesson' : `open-${course.id}`}
-                      title={
-                        loadingLesson
-                          ? t('common.preparingLesson')
-                          : complete
-                            ? t('home.repeatSet')
-                            : t('home.playLesson', {
-                                index: course.lessons.indexOf(card.next) + 1,
-                              })
-                      }
-                      icon={complete ? 'refresh' : 'play'}
-                      tone={complete ? 'light' : 'green'}
-                      disabled={loadingLesson}
-                      onPress={() => (complete ? openCourse(course.id) : void start(card.next.id))}
-                      style={s.playButton}
-                    />
-                    {/* A finished set has its challenge (three hearts, a chest for the first win). */}
-                    {complete && (
+                {course.cover && caption}
+                {complete && !course.cover && (
+                  <View style={s.completedHeader}>
+                    <View style={s.between}>
+                      <Badge
+                        icon="checkmark-circle"
+                        value={t('home.setDone')}
+                        tint="#DBF6E6"
+                        color="#006E2F"
+                      />
+                      <Badge
+                        icon="star"
+                        value={fraction(stars, course.lessons.length * 3, isRTL)}
+                      />
+                    </View>
+                    <Heading style={s.cardTitle}>{course.title}</Heading>
+                    {course.description && <Label style={s.copy}>{course.description}</Label>}
+                  </View>
+                )}
+                <View style={s.cardBody}>
+                  {!complete && unlocked && (
+                    <View style={s.next}>
+                      <View style={s.nextIcon}>
+                        <Icon name="leaf-outline" color="#FFFFFF" size={22} />
+                      </View>
+                      <View style={s.flex}>
+                        <Label style={s.nextLabel}>{t('home.nextLabel')}</Label>
+                        <Label style={s.nextTitle}>
+                          {t('home.nextLesson', {
+                            index: course.lessons.indexOf(card.next) + 1,
+                            title: refTitle(card.next, locale),
+                          })}
+                        </Label>
+                      </View>
+                    </View>
+                  )}
+                  <View style={s.between}>
+                    <Label style={s.small}>
+                      {tn('home.progress', course.lessons.length, { done: completed })}
+                    </Label>
+                    <Label style={s.percent}>{percent}%</Label>
+                  </View>
+                  <Progress value={completed / course.lessons.length} color="#22C55E" />
+                  {unlocked ? (
+                    <>
                       <ToyButton
-                        testID={`boss-${course.id}`}
+                        testID={isCurrent ? 'start-lesson' : `open-${course.id}`}
                         title={
-                          journal.bosses[course.id] ? t('home.bossAgain') : t('home.bossStart')
+                          loadingLesson
+                            ? t('common.preparingLesson')
+                            : complete
+                              ? t('home.repeatSet')
+                              : t('home.playLesson', {
+                                  index: course.lessons.indexOf(card.next) + 1,
+                                })
                         }
-                        icon={journal.bosses[course.id] ? 'trophy' : 'flash'}
-                        tone={journal.bosses[course.id] ? 'light' : 'amber'}
+                        icon={complete ? 'refresh' : 'play'}
+                        tone={complete ? 'light' : 'green'}
                         disabled={loadingLesson}
-                        onPress={() => void challenge(course.id)}
+                        onPress={() =>
+                          complete ? openCourse(course.id) : void start(card.next.id)
+                        }
                         style={s.playButton}
                       />
-                    )}
-                    {!complete && (
-                      <Pressable
-                        testID={`open-${course.id}`}
-                        accessibilityRole="button"
-                        accessibilityLabel={t('home.setLessonsA11y', { title: course.title })}
-                        onPress={() => openCourse(course.id)}
-                        style={s.details}
-                      >
-                        <Label style={s.detailsText}>{t('home.allLessons')}</Label>
-                        <Icon name="arrow-forward" size={16} color="#006E2F" />
-                      </Pressable>
-                    )}
-                  </>
-                ) : (
-                  <ToyButton
-                    testID={`locked-${course.id}`}
-                    title={t('home.howToOpen')}
-                    icon="lock-closed"
-                    tone="light"
-                    onPress={() => setMessage(lockedMessage)}
-                  />
-                )}
+                      {/* A finished set has its challenge (three hearts, a chest for the first win). */}
+                      {complete && (
+                        <ToyButton
+                          testID={`boss-${course.id}`}
+                          title={
+                            journal.bosses[course.id] ? t('home.bossAgain') : t('home.bossStart')
+                          }
+                          icon={journal.bosses[course.id] ? 'trophy' : 'flash'}
+                          tone={journal.bosses[course.id] ? 'light' : 'amber'}
+                          disabled={loadingLesson}
+                          onPress={() => void challenge(course.id)}
+                          style={s.playButton}
+                        />
+                      )}
+                      {!complete && (
+                        <Pressable
+                          testID={`open-${course.id}`}
+                          accessibilityRole="button"
+                          accessibilityLabel={t('home.setLessonsA11y', { title: course.title })}
+                          onPress={() => openCourse(course.id)}
+                          style={s.details}
+                        >
+                          <Label style={s.detailsText}>{t('home.allLessons')}</Label>
+                          <Icon name="arrow-forward" size={16} color="#006E2F" />
+                        </Pressable>
+                      )}
+                    </>
+                  ) : (
+                    <ToyButton
+                      testID={`locked-${course.id}`}
+                      title={t('home.howToOpen')}
+                      icon="lock-closed"
+                      tone="light"
+                      onPress={() => setMessage(lockedMessage)}
+                    />
+                  )}
+                </View>
               </View>
-            </View>
+              {checkpoints
+                .filter((c) => c.afterCourseId === course.id)
+                .map((c) => (
+                  <CheckpointCard
+                    key={c.id}
+                    card={c}
+                    busy={loadingLesson}
+                    onStart={() => void practice(c.id)}
+                  />
+                ))}
+            </Fragment>
           );
         })}
         {previews.map((preview) => (
@@ -360,7 +473,7 @@ export default function WorldsScreen() {
             </View>
           </View>
         ))}
-        {cards.length === 0 && <Label style={s.copy}>{t('home.noLessons')}</Label>}
+        {allCards.length === 0 && <Label style={s.copy}>{t('home.noLessons')}</Label>}
         <View style={s.tip}>
           <View style={s.tipIcon}>
             <Icon name="bulb-outline" size={24} color="#FFFFFF" />
@@ -390,6 +503,35 @@ export default function WorldsScreen() {
           </Pressable>
         </View>
       </View>
+      <Modal
+        transparent
+        visible={!!celebrate && !message}
+        animationType="fade"
+        onRequestClose={() => markSeen(fresh.map((f) => f.tier))}
+      >
+        {celebrate && (
+          <View style={s.overlay}>
+            <View style={s.dialog} testID="tier-opened">
+              <View style={[s.openedIcon, { backgroundColor: TIER_LOOK[celebrate.tier].color }]}>
+                <Icon name={TIER_LOOK[celebrate.tier].icon} size={38} color="#FFFFFF" />
+              </View>
+              <Heading style={s.centered}>
+                {t('home.tiers.openedTitle', { name: t(`home.tiers.names.${celebrate.tier}`) })}
+              </Heading>
+              <Label style={s.centered}>{t('home.tiers.openedText')}</Label>
+              <ToyButton
+                testID="tier-opened-ok"
+                title={t('home.tiers.openedButton')}
+                icon="sparkles"
+                onPress={() => {
+                  markSeen(fresh.map((f) => f.tier));
+                  choose(celebrate.tier);
+                }}
+              />
+            </View>
+          </View>
+        )}
+      </Modal>
       <Modal
         transparent
         visible={!!message}
@@ -626,6 +768,50 @@ const s = StyleSheet.create({
   refreshRow: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   refresh: { minHeight: 48, flexDirection: 'row', alignItems: 'center', gap: 5 },
   error: { color: '#A03B18', fontSize: 13 },
+  tierAbout: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    padding: 12,
+    borderRadius: 18,
+  },
+  tierLocked: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    padding: 16,
+    borderRadius: 24,
+    backgroundColor: '#FFF7E8',
+    borderWidth: 1,
+    borderColor: '#F7DDAE',
+  },
+  tierSoon: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    padding: 16,
+    borderRadius: 24,
+    backgroundColor: '#EFF4FF',
+  },
+  openedIcon: {
+    width: 76,
+    height: 76,
+    borderRadius: 38,
+    alignSelf: 'center',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  centered: { textAlign: 'center' },
+  dueBadge: {
+    minWidth: 32,
+    height: 32,
+    paddingHorizontal: 8,
+    borderRadius: 16,
+    backgroundColor: '#6A3FB5',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  dueText: { fontFamily: fonts.bold, fontSize: 14, color: '#FFFFFF' },
   overlay: { flex: 1, backgroundColor: '#12342588', justifyContent: 'center', padding: 24 },
   dialog: {
     width: '100%',

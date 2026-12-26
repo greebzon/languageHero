@@ -2,7 +2,13 @@ import { useState, type FormEvent } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { ApiError, api, describeError } from '../../app/api';
 import type { Language } from '../../app/types';
+import { DEFAULT_TIER_STARS } from '@lingvohero/learning-core';
+import type { TierStars } from '@lingvohero/contracts';
 import { Badge, Field, GeneralErrors, Notice } from '../../components/ui';
+import { TIER_LABELS } from '../courses/tiers';
+
+/* Tiers above «Новичок»: the first one is always open. */
+const LOCKED_TIERS = ['advanced', 'master', 'pro'] as const;
 
 const statuses: { value: Language['status']; label: string }[] = [
   { value: 'draft', label: 'Черновик (не виден в приложении)' },
@@ -93,6 +99,7 @@ function LanguageForm({ language, onDone }: { language: Language | null; onDone:
     locale: language?.locale ?? '',
     status: language?.status ?? 'draft',
     titles: language?.titles ?? {},
+    tierStars: (language?.tierStars ?? {}) as TierStars,
   });
   const mutation = useMutation({
     mutationFn: () => {
@@ -120,7 +127,10 @@ function LanguageForm({ language, onDone }: { language: Language | null; onDone:
       {mutation.error && !Object.keys(errors).length && (
         <Notice tone="error">{describeError(mutation.error)}</Notice>
       )}
-      <GeneralErrors errors={errors} known={['code', 'title', 'direction', 'locale', 'status']} />
+      <GeneralErrors
+        errors={errors}
+        known={['code', 'title', 'direction', 'locale', 'status', 'tierStars']}
+      />
       <div className="grid-2">
         <Field label="Код" hint="строчные латинские буквы, цифры, дефис" error={errors.code}>
           <input
@@ -173,6 +183,38 @@ function LanguageForm({ language, onDone }: { language: Language | null; onDone:
             value={form.locale}
             onChange={(e) => setForm({ ...form, locale: e.target.value })}
           />
+        </Field>
+        <Field
+          label="Звёзд для открытия уровня"
+          hint="сколько звёзд нужно набрать, чтобы открыть уровень сложности (звёзды за все прохождения, повторные тоже); пусто — значение по умолчанию"
+          error={errors.tierStars}
+          group
+        >
+          {LOCKED_TIERS.map((tier) => (
+            <label key={tier} className="row">
+              <span className="small" style={{ minWidth: 100 }}>
+                {TIER_LABELS[tier]}
+              </span>
+              <input
+                type="number"
+                min={0}
+                step={1}
+                aria-label={`Звёзд для уровня «${TIER_LABELS[tier]}»`}
+                placeholder={`по умолчанию ${DEFAULT_TIER_STARS[tier]}`}
+                value={form.tierStars[tier] ?? ''}
+                onChange={(e) => {
+                  const { [tier]: _, ...rest } = form.tierStars;
+                  setForm({
+                    ...form,
+                    tierStars:
+                      e.target.value === ''
+                        ? rest
+                        : { ...rest, [tier]: Math.max(0, Math.floor(Number(e.target.value) || 0)) },
+                  });
+                }}
+              />
+            </label>
+          ))}
         </Field>
         <Field label="Статус" error={errors.status}>
           <select

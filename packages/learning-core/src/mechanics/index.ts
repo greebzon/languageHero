@@ -14,6 +14,9 @@ import { choice } from './choice';
 import { listenAndSelect } from './listen-and-select';
 import { matchPairs } from './match-pairs';
 import { memory } from './memory';
+import { sceneChoice } from './scene-choice';
+import { dialogue } from './dialogue';
+import { placeIt } from './place-it';
 import type { Assessment, Rules } from './types';
 
 /* Grading per mechanic; the data side of each mechanic lives in contracts/src/mechanics. */
@@ -26,6 +29,9 @@ const RULES: { [K in ExerciseType]: Rules<K> } = {
   memory,
   'catch-word': catchWord,
   'fill-gap': fillGap,
+  'scene-choice': sceneChoice,
+  dialogue,
+  'place-it': placeIt,
 };
 export function assessExercise(
   exercise: CourseExercise,

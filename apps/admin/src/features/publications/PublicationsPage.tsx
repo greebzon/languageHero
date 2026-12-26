@@ -198,6 +198,7 @@ function DiffView({ diff }: { diff: CatalogDiff }) {
   const rows: { label: string; items: string[] }[] = [
     { label: 'Новые языки', items: diff.languages.added },
     { label: 'Скрытые языки', items: diff.languages.removed },
+    { label: 'Изменённые языки', items: diff.languages.changed ?? [] },
     { label: 'Новые сеты', items: diff.courses.added },
     { label: 'Изменённые сеты', items: diff.courses.changed },
     { label: 'Скрытые сеты', items: diff.courses.removed },

@@ -2,7 +2,13 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { catalogSchema, courseLessonSchema } from '@lingvohero/contracts';
 import seed from '../../../content/seed.json';
-import { courseCards, reconcileCourseAccess, resumableSession } from './catalog';
+import {
+  courseCards,
+  DEFAULT_TIER_STARS,
+  reconcileCourseAccess,
+  resumableSession,
+  tierCards,
+} from './catalog';
 import { learn, newLearningState, restoreLearningState } from './course';
 
 test('sets unlock per language; progress and earned access survive catalog changes', () => {
@@ -112,4 +118,72 @@ test('a set with a star threshold opens by the star total, not by finishing the 
     courseCards(catalog, reconciled, 'en', 0).map((c) => c.unlocked),
     [true, true, true],
   );
+});
+
+test('tiers open by stars; the set chain starts again in every tier', () => {
+  const catalog = catalogSchema.parse(seed.catalog);
+  const first = catalog.courses[0];
+  const set = (id: string, tier?: 'advanced' | 'master', unlockStars?: number) => ({
+    ...first,
+    id,
+    tier,
+    unlockStars,
+    lessons: [{ ...first.lessons[0], id: `${id}-lesson` }],
+  });
+  // Listed out of order on purpose: the map groups the sets by tier.
+  catalog.courses.push(set('adv-1', 'advanced'), set('beg-2'), set('adv-2', 'advanced'));
+  const state = newLearningState();
+  const ids = (stars: number) =>
+    courseCards(catalog, state, 'en', stars).map((c) => [c.course.id, c.unlocked, c.starsNeeded]);
+  const threshold = DEFAULT_TIER_STARS.advanced;
+  assert.deepEqual(ids(0), [
+    [first.id, true, 0],
+    ['beg-2', false, 0],
+    ['adv-1', false, threshold],
+    ['adv-2', false, threshold],
+  ]);
+  // Enough stars open the tier: its first set opens even though «Новичок» is not finished.
+  assert.deepEqual(
+    ids(threshold).map(([id, unlocked]) => [id, unlocked]),
+    [
+      [first.id, true],
+      ['beg-2', false],
+      ['adv-1', true],
+      ['adv-2', false],
+    ],
+  );
+  const tiers = tierCards(catalog, state, 'en', threshold - 15);
+  assert.deepEqual(
+    tiers.map((t) => [t.tier, t.unlocked, t.starsNeeded, t.soon, t.total]),
+    [
+      ['beginner', true, 0, false, 2],
+      ['advanced', false, 15, false, 2],
+      ['master', false, DEFAULT_TIER_STARS.master - threshold + 15, true, 0],
+      ['pro', false, DEFAULT_TIER_STARS.pro - threshold + 15, true, 0],
+    ],
+  );
+});
+
+test('a set with its own threshold still waits for its tier; earned access is kept', () => {
+  const catalog = catalogSchema.parse(seed.catalog);
+  const first = catalog.courses[0];
+  catalog.languages.find((l) => l.code === 'en')!.tierStars = { advanced: 10 };
+  catalog.courses.push({
+    ...first,
+    id: 'adv-cheap',
+    tier: 'advanced',
+    unlockStars: 3,
+    lessons: [{ ...first.lessons[0], id: 'adv-cheap-lesson' }],
+  });
+  const state = newLearningState();
+  const card = (stars: number, s = state) =>
+    courseCards(catalog, s, 'en', stars).find((c) => c.course.id === 'adv-cheap')!;
+  // Three stars meet the set's own threshold, but the tier (the language's 10) is closed.
+  assert.deepEqual([card(3).unlocked, card(3).starsNeeded], [false, 7]);
+  assert.equal(card(10).unlocked, true);
+  // The panel later raises the tier's threshold: a child who got in keeps the set and the tier.
+  const reconciled = reconcileCourseAccess(catalog, state, 10);
+  catalog.languages.find((l) => l.code === 'en')!.tierStars = { advanced: 500 };
+  assert.equal(card(10, reconciled).unlocked, true);
+  assert.equal(tierCards(catalog, reconciled, 'en', 10)[1]!.unlocked, true);
 });

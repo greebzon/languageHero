@@ -7,6 +7,10 @@ import {
   localeSchema,
   overlayLocaleSchema,
   presentationSchema,
+  tierSchema,
+  tierStarsSchema,
+  type ExerciseType,
+  type Tier,
 } from './course';
 
 // Editorial (draft) shapes for the admin panel. They are deliberately lenient: an admin must be
@@ -89,6 +93,8 @@ const languageFields = {
   locale: z.string().max(20).nullable(),
   status: languageStatusSchema,
   titles: languageTitlesSchema,
+  /** Stars that open the tiers above «Новичок» in this language; {} = the defaults. */
+  tierStars: tierStarsSchema,
 };
 export const languageInputSchema = z.object({
   code: idSchema,
@@ -97,6 +103,7 @@ export const languageInputSchema = z.object({
   locale: languageFields.locale.default(null),
   status: languageFields.status.default('draft'),
   titles: languageFields.titles.default({}),
+  tierStars: languageFields.tierStars.default({}),
 });
 export const languagePatchSchema = z.object(languageFields).partial();
 const courseFields = {
@@ -106,6 +113,8 @@ const courseFields = {
   coverAssetId: z.uuid().nullable(),
   /** Stars a child needs to open the set; 0 = open from the start, null = after the previous set. */
   unlockStars: z.number().int().min(0).max(100000).nullable(),
+  /** Difficulty tier the set belongs to on the home screen. */
+  tier: tierSchema,
   visibility: courseVisibilitySchema,
   texts: courseTextsSchema,
 };
@@ -117,6 +126,7 @@ export const courseInputSchema = z.object({
   description: courseFields.description.default(null),
   coverAssetId: courseFields.coverAssetId.default(null),
   unlockStars: courseFields.unlockStars.default(null),
+  tier: courseFields.tier.default('beginner'),
   visibility: courseFields.visibility.default('draft'),
   texts: courseFields.texts.default({}),
 });
@@ -168,6 +178,25 @@ export type LanguageInput = z.infer<typeof languageInputSchema>;
 export type CourseInput = z.infer<typeof courseInputSchema>;
 export type LessonInput = z.infer<typeof lessonInputSchema>;
 
+/* The mechanics a set of each tier is generated with by default (the wizard can change them):
+   «Новичок» learns words, «Продвинутый» and above put known words into phrases. */
+const PHRASE_MIX: ExerciseType[] = [
+  'scene-choice',
+  'dialogue',
+  'place-it',
+  'fill-gap',
+  'build-sentence',
+  'choice',
+  'listen-and-select',
+  'match-pairs',
+];
+export const DEFAULT_MIX: Record<Tier, ExerciseType[]> = {
+  beginner: [...BASE_MECHANICS, 'choice', 'memory', 'catch-word', 'fill-gap', 'build-sentence'],
+  advanced: PHRASE_MIX,
+  master: PHRASE_MIX,
+  pro: PHRASE_MIX,
+};
+
 // --- Generation (stages C–D). The input is snapshotted into the job; the output describes what
 // the worker produced so the panel and `assemble` share one vocabulary.
 export const generationInputSchema = z.object({
@@ -176,13 +205,14 @@ export const generationInputSchema = z.object({
   lessonSize: z.number().int().min(3).max(30).default(6),
   /** Vocabulary size for the whole set; null = server default (`GENERATION_WORDS_PER_LESSON` per lesson). */
   wordCount: z.number().int().min(3).max(40).nullable().default(null),
-  level: z.literal('beginner').default('beginner'),
+  /** The set's difficulty tier: what the lessons teach (single words, phrases, ...). */
+  level: tierSchema.default('beginner'),
   ageRange: z.literal('6-9').default('6-9'),
   targetWords: z.array(z.string().trim().min(1).max(40)).max(40).default([]),
   mix: z
     .array(exerciseTypeSchema)
     .min(1)
-    .default([...BASE_MECHANICS, 'choice', 'memory', 'catch-word', 'fill-gap', 'build-sentence']),
+    .default(() => [...DEFAULT_MIX.beginner]),
   style: z.string().trim().max(300).nullable().default(null),
   voice: z.string().trim().max(40).nullable().default(null),
   /** Set by the server for a translated clone: the set whose lessons are translated. */
@@ -248,8 +278,16 @@ export type GenerationLessonPlan = {
   kind?: 'sentences';
   /** Word lessons: the mechanics of this lesson (generation/rhythm.ts); absent on old jobs. */
   mechanics?: DraftExercise['type'][];
-  /** Sentence lesson: the sentences to record, `key` names the media (`<key>-audio`). */
+  /** Sentences, phrases and dialogue lines to record; `key` names the media (`<key>-audio`). */
   sentences?: { key: string; text: string }[];
+  /** Scenes to draw (for «Какая картинка?», «Положи на место»); `key` names the media (`<key>-image`). */
+  scenes?: { key: string; prompt: string }[];
+  /** «Положи на место»: the places to find on a scene once it is drawn (stage `zones`). */
+  places?: {
+    exerciseId: string;
+    sceneKey: string;
+    places: { preposition: 'on' | 'under' | 'in' | 'next to'; object: string }[];
+  }[];
   title: string;
   goal: string;
   presentation: LessonPresentation | null;
