@@ -135,11 +135,22 @@ export function reconcileCourseAccess(
  * The unfinished lesson the child can resume, or null. A session keeps a full snapshot of the
  * version it started on; once the catalog publishes a newer version (fixed pictures or sound),
  * resuming would keep showing the old material, so the stale session is not offered and the
- * next start begins the new version. A lesson the catalog does not list is left alone.
+ * next start begins the new version. A challenge, review or «Закрепление» is a snapshot of the
+ * lessons it was assembled from, so a newer version of any of them counts the same way. Lessons
+ * the catalog does not list are left alone.
  */
 export function resumableSession(state: LearningState, catalog: Catalog) {
   const session = state.session;
   if (!session || session.finished) return null;
-  const ref = catalog.courses.flatMap((c) => c.lessons).find((l) => l.id === session.lesson.id);
-  return ref && ref.version > session.lesson.version ? null : session;
+  const current = new Map(
+    catalog.courses.flatMap((c) => c.lessons).map((l) => [l.id, l.version] as const),
+  );
+  const sources = [
+    { lessonId: session.lesson.id, version: session.lesson.version },
+    ...(session.boss?.lessons ?? []),
+    ...(session.review?.words ?? []),
+    ...(session.checkpoint?.words ?? []),
+    ...(session.checkpoint?.sentences ?? []),
+  ];
+  return sources.some((s) => (current.get(s.lessonId) ?? 0) > s.version) ? null : session;
 }

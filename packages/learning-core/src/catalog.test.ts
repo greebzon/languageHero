@@ -89,6 +89,50 @@ test('a session on an outdated lesson version is not offered for resuming', () =
   assert.equal(resumableSession(newLearningState(), catalog), null);
 });
 
+test('a challenge, review or «Закрепление» of republished lessons is not resumed either', () => {
+  const catalog = catalogSchema.parse(seed.catalog);
+  const { id: courseId, lessons } = catalog.courses[0];
+  const source = { lessonId: lessons[1].id, version: lessons[1].version };
+  const session = learn(newLearningState(), {
+    type: 'start',
+    lesson: courseLessonSchema.parse(seed.lessons[0]),
+  }).session!;
+  const word = { ...source, wordId: 'fox' };
+  const made = {
+    boss: { boss: { courseId, seed: 's', lessons: [source] } },
+    review: { review: { seed: 's', words: [word] } },
+    checkpoint: {
+      checkpoint: {
+        id: 'checkpoint-x',
+        seed: 's',
+        words: [{ ...word, courseId }],
+        tasks: [],
+        sentences: [],
+      },
+    },
+    'checkpoint sentences': {
+      checkpoint: {
+        id: 'checkpoint-x',
+        seed: 's',
+        words: [],
+        tasks: [],
+        sentences: [{ ...source, courseId }],
+      },
+    },
+  };
+  const republished = structuredClone(catalog);
+  republished.courses[0].lessons[1].version += 1;
+  for (const [name, from] of Object.entries(made)) {
+    // Assembled on the device under an id of its own that no catalog lists.
+    const state = {
+      ...newLearningState(),
+      session: { ...session, lesson: { ...session.lesson, id: 'assembled', version: 1 }, ...from },
+    };
+    assert.equal(resumableSession(state, catalog), state.session, name);
+    assert.equal(resumableSession(state, republished), null, name);
+  }
+});
+
 test('a set with a star threshold opens by the star total, not by finishing the previous one', () => {
   const catalog = catalogSchema.parse(seed.catalog);
   const first = catalog.courses[0];
