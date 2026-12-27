@@ -1,6 +1,6 @@
 import { access, readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
-import { and, desc, eq, inArray, lt } from 'drizzle-orm';
+import { and, desc, eq, inArray, lt, lte } from 'drizzle-orm';
 import {
   catalogSchema,
   type Catalog,
@@ -20,9 +20,11 @@ import {
   lessons,
   publications,
 } from '../db/schema.js';
+import { assetFilePath } from '../admin/routes/assets.js';
 import { assetExt } from '../admin/routes/shared.js';
 import { DELIVERY, deliveryAssets, largerBox, type Box } from '../admin/renditions.js';
 import { audit } from '../admin/audit.js';
+import { FAKE_MEDIA_MAX_BYTES, isFakeMedia } from '../generation/fake-media.js';
 import {
   buildRelease,
   type BuildInput,
@@ -140,6 +142,35 @@ export async function loadBuildInput(db: Db | Tx, revision: number): Promise<Bui
   };
 }
 
+/**
+ * Assets used by covers and lessons that are the fake provider's striped squares and beeps.
+ * Only files small enough to be one are read. `allowFakeMedia` is for test servers, whose
+ * generated sets are made of nothing else.
+ */
+export async function fakeMediaIds(
+  db: Db | Tx,
+  options: { contentRoot: string; storageRoot: string; allowFakeMedia?: boolean },
+  input: Pick<BuildInput, 'courses' | 'lessons'>,
+): Promise<Set<string>> {
+  const found = new Set<string>();
+  if (options.allowFakeMedia) return found;
+  const used = new Set([
+    ...input.courses.map((c) => c.coverAssetId),
+    ...input.lessons.flatMap((l) => l.document.media.map((m) => m.assetId)),
+  ]);
+  const small = await db.select().from(assets).where(lte(assets.byteSize, FAKE_MEDIA_MAX_BYTES));
+  await Promise.all(
+    small
+      .filter((asset) => used.has(asset.id))
+      .map(async (asset) => {
+        // A missing file is reported when the publication copies it.
+        const bytes = await readFile(assetFilePath(options, asset)).catch(() => null);
+        if (bytes && isFakeMedia(bytes)) found.add(asset.id);
+      }),
+  );
+  return found;
+}
+
 export function diffCatalogs(base: Catalog | null, next: Catalog): CatalogDiff {
   const ids = <T extends { id?: string; code?: string }>(items: T[] | undefined) =>
     new Set((items ?? []).map((x) => x.id ?? x.code ?? ''));
@@ -208,13 +239,14 @@ export type PlanResult =
 /** Builds and stores an immutable snapshot of the next release without touching the store. */
 export async function preparePlan(
   db: Db,
-  roots: { contentRoot: string; storageRoot: string },
+  roots: { contentRoot: string; storageRoot: string; allowFakeMedia?: boolean },
   actorId: string | null,
 ): Promise<PlanResult> {
   const { contentRoot } = roots;
   await recoverPublications(db, contentRoot);
   const base = await currentRevision(contentRoot);
-  const built = buildRelease(await loadReleaseInput(db, roots, base + 1));
+  const input = await loadReleaseInput(db, roots, base + 1);
+  const built = buildRelease({ ...input, fakeMedia: await fakeMediaIds(db, roots, input) });
   if (!built.release) return { errors: built.errors, warnings: built.warnings };
   const publication = await insertPlan(db, {
     kind: 'release',
@@ -227,7 +259,10 @@ export async function preparePlan(
   return { publication, diff, warnings: built.warnings };
 }
 
-/** A new release that re-publishes an older catalog revision; drafts in the DB stay as they are. */
+/**
+ * A new release that re-publishes an older catalog revision; drafts in the DB stay as they are.
+ * Placeholders are not checked here: a rollback has to work whatever the old release holds.
+ */
 export async function prepareRestorePlan(
   db: Db,
   contentRoot: string,

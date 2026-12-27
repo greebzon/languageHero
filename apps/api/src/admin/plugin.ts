@@ -29,6 +29,8 @@ export type AdminOptions = {
   adminOrigin?: string;
   /** Provider, models, limits and rates for the generation wizard (stage D). */
   generation: GenerationSettings;
+  /** Test servers only: lets the fake provider's placeholder pictures and beeps be published. */
+  allowFakeMedia?: boolean;
 };
 
 /** Everything under `/v1/admin`. Registered only when the API has a database. */

@@ -7,6 +7,7 @@ import { buildRelease } from '../../publishing/build-release.js';
 import {
   currentRevision,
   diffCatalogs,
+  fakeMediaIds,
   listPublications,
   loadBuildInput,
   lockPresent,
@@ -39,7 +40,8 @@ export async function publicationRoutes(app: FastifyInstance, options: AdminOpti
       (issue.entity === 'course' && issue.id === course.id) ||
       (issue.entity === 'lesson' && own.has(issue.id)) ||
       issue.entity === 'catalog';
-    const built = buildRelease(await loadBuildInput(db, (await currentRevision(contentRoot)) + 1));
+    const input = await loadBuildInput(db, (await currentRevision(contentRoot)) + 1);
+    const built = buildRelease({ ...input, fakeMedia: await fakeMediaIds(db, options, input) });
     const errors = built.errors.filter(mine);
     return { ok: errors.length === 0, errors, warnings: built.warnings.filter(mine) };
   });

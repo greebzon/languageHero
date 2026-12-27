@@ -45,7 +45,15 @@ async function main() {
     await createAdminUser(handle.db, E2E_ADMIN.login, E2E_ADMIN.password);
     // The fake provider needs no key; the worker runs inline so the e2e suite is one process.
     const generation = generationSettings({ ...env, GENERATION_PROVIDER: 'fake' });
-    admin = { db: handle.db, storageRoot, cookieSecure: false, sessionTtlHours: 1, generation };
+    admin = {
+      db: handle.db,
+      storageRoot,
+      cookieSecure: false,
+      sessionTtlHours: 1,
+      generation,
+      // panel.spec publishes a set made by the fake provider.
+      allowFakeMedia: true,
+    };
     account = {
       db: handle.db,
       secret: 'e2e-secret-used-only-in-isolated-test-database',

@@ -8,6 +8,7 @@ import {
   releaseSchema,
   type Release,
 } from '@lingvohero/contracts';
+import { isFakeMedia } from './generation/fake-media.js';
 
 export const defaultContentRoot = fileURLToPath(
   new URL('../../../content/store/', import.meta.url),
@@ -40,7 +41,12 @@ async function immutableWrite(path: string, value: unknown) {
     await handle.close();
   }
 }
-export async function publishRelease(input: unknown, root = defaultContentRoot): Promise<Release> {
+export async function publishRelease(
+  input: unknown,
+  root = defaultContentRoot,
+  /** Refuse the fake provider's pictures and beeps (the panel checks them in its own plan). */
+  { rejectFakeMedia = false } = {},
+): Promise<Release> {
   const release = releaseSchema.parse(input);
   await mkdir(root, { recursive: true });
   // Only one local publisher may commit at a time. No HTTP write endpoint exists yet.
@@ -71,6 +77,8 @@ export async function publishRelease(input: unknown, root = defaultContentRoot):
           : bytes.toString('ascii', 0, 4) !== 'RIFF' || bytes.toString('ascii', 8, 12) !== 'WAVE'
       )
         throw new Error(`Invalid media format: ${filename}`);
+      if (rejectFakeMedia && isFakeMedia(bytes))
+        throw new Error(`Placeholder instead of real media: ${filename}`);
     }
     for (const lesson of release.lessons) {
       try {

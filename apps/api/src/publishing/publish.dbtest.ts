@@ -8,6 +8,7 @@ import { importPublishedContent } from '../admin/import.js';
 import { createTestContext, samplePicture } from '../admin/testing.js';
 import { defaultContentRoot, readCatalog } from '../content.js';
 import { publications } from '../db/schema.js';
+import { fakePng, fakeWav } from '../generation/fake-media.js';
 
 function multipart(name: string, bytes: Buffer) {
   const boundary = 'lingvo-test-boundary';
@@ -279,4 +280,63 @@ test('plan → publish flow: versions, media, stale plans, previews, archive and
   assert.equal(drafts.json().total, 0);
   const publicNoDrafts = JSON.stringify(await publicCatalog());
   assert.equal(publicNoDrafts.includes('assetId'), false);
+});
+
+test('a lesson with the fake provider’s picture or beep cannot be released', async (t) => {
+  const ctx = await createTestContext(t);
+  if (!ctx) return;
+  const { app, db, contentRoot, headers } = ctx;
+  await importPublishedContent(db, contentRoot);
+  const call = (method: 'GET' | 'POST' | 'PATCH', url: string, payload?: Record<string, unknown>) =>
+    app.inject({ method, url: `/v1/admin${url}`, headers, payload });
+  const upload = async (name: string, bytes: Buffer) => {
+    const body = multipart(name, bytes);
+    const response = await app.inject({
+      method: 'POST',
+      url: '/v1/admin/assets',
+      headers: { ...headers, 'content-type': body.contentType },
+      payload: body.payload,
+    });
+    return response.json().asset.id as string;
+  };
+  const revision = (await readCatalog(contentRoot)).revision;
+  const lesson = (await call('GET', '/lessons/en-animals-01')).json().lesson;
+  const media = lesson.document.media as { id: string; kind: string; assetId: string }[];
+  const image = media.findIndex((m) => m.kind === 'image');
+  const audio = media.findIndex((m) => m.kind === 'audio');
+  const square = await upload('ball.png', fakePng('ball'));
+  const beep = await upload('ball.wav', fakeWav('ball'));
+  const broken = media.map((m, i) =>
+    i === image ? { ...m, assetId: square } : i === audio ? { ...m, assetId: beep } : m,
+  );
+  const saved = await call('PATCH', '/lessons/en-animals-01', {
+    document: { ...lesson.document, media: broken },
+    editRevision: lesson.editRevision,
+  });
+  assert.equal(saved.statusCode, 200, saved.body);
+
+  const validation = (await call('POST', '/courses/en-forest/validate')).json();
+  assert.equal(validation.ok, false);
+  const refused = await call('POST', '/publication-plans');
+  assert.equal(refused.statusCode, 422);
+  assert.equal(refused.json().code, 'invalid_release');
+  for (const { errors } of [validation, refused.json()]) {
+    assert.deepEqual(
+      errors.map((e: { id: string }) => e.id),
+      ['en-animals-01'],
+    );
+    assert.deepEqual(
+      Object.keys(errors[0].fieldErrors).sort(),
+      [`media.${image}.assetId`, `media.${audio}.assetId`].sort(),
+    );
+  }
+  assert.equal((await readCatalog(contentRoot)).revision, revision);
+
+  // With the real files back the same set goes out.
+  await call('PATCH', '/lessons/en-animals-01', {
+    document: lesson.document,
+    editRevision: lesson.editRevision + 1,
+  });
+  assert.equal((await call('POST', '/courses/en-forest/validate')).json().ok, true);
+  assert.equal((await call('POST', '/publication-plans')).statusCode, 201);
 });

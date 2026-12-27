@@ -338,3 +338,29 @@ test('translations: complete ones make a set visible in that locale, gaps are wa
   assert.ok(out.warnings.some((w) => w.id === 'en-a-2' && /устарел/.test(w.message)));
   assert.ok(!out.warnings.some((w) => w.id === 'en-a-1' && /устарел/.test(w.message)));
 });
+
+test('a placeholder picture, beep or cover blocks the release and names the culprit', () => {
+  const input = {
+    revision: 7,
+    languages: [language('en', 'active')],
+    courses: [
+      course('en-a', 'en', 'published', { coverAssetId: cover.id }),
+      course('en-d', 'en', 'draft', { coverAssetId: png.id }),
+    ],
+    lessons: [lesson('en-a-1', 'en-a'), lesson('en-d-1', 'en-d')],
+    assets,
+  };
+  assert.deepEqual(buildRelease({ ...input, fakeMedia: new Set() }).errors, []);
+  const out = buildRelease({ ...input, fakeMedia: new Set([png.id, wav.id, cover.id]) });
+  assert.equal(out.release, null);
+  // The draft set uses the same files, but it is not going out.
+  assert.deepEqual(
+    out.errors.map((e) => [e.entity, e.id, Object.keys(e.fieldErrors)]),
+    [
+      ['lesson', 'en-a-1', ['media.0.assetId', 'media.1.assetId']],
+      ['course', 'en-a', ['coverAssetId']],
+    ],
+  );
+  assert.match(out.errors[0]!.fieldErrors['media.0.assetId']![0]!, /fox-img.*картинки/);
+  assert.match(out.errors[0]!.fieldErrors['media.1.assetId']![0]!, /fox-audio.*озвучки/);
+});

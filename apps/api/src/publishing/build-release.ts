@@ -33,6 +33,8 @@ export type BuildInput = {
    * version once published never changes.
    */
   storedVersions?: ReadonlyMap<string, number>;
+  /** Assets that are the fake provider's placeholders (`fakeMediaIds`): they block a release. */
+  fakeMedia?: ReadonlySet<string>;
 };
 export type BuildOutput = {
   release: Release | null;
@@ -51,6 +53,23 @@ export const coverId = (course: Pick<CourseRow, 'id' | 'languageCode'>) => {
     : course.id;
   return `${stem || course.id}-cover`;
 };
+
+/** One error per placeholder picture or beep a lesson still uses. */
+function fakeMediaErrors(
+  document: LessonRow['document'],
+  fakeMedia: BuildInput['fakeMedia'],
+): FieldErrors {
+  const errors: FieldErrors = {};
+  document.media.forEach((media, index) => {
+    if (fakeMedia?.has(media.assetId))
+      errors[`media.${index}.assetId`] = [
+        media.kind === 'image'
+          ? `«${media.id}» — тестовая заглушка вместо картинки, замените файл`
+          : `«${media.id}» — тестовый писк вместо озвучки, замените файл`,
+      ];
+  });
+  return errors;
+}
 
 /** A set's translated title and description, only the filled ones. */
 function cardTexts(course: CourseRow): Pick<Catalog['courses'][number], 'texts'> {
@@ -128,6 +147,14 @@ export function buildRelease(input: BuildInput): BuildOutput {
       });
       return undefined;
     }
+    if (input.fakeMedia?.has(asset.id)) {
+      errors.push({
+        entity: 'course',
+        id: course.id,
+        fieldErrors: { coverAssetId: ['Обложка — тестовая заглушка, замените файл'] },
+      });
+      return undefined;
+    }
     return { id: coverId(course), kind: 'image' as const, path: mediaPath(asset.sha256, 'png') };
   };
 
@@ -178,8 +205,13 @@ export function buildRelease(input: BuildInput): BuildOutput {
         },
         input.assets,
       );
-      if (!built.lesson) {
-        errors.push({ entity: 'lesson', id: lesson.id, fieldErrors: built.fieldErrors });
+      const fake = fakeMediaErrors(lesson.document, input.fakeMedia);
+      if (!built.lesson || Object.keys(fake).length) {
+        errors.push({
+          entity: 'lesson',
+          id: lesson.id,
+          fieldErrors: { ...fake, ...built.fieldErrors },
+        });
         continue;
       }
       const hash = lessonHash(built.lesson);

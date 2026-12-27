@@ -1,12 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, cp, rm, readFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { mkdtemp, cp, rm, readFile, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { releaseSchema } from '@lingvohero/contracts';
 import seed from '../../../content/seed.json';
 import { buildApp } from './app';
 import { defaultContentRoot, publishRelease, readCatalog } from './content';
+import { fakePng } from './generation/fake-media';
 
 test('live publication adds languages/lessons and keeps old versions addressable', async (t) => {
   const root = await mkdtemp(join(tmpdir(), 'lingvo-content-'));
@@ -190,4 +192,21 @@ test('the catalog leaves out lessons with mechanics the app did not list', async
     cached.json().courses.map((c: { id: string }) => c.id),
     ['en-choice'],
   );
+});
+
+test('publishing from the command line refuses placeholder media', async (t) => {
+  const root = await mkdtemp(join(tmpdir(), 'lingvo-content-'));
+  t.after(async () => {
+    if (dirname(resolve(root)) !== resolve(tmpdir())) throw new Error('Unexpected test directory');
+    await rm(root, { recursive: true, force: true });
+  });
+  await cp(join(defaultContentRoot, 'media'), join(root, 'media'), { recursive: true });
+  const square = fakePng('ball');
+  const path = `/v1/media/${createHash('sha256').update(square).digest('hex')}.png`;
+  await writeFile(join(root, 'media', path.split('/').pop()!), square);
+  const release = releaseSchema.parse(seed);
+  release.lessons[0]!.media.find((m) => m.kind === 'image')!.path = path;
+  await assert.rejects(publishRelease(release, root, { rejectFakeMedia: true }), /Placeholder/);
+  await assert.rejects(readCatalog(root), /ENOENT/);
+  await publishRelease(releaseSchema.parse(seed), root, { rejectFakeMedia: true });
 });

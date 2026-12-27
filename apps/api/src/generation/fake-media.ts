@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import { deflateSync } from 'node:zlib';
+import { decodePng, type Raster } from './png.js';
 
 const crcTable = (() => {
   const table = new Uint32Array(256);
@@ -123,4 +124,72 @@ export function fakeWav(seed: string, durationMs = 600, sampleRate = 24_000): Bu
   header.write('data', 36, 'ascii');
   header.writeUInt32LE(data.length, 40);
   return Buffer.concat([header, data]);
+}
+
+/** The biggest file the fake provider makes, its 600 ms beep (the pictures are under 1 KB). */
+export const FAKE_MEDIA_MAX_BYTES = 44 + 24_000 * 0.6 * 2;
+
+/**
+ * Whether a file is a `fakePng` square or a `fakeWav` beep. Told by content, not provenance:
+ * placeholders once reached real sets through artifact reuse, recorded as made by the real
+ * model, and children saw striped squares instead of pictures. A re-encoded copy counts too.
+ */
+export function isFakeMedia(bytes: Buffer): boolean {
+  if (bytes.length > FAKE_MEDIA_MAX_BYTES) return false;
+  if (bytes.toString('ascii', 0, 4) === 'RIFF')
+    return bytes.length === FAKE_MEDIA_MAX_BYTES && isTwoTone(bytes.subarray(44));
+  try {
+    return isStriped(decodePng(bytes));
+  } catch {
+    return false; // a kind of PNG `fakePng` never writes
+  }
+}
+
+/** Exactly the diagonal two-shade stripes of `fakePng`. */
+function isStriped({ width, height, rgba }: Raster) {
+  if (width < 16 || height < 16) return false;
+  const dark = [rgba[0]!, rgba[1]!, rgba[2]!];
+  const light = dark.map((c) => Math.min(255, c + 24));
+  if (dark.every((c) => c === 255)) return false; // plain white: both shades would be the same
+  for (let y = 0; y < height; y += 1)
+    for (let x = 0; x < width; x += 1) {
+      const shade = (x + y) % 16 < 8 ? dark : light;
+      const o = (y * width + x) * 4;
+      if (rgba[o] !== shade[0] || rgba[o + 1] !== shade[1] || rgba[o + 2] !== shade[2])
+        return false;
+    }
+  return true;
+}
+
+/**
+ * Two steady tones and nothing else. Any sum of two sines obeys
+ * x[n+2] + x[n-2] = a·(x[n+1] + x[n-1]) + b·x[n]; fit a and b, then see what is left over
+ * (rounding for a beep, most of the signal for speech).
+ */
+function isTwoTone(data: Buffer) {
+  const x = new Int16Array(data.length / 2);
+  for (let i = 0; i < x.length; i += 1) x[i] = data.readInt16LE(i * 2);
+  // Skip the fade in and out.
+  const each = (visit: (u: number, v: number, y: number) => void) => {
+    for (let i = 500; i < x.length - 500; i += 1)
+      visit(x[i + 1]! + x[i - 1]!, x[i]!, x[i + 2]! + x[i - 2]!);
+  };
+  let [uu, uv, vv, uy, vy, yy] = [0, 0, 0, 0, 0, 0];
+  each((u, v, y) => {
+    uu += u * u;
+    uv += u * v;
+    vv += v * v;
+    uy += u * y;
+    vy += v * y;
+    yy += y * y;
+  });
+  const det = uu * vv - uv * uv;
+  if (!det || !yy) return false; // silence
+  const a = (uy * vv - vy * uv) / det;
+  const b = (vy * uu - uy * uv) / det;
+  let rest = 0;
+  each((u, v, y) => {
+    rest += (y - a * u - b * v) ** 2;
+  });
+  return Math.sqrt(rest / yy) < 0.005;
 }
