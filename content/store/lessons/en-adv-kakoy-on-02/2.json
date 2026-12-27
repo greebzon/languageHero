@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-kakoy-on-02",
+  "version": 2,
+  "language": "en",
+  "title": "Играем с цветами",
+  "presentation": {
+    "intro": "Тим говорит: «Цвета помогают описать мир: найди red, green, yellow и blue!»",
+    "completionTitle": "Цветная победа!",
+    "completionMessage": "У тебя получилось! Теперь ты можешь назвать цвет знакомого предмета или зверя по-английски."
+  },
+  "texts": {
+    "en": {
+      "title": "Let's Play with Colors",
+      "presentation": {
+        "intro": "Tim says: “Colors help you describe the world: find red, green, yellow, and blue!”",
+        "completionTitle": "Colorful Win!",
+        "completionMessage": "You did it! Now you can say the color of a familiar thing or animal in English."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Read the meaning and choose the word.",
+          "hint": "Remember the color of the sun."
+        },
+        "ex-2": {
+          "prompt": "Tim asks about an apple. Choose the answer.",
+          "hint": "Listen to Tim's question: he wants to know the color."
+        },
+        "ex-3": {
+          "prompt": "Choose the word for the gap.",
+          "hint": "It is the color of grass and leaves."
+        },
+        "ex-4": {
+          "prompt": "Tim talks about a fish. Choose the answer.",
+          "hint": "Tim wants to know the fish's color."
+        },
+        "ex-5": {
+          "prompt": "Listen to the word and choose the first letter.",
+          "hint": "Say the word and listen for the very first sound."
+        },
+        "ex-6": {
+          "prompt": "Listen to the word and choose the picture.",
+          "hint": "Tap the picture that matches the word."
+        }
+      },
+      "words": {
+        "red": {
+          "translation": "red"
+        },
+        "blue": {
+          "translation": "blue"
+        },
+        "fish": {
+          "translation": "fish"
+        },
+        "apple": {
+          "translation": "apple"
+        },
+        "green": {
+          "translation": "green"
+        },
+        "yellow": {
+          "translation": "yellow"
+        }
+      }
+    },
+    "he": {
+      "title": "משחקים עם צבעים",
+      "presentation": {
+        "intro": "טים אומר: ״צבעים עוזרים לתאר את העולם: למצוא red, green, yellow ו-blue!״",
+        "completionTitle": "ניצחון צבעוני!",
+        "completionMessage": "הצלחת! עכשיו אפשר לומר באנגלית את הצבע של חפץ או חיה מוכרים."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "לקרוא את הפירוש ולבחור את המילה.",
+          "hint": "להיזכר בצבע של השמש."
+        },
+        "ex-2": {
+          "prompt": "טים שואל על תפוח. לבחור את התשובה.",
+          "hint": "להקשיב לשאלה של טים: הוא רוצה לדעת את הצבע."
+        },
+        "ex-3": {
+          "prompt": "לבחור מילה למקום הריק.",
+          "hint": "זה הצבע של דשא ועלים."
+        },
+        "ex-4": {
+          "prompt": "טים מדבר על דג. לבחור את התשובה.",
+          "hint": "טים רוצה לדעת את הצבע של הדג."
+        },
+        "ex-5": {
+          "prompt": "להקשיב למילה ולבחור את האות הראשונה.",
+          "hint": "לומר את המילה ולהקשיב לצליל הראשון."
+        },
+        "ex-6": {
+          "prompt": "להקשיב למילה ולבחור את התמונה.",
+          "hint": "ללחוץ על התמונה שמתאימה למילה."
+        }
+      },
+      "words": {
+        "red": {
+          "translation": "אדום"
+        },
+        "blue": {
+          "translation": "כחול"
+        },
+        "fish": {
+          "translation": "דג"
+        },
+        "apple": {
+          "translation": "תפוח"
+        },
+        "green": {
+          "translation": "ירוק"
+        },
+        "yellow": {
+          "translation": "צהוב"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "red",
+      "text": "red",
+      "spelling": "red",
+      "translation": "красный",
+      "imageId": "red-image",
+      "audioId": "red-audio"
+    },
+    {
+      "id": "green",
+      "text": "green",
+      "spelling": "green",
+      "translation": "зелёный",
+      "imageId": "green-image",
+      "audioId": "green-audio"
+    },
+    {
+      "id": "yellow",
+      "text": "yellow",
+      "spelling": "yellow",
+      "translation": "жёлтый",
+      "imageId": "yellow-image",
+      "audioId": "yellow-audio"
+    },
+    {
+      "id": "blue",
+      "text": "blue",
+      "spelling": "blue",
+      "translation": "синий",
+      "imageId": "blue-image",
+      "audioId": "blue-audio"
+    },
+    {
+      "id": "apple",
+      "text": "apple",
+      "spelling": "apple",
+      "translation": "яблоко",
+      "imageId": "apple-image",
+      "audioId": "apple-audio"
+    },
+    {
+      "id": "fish",
+      "text": "fish",
+      "spelling": "fish",
+      "translation": "рыба",
+      "imageId": "fish-image",
+      "audioId": "fish-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "red-image",
+      "path": "/v1/media/25ede5fb9ec901be1d48b587dcc310c0d828e1c606822252e0ec9193f780c888.png",
+      "kind": "image"
+    },
+    {
+      "id": "red-audio",
+      "path": "/v1/media/9e7acf5d6618fcc270ae66f43069678193bb710b4d85b6c100faba0cd1408c6e.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "green-image",
+      "path": "/v1/media/da10e4d6e57690f85dcb1d70fab94e80514fe663b638e6be018695409c9a67f5.png",
+      "kind": "image"
+    },
+    {
+      "id": "green-audio",
+      "path": "/v1/media/247ab4e0eba9c48a6d022061321a6f0a1f333c2755fc8538aa11b53fa5e5999d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "yellow-image",
+      "path": "/v1/media/3ce5524e11b42315531b203dac774bd7474923f76dc3153ee9c6e6794f082510.png",
+      "kind": "image"
+    },
+    {
+      "id": "yellow-audio",
+      "path": "/v1/media/348bb02534a84bc813835629016a52733d28fcaa2f788ddc02e87a9db191364c.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "blue-image",
+      "path": "/v1/media/d22a8115d03583f1e8834558b111c0b50d043fa92dbca30768512aa01580a8c8.png",
+      "kind": "image"
+    },
+    {
+      "id": "blue-audio",
+      "path": "/v1/media/080af5533b73bdd57f425d4b813ad59df9f0ae79bc5270b4005c8d60c639b4d5.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "apple-image",
+      "path": "/v1/media/7a84e7a212b070bdd3c0cf8d658050757dab7d873cf72dadedb5bfe9fd986e99.png",
+      "kind": "image"
+    },
+    {
+      "id": "apple-audio",
+      "path": "/v1/media/4d8847c3a3520a72ad2eb4e2a452d52bc9e1c28c339988783af9da63b48525f7.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "fish-image",
+      "path": "/v1/media/0913401706aca51c9865d2b4b1ad31d19a4f665f1c7f60954b6dfee0dd973c6f.png",
+      "kind": "image"
+    },
+    {
+      "id": "fish-audio",
+      "path": "/v1/media/5874895137bab683097569f46a68dc170eaf214136c926a20ce9a440e3ae6a56.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-1-audio",
+      "path": "/v1/media/ae1454f17bc4d6ca434030d346863835fd6455e9106a9818ac0339d1fefd7be2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-2-audio",
+      "path": "/v1/media/91398d19a72c72cd937e9abc5470be7ca1d6c84988d799d73573498af4aa4101.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-3-audio",
+      "path": "/v1/media/ab39d254538051a95e2345560862392647e2b92b6ae25097852081e387f75a63.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-4-audio",
+      "path": "/v1/media/0a3439acf6642645fe139528c74e8a2388e6a1d2af4c8e0bff61e0e94c517d4b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-1-audio",
+      "path": "/v1/media/dde8f2787e5d7b59269fe04f790cef1000a8effab08baf7eed08a455217213b9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-1-audio",
+      "path": "/v1/media/ec7c081e460106b34fbd3579af34c6ac88c84e0e99dd6b32ae604e2649a07b8a.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-2-audio",
+      "path": "/v1/media/afd2a9f8877cfb0c2874c52875a72a5640050ad5fd541480844ef9dd24b9581d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-3-audio",
+      "path": "/v1/media/ea9fbbab466f9c915207581c0e3f9d88c28640cb7083929fe41c33f111ed3379.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-4-audio",
+      "path": "/v1/media/f6a5ec231858ee18538446fb01d1a4eb4b9de1bf5dcf6afc6d23c532fdd8ff68.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Прочитай перевод и выбери слово.",
+      "hint": "Вспомни цвет солнца.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "translation",
+          "wordId": "yellow"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "green",
+          "wordId": "green"
+        },
+        {
+          "id": "red",
+          "wordId": "red"
+        },
+        {
+          "id": "blue",
+          "wordId": "blue"
+        },
+        {
+          "id": "yellow",
+          "wordId": "yellow"
+        }
+      ],
+      "answerId": "yellow"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Тим спрашивает про яблоко. Выбери ответ.",
+      "hint": "Слушай вопрос Тима: он хочет узнать цвет.",
+      "type": "dialogue",
+      "question": "What colour is the apple?",
+      "audioId": "ex-1-line-1-audio",
+      "replies": [
+        {
+          "id": "r1",
+          "text": "It is red.",
+          "audioId": "ex-1-line-2-audio"
+        },
+        {
+          "id": "r2",
+          "text": "I see a fish.",
+          "audioId": "ex-1-line-3-audio"
+        },
+        {
+          "id": "r3",
+          "text": "It is a fish.",
+          "audioId": "ex-1-line-4-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "apple"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Это цвет травы и листьев.",
+      "type": "fill-gap",
+      "before": "I see a",
+      "after": "fish.",
+      "options": [
+        {
+          "id": "green",
+          "text": "green",
+          "wordId": "green"
+        },
+        {
+          "id": "blue",
+          "text": "blue",
+          "wordId": "blue"
+        },
+        {
+          "id": "yellow",
+          "text": "yellow",
+          "wordId": "yellow"
+        },
+        {
+          "id": "red",
+          "text": "red",
+          "wordId": "red"
+        }
+      ],
+      "answerId": "green",
+      "audioId": "ex-2-line-1-audio"
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Тим говорит о рыбке. Выбери ответ.",
+      "hint": "Тим хочет узнать цвет рыбки.",
+      "type": "dialogue",
+      "question": "What colour is the fish?",
+      "audioId": "ex-6-line-1-audio",
+      "replies": [
+        {
+          "id": "r3",
+          "text": "It is an apple.",
+          "audioId": "ex-6-line-4-audio"
+        },
+        {
+          "id": "r2",
+          "text": "I see an apple.",
+          "audioId": "ex-6-line-3-audio"
+        },
+        {
+          "id": "r1",
+          "text": "It is blue.",
+          "audioId": "ex-6-line-2-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "fish"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Послушай слово и выбери первую букву.",
+      "hint": "Произнеси слово и послушай самый первый звук.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "apple"
+        },
+        {
+          "view": "audio",
+          "wordId": "apple"
+        }
+      ],
+      "as": "letter",
+      "options": [
+        {
+          "id": "l3",
+          "letter": "r"
+        },
+        {
+          "id": "l2",
+          "letter": "f"
+        },
+        {
+          "id": "l1",
+          "letter": "a"
+        }
+      ],
+      "answerId": "l1"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Послушай слово и выбери картинку.",
+      "hint": "Нажми на картинку, которая подходит к слову.",
+      "type": "listen-and-select",
+      "wordId": "blue",
+      "choices": [
+        "red",
+        "green",
+        "yellow",
+        "blue"
+      ]
+    }
+  ]
+}

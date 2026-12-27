@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-skolko-02",
+  "version": 2,
+  "language": "en",
+  "title": "Пять и знакомые вещи",
+  "presentation": {
+    "intro": "Смотри, сколько находок у Тима! Давай посчитаем их вместе: яблоки, мячи и котов.",
+    "completionTitle": "Счёт идёт легко!",
+    "completionMessage": "Отлично! Ты говоришь five и считаешь cat, apple и ball. Числа помогают рассказывать о вещах вокруг тебя."
+  },
+  "texts": {
+    "en": {
+      "title": "Five and Familiar Things",
+      "presentation": {
+        "intro": "Look how many things Tim has found! Let's count them together: apples, balls, and cats.",
+        "completionTitle": "Counting Is Easy!",
+        "completionMessage": "Great! You can say five and count cat, apple, and ball. Numbers help you talk about things around you."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Read the translation and choose the word.",
+          "hint": "You say this word when you count to five."
+        },
+        "ex-2": {
+          "prompt": "Answer Tim in English.",
+          "hint": "Tim asks how many apples there are. Count them."
+        },
+        "ex-3": {
+          "prompt": "Choose the word for the gap.",
+          "hint": "Count the balls in the sentence."
+        },
+        "ex-4": {
+          "prompt": "Answer Tim in English.",
+          "hint": "Tim asks how many cats there are. Count them."
+        },
+        "ex-5": {
+          "prompt": "Choose the first letter of the word.",
+          "hint": "Listen to the word and find the sound at the start."
+        },
+        "ex-6": {
+          "prompt": "Listen and choose the picture.",
+          "hint": "Listen carefully: Tim says one word."
+        }
+      },
+      "words": {
+        "cat": {
+          "translation": "cat"
+        },
+        "ball": {
+          "translation": "ball"
+        },
+        "five": {
+          "translation": "five"
+        },
+        "apple": {
+          "translation": "apple"
+        }
+      }
+    },
+    "he": {
+      "title": "חמש ודברים מוכרים",
+      "presentation": {
+        "intro": "תראו כמה דברים טים מצא! בואו נספור יחד: תפוחים, כדורים וחתולים.",
+        "completionTitle": "קל לספור!",
+        "completionMessage": "כל הכבוד! אפשר לומר five ולספור cat, apple ו-ball. מספרים עוזרים לדבר על דברים סביבנו."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "לקרוא את התרגום ולבחור את המילה.",
+          "hint": "אומרים את המילה הזאת כשסופרים עד חמש."
+        },
+        "ex-2": {
+          "prompt": "לענות לטים באנגלית.",
+          "hint": "טים שואל כמה תפוחים יש. לספור אותם."
+        },
+        "ex-3": {
+          "prompt": "לבחור מילה למקום הריק.",
+          "hint": "לספור את הכדורים במשפט."
+        },
+        "ex-4": {
+          "prompt": "לענות לטים באנגלית.",
+          "hint": "טים שואל כמה חתולים יש. לספור אותם."
+        },
+        "ex-5": {
+          "prompt": "לבחור את האות הראשונה של המילה.",
+          "hint": "להקשיב למילה ולמצוא את הצליל בהתחלה."
+        },
+        "ex-6": {
+          "prompt": "להקשיב ולבחור את התמונה.",
+          "hint": "להקשיב טוב: טים אומר מילה אחת."
+        }
+      },
+      "words": {
+        "cat": {
+          "translation": "חתול"
+        },
+        "ball": {
+          "translation": "כדור"
+        },
+        "five": {
+          "translation": "חמש"
+        },
+        "apple": {
+          "translation": "תפוח"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "five",
+      "text": "five",
+      "spelling": "five",
+      "translation": "пять",
+      "imageId": "five-image",
+      "audioId": "five-audio"
+    },
+    {
+      "id": "cat",
+      "text": "cat",
+      "spelling": "cat",
+      "translation": "кот",
+      "imageId": "cat-image",
+      "audioId": "cat-audio"
+    },
+    {
+      "id": "apple",
+      "text": "apple",
+      "spelling": "apple",
+      "translation": "яблоко",
+      "imageId": "apple-image",
+      "audioId": "apple-audio"
+    },
+    {
+      "id": "ball",
+      "text": "ball",
+      "spelling": "ball",
+      "translation": "мяч",
+      "imageId": "ball-image",
+      "audioId": "ball-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "five-image",
+      "path": "/v1/media/bf867904838b459ea12ac10169be9fb95d33f9c93fa4ec5dc90d54bf6b388c8b.png",
+      "kind": "image"
+    },
+    {
+      "id": "five-audio",
+      "path": "/v1/media/28c83ce111db7d1233b4a1df78b1d28aed42af024b2e30ada2bc15879ce6ec92.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "cat-image",
+      "path": "/v1/media/9734528f6177a11672458fa4f64dc5c6407f8aed8a3b50c1a42c2ea7c26ecb9d.png",
+      "kind": "image"
+    },
+    {
+      "id": "cat-audio",
+      "path": "/v1/media/bbe910295fe419aa0ed89e700c92e6c862484e2d27ee8849a8c5025157fc0034.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "apple-image",
+      "path": "/v1/media/7a84e7a212b070bdd3c0cf8d658050757dab7d873cf72dadedb5bfe9fd986e99.png",
+      "kind": "image"
+    },
+    {
+      "id": "apple-audio",
+      "path": "/v1/media/4d8847c3a3520a72ad2eb4e2a452d52bc9e1c28c339988783af9da63b48525f7.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ball-image",
+      "path": "/v1/media/7ded84b1b904ec433c6ed373ce08edde850335003a7634dc419a24f7dbf04f33.png",
+      "kind": "image"
+    },
+    {
+      "id": "ball-audio",
+      "path": "/v1/media/33442c5e28d780104610e5de3140f6bdae0d03cff79879e788e459a9e657d6b8.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-1-audio",
+      "path": "/v1/media/137ad4da11ecd13f9af000c584c49bde84419872fbf1cc6d83cf07439c6a6ec2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-2-audio",
+      "path": "/v1/media/f0e07ddc21a63717c0d4dad1cefc3b9b45c06af234823749e29f00256372b1b6.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-3-audio",
+      "path": "/v1/media/0b62850547674f74dbe08a5537bd5aa725734a258a3bf072fc1e901e1662376b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-4-audio",
+      "path": "/v1/media/3fa23cafcc1fe8f6db871281eb446ab2496fceda3a2ba77c0b0abc79a8a97d84.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-1-audio",
+      "path": "/v1/media/549c55cbdbcad13b61d71833801497001df2c2fd3e917a5036809673655189fa.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-1-audio",
+      "path": "/v1/media/d2fa374878b43b551e9bf4983535a9383c3f5502833c2174ba3628009438e199.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-2-audio",
+      "path": "/v1/media/602f5bfe73234925276528f64a480c7cb27ad8836a1d4e01e3e4cbd60a893c03.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-3-audio",
+      "path": "/v1/media/951fa1dc829bc5d40515bfd0b874e56a10cd28d578d22d9f558e9e9e5a217193.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-4-audio",
+      "path": "/v1/media/fe854e6bb9cd9819f177854c35451bc6289a03c1b42543a21ca029df8d84a5f1.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Прочитай перевод и выбери слово.",
+      "hint": "Это слово называют, когда считают до пяти.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "translation",
+          "wordId": "five"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "five",
+          "wordId": "five"
+        },
+        {
+          "id": "cat",
+          "wordId": "cat"
+        },
+        {
+          "id": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "apple",
+          "wordId": "apple"
+        }
+      ],
+      "answerId": "five"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Ответь Тиму по-английски.",
+      "hint": "Тим спрашивает, сколько яблок. Посчитай их.",
+      "type": "dialogue",
+      "question": "How many apples?",
+      "audioId": "ex-6-line-1-audio",
+      "replies": [
+        {
+          "id": "r2",
+          "text": "It is a cat.",
+          "audioId": "ex-6-line-3-audio"
+        },
+        {
+          "id": "r3",
+          "text": "I see a ball.",
+          "audioId": "ex-6-line-4-audio"
+        },
+        {
+          "id": "r1",
+          "text": "Five apples.",
+          "audioId": "ex-6-line-2-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "apple"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Посчитай мячи в предложении.",
+      "type": "fill-gap",
+      "before": "I see five",
+      "after": ".",
+      "options": [
+        {
+          "id": "cat",
+          "text": "cat",
+          "wordId": "cat"
+        },
+        {
+          "id": "ball",
+          "text": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "five",
+          "text": "five",
+          "wordId": "five"
+        },
+        {
+          "id": "apple",
+          "text": "apple",
+          "wordId": "apple"
+        }
+      ],
+      "answerId": "ball",
+      "audioId": "ex-2-line-1-audio"
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Ответь Тиму по-английски.",
+      "hint": "Тим спрашивает, сколько котов. Посчитай их.",
+      "type": "dialogue",
+      "question": "How many cats?",
+      "audioId": "ex-1-line-1-audio",
+      "replies": [
+        {
+          "id": "r2",
+          "text": "It is a ball.",
+          "audioId": "ex-1-line-3-audio"
+        },
+        {
+          "id": "r1",
+          "text": "Five cats.",
+          "audioId": "ex-1-line-2-audio"
+        },
+        {
+          "id": "r3",
+          "text": "I see an apple.",
+          "audioId": "ex-1-line-4-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "cat"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Выбери первую букву слова.",
+      "hint": "Послушай слово и найди звук в самом начале.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "cat"
+        },
+        {
+          "view": "audio",
+          "wordId": "cat"
+        }
+      ],
+      "as": "letter",
+      "options": [
+        {
+          "id": "l2",
+          "letter": "b"
+        },
+        {
+          "id": "l1",
+          "letter": "c"
+        },
+        {
+          "id": "l3",
+          "letter": "p"
+        }
+      ],
+      "answerId": "l1"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Послушай и выбери картинку.",
+      "hint": "Слушай внимательно: Тим произносит одно слово.",
+      "type": "listen-and-select",
+      "wordId": "apple",
+      "choices": [
+        "cat",
+        "apple",
+        "five",
+        "ball"
+      ]
+    }
+  ]
+}

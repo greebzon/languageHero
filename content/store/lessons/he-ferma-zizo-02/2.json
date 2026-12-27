@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 2,
+  "id": "he-ferma-zizo-02",
+  "version": 2,
+  "language": "he",
+  "title": "Урок 2: Ферма",
+  "presentation": {
+    "intro": "Тим приглашает в урок 2!",
+    "completionTitle": "Урок 2 пройден",
+    "completionMessage": "Ты справился, Тим гордится тобой!"
+  },
+  "texts": {
+    "en": {
+      "title": "Lesson 2: Farm",
+      "presentation": {
+        "intro": "Tim invites you to Lesson 2!",
+        "completionTitle": "Lesson 2 Complete",
+        "completionMessage": "You did it! Tim is proud of you!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen and choose 1",
+          "hint": "This word starts with ב"
+        },
+        "ex-2": {
+          "prompt": "Find the pairs 2",
+          "hint": "Match the word to the picture"
+        },
+        "ex-3": {
+          "prompt": "Build the word 3",
+          "hint": "Start with the first letter"
+        },
+        "ex-4": {
+          "prompt": "Listen and choose 4",
+          "hint": "This word starts with כ"
+        },
+        "ex-5": {
+          "prompt": "Find the pairs 5",
+          "hint": "Match the word to the picture"
+        },
+        "ex-6": {
+          "prompt": "Build the word 6",
+          "hint": "Start with the first letter"
+        }
+      },
+      "words": {
+        "egg": {
+          "translation": "egg"
+        },
+        "hat": {
+          "translation": "hat"
+        },
+        "fish": {
+          "translation": "fish"
+        },
+        "goat": {
+          "translation": "goat"
+        }
+      }
+    },
+    "he": {
+      "title": "שיעור 2: חווה",
+      "presentation": {
+        "intro": "טים מזמין לשיעור 2!",
+        "completionTitle": "שיעור 2 הושלם",
+        "completionMessage": "כל הכבוד! טים גאה בך!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב ולבחור 1",
+          "hint": "המילה מתחילה באות ב"
+        },
+        "ex-2": {
+          "prompt": "למצוא זוגות 2",
+          "hint": "לחבר את המילה לתמונה"
+        },
+        "ex-3": {
+          "prompt": "לבנות את המילה 3",
+          "hint": "להתחיל באות הראשונה"
+        },
+        "ex-4": {
+          "prompt": "להקשיב ולבחור 4",
+          "hint": "המילה מתחילה באות כ"
+        },
+        "ex-5": {
+          "prompt": "למצוא זוגות 5",
+          "hint": "לחבר את המילה לתמונה"
+        },
+        "ex-6": {
+          "prompt": "לבנות את המילה 6",
+          "hint": "להתחיל באות הראשונה"
+        }
+      },
+      "words": {
+        "egg": {
+          "translation": "ביצה"
+        },
+        "hat": {
+          "translation": "כובע"
+        },
+        "fish": {
+          "translation": "דג"
+        },
+        "goat": {
+          "translation": "עז"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "egg",
+      "text": "ביצה",
+      "spelling": "ביצה",
+      "translation": "Перевод egg",
+      "imageId": "egg-image",
+      "audioId": "egg-audio"
+    },
+    {
+      "id": "fish",
+      "text": "דג",
+      "spelling": "דג",
+      "translation": "Перевод fish",
+      "imageId": "fish-image",
+      "audioId": "fish-audio"
+    },
+    {
+      "id": "goat",
+      "text": "עז",
+      "spelling": "עז",
+      "translation": "Перевод goat",
+      "imageId": "goat-image",
+      "audioId": "goat-audio"
+    },
+    {
+      "id": "hat",
+      "text": "כובע",
+      "spelling": "כובע",
+      "translation": "Перевод hat",
+      "imageId": "hat-image",
+      "audioId": "hat-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "egg-image",
+      "path": "/v1/media/67928dee7e3a22a5334625fece2a34751a35e00893e60f5b16ebbec6408f34c9.png",
+      "kind": "image"
+    },
+    {
+      "id": "egg-audio",
+      "path": "/v1/media/12f218eac0818596fc31c7dc693bc1b49e7fca5d1e7aec8da1f52be5e7d2e3f9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "fish-image",
+      "path": "/v1/media/0913401706aca51c9865d2b4b1ad31d19a4f665f1c7f60954b6dfee0dd973c6f.png",
+      "kind": "image"
+    },
+    {
+      "id": "fish-audio",
+      "path": "/v1/media/f11f2d61c09de82948b521f4095687cde416ab7707b96db23388817a1ca9229a.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "goat-image",
+      "path": "/v1/media/74e6b0db55928966b6b8cefe337b35109a34fe9b41e5720c13cfc6f3962be715.png",
+      "kind": "image"
+    },
+    {
+      "id": "goat-audio",
+      "path": "/v1/media/d80f5034a4f87153de0586bb6c5e0f84f2f7a4c64c515e9438996b9194e50be4.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "hat-image",
+      "path": "/v1/media/f2a5476f32ae4cc4a208bbcc1fd00921cfc9f0ce2650cf9bfb1f3ac7ae4ef7e4.png",
+      "kind": "image"
+    },
+    {
+      "id": "hat-audio",
+      "path": "/v1/media/23fdf0626e0ccf8b8323a0df3c3169f4231cbf303ba28757807bed150eb147e3.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай и выбери 1",
+      "hint": "Это слово начинается на «ב»",
+      "type": "listen-and-select",
+      "wordId": "egg",
+      "choices": [
+        "fish",
+        "egg"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Найди пары 2",
+      "hint": "Соедини слово с картинкой",
+      "type": "match-pairs",
+      "wordIds": [
+        "fish",
+        "egg",
+        "goat"
+      ],
+      "imageOrder": [
+        "egg",
+        "goat",
+        "fish"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово 3",
+      "hint": "Начни с первой буквы",
+      "type": "build-word",
+      "wordId": "goat",
+      "tiles": [
+        {
+          "id": "t1",
+          "letter": "ע"
+        },
+        {
+          "id": "t4",
+          "letter": "כ"
+        },
+        {
+          "id": "t3",
+          "letter": "ב"
+        },
+        {
+          "id": "t2",
+          "letter": "ז"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай и выбери 4",
+      "hint": "Это слово начинается на «כ»",
+      "type": "listen-and-select",
+      "wordId": "hat",
+      "choices": [
+        "hat",
+        "egg"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Найди пары 5",
+      "hint": "Соедини слово с картинкой",
+      "type": "match-pairs",
+      "wordIds": [
+        "egg",
+        "fish",
+        "goat"
+      ],
+      "imageOrder": [
+        "egg",
+        "fish",
+        "goat"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово 6",
+      "hint": "Начни с первой буквы",
+      "type": "build-word",
+      "wordId": "fish",
+      "tiles": [
+        {
+          "id": "t3",
+          "letter": "ה"
+        },
+        {
+          "id": "t4",
+          "letter": "ו"
+        },
+        {
+          "id": "t2",
+          "letter": "ג"
+        },
+        {
+          "id": "t1",
+          "letter": "ד"
+        }
+      ]
+    }
+  ]
+}

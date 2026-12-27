@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-moy-den-02",
+  "version": 2,
+  "language": "en",
+  "title": "Игра с мячом",
+  "presentation": {
+    "intro": "Тим-лисёнок говорит: «Сначала wash, а потом play! Найди мяч и помоги мне составить фразы.»",
+    "completionTitle": "Весёлая игра!",
+    "completionMessage": "У тебя получилось! Ты знаешь слова play, wash и ball. Теперь можно рассказать о весёлой игре днём!"
+  },
+  "texts": {
+    "en": {
+      "title": "Ball Game",
+      "presentation": {
+        "intro": "Tim the fox says: “First wash, then play! Find the ball and help me make sentences.”",
+        "completionTitle": "Fun Game!",
+        "completionMessage": "You did it! You know the words play, wash and ball. Now you can tell about a fun game in the daytime!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen and choose the picture.",
+          "hint": "Tim: Listen to the whole word."
+        },
+        "ex-2": {
+          "prompt": "Choose a word for the gap.",
+          "hint": "Tim: First make your hands clean."
+        },
+        "ex-3": {
+          "prompt": "Answer Tim in English.",
+          "hint": "Tim: Say which toy you play with."
+        },
+        "ex-4": {
+          "prompt": "Choose a word for the gap.",
+          "hint": "Tim: Remember what you play with in the daytime."
+        },
+        "ex-5": {
+          "prompt": "Read the word and choose the picture.",
+          "hint": "Tim: Find the round toy for playing."
+        },
+        "ex-6": {
+          "prompt": "Choose the first letter of the word.",
+          "hint": "Tim: The word starts with the sound [w]."
+        }
+      },
+      "words": {
+        "ball": {
+          "translation": "a ball"
+        },
+        "play": {
+          "translation": "to play"
+        },
+        "wash": {
+          "translation": "to wash"
+        }
+      }
+    },
+    "he": {
+      "title": "משחק בכדור",
+      "presentation": {
+        "intro": "טים השועל אומר: «קודם wash, ואז play! למצוא את הכדור ולעזור לי לבנות משפטים.»",
+        "completionTitle": "משחק כיפי!",
+        "completionMessage": "הצלחת! המילים play, wash ו-ball כבר מוכרות. עכשיו אפשר לספר על משחק כיפי ביום!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב ולבחור את התמונה.",
+          "hint": "טים: להקשיב למילה עד הסוף."
+        },
+        "ex-2": {
+          "prompt": "לבחור מילה לחסר.",
+          "hint": "טים: קודם לעשות את הידיים נקיות."
+        },
+        "ex-3": {
+          "prompt": "לענות לטים באנגלית.",
+          "hint": "טים: לומר עם איזה צעצוע משחקים."
+        },
+        "ex-4": {
+          "prompt": "לבחור מילה לחסר.",
+          "hint": "טים: להיזכר עם מה משחקים ביום."
+        },
+        "ex-5": {
+          "prompt": "לקרוא את המילה ולבחור את התמונה.",
+          "hint": "טים: למצוא צעצוע עגול למשחק."
+        },
+        "ex-6": {
+          "prompt": "לבחור את האות הראשונה של המילה.",
+          "hint": "טים: המילה מתחילה בצליל [w]."
+        }
+      },
+      "words": {
+        "ball": {
+          "translation": "כדור"
+        },
+        "play": {
+          "translation": "לשחק"
+        },
+        "wash": {
+          "translation": "לרחוץ"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "play",
+      "text": "Play",
+      "spelling": "play",
+      "translation": "играть",
+      "imageId": "play-image",
+      "audioId": "play-audio"
+    },
+    {
+      "id": "wash",
+      "text": "Wash",
+      "spelling": "wash",
+      "translation": "мыть",
+      "imageId": "wash-image",
+      "audioId": "wash-audio"
+    },
+    {
+      "id": "ball",
+      "text": "A ball",
+      "spelling": "ball",
+      "translation": "мяч",
+      "imageId": "ball-image",
+      "audioId": "ball-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "play-image",
+      "path": "/v1/media/34443f65d0d8deee5369458a6e6f2cf95497dbd054083b7f73842694c21a79b0.png",
+      "kind": "image"
+    },
+    {
+      "id": "play-audio",
+      "path": "/v1/media/549da22fa4ce1e4d35fbf6bbd40ac06c0145afb97441a2c246995ad0c8cf4b4f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "wash-image",
+      "path": "/v1/media/b2acdf010064ee6e08cf25976197fa9cb5cec5dc3dbd5724a2b9b6a3c53215a4.png",
+      "kind": "image"
+    },
+    {
+      "id": "wash-audio",
+      "path": "/v1/media/7c9e949b606924ac59a927a25bc3a86ad8d26cb631879f9c5bd18ff20d0053c8.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ball-image",
+      "path": "/v1/media/7ded84b1b904ec433c6ed373ce08edde850335003a7634dc419a24f7dbf04f33.png",
+      "kind": "image"
+    },
+    {
+      "id": "ball-audio",
+      "path": "/v1/media/da3dd8d2b19f897506cb07e7937db88687efaac073bf5e7be2aed3e119691033.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-1-audio",
+      "path": "/v1/media/334c87b5be7babea23f4c8ff52554879788ce6e78a19ea8cde21a46436f13f41.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-2-audio",
+      "path": "/v1/media/a16d5ae47e2c3d2380a5dce736212628ae1a52ca4e764ac36e2338d3cb19acc8.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-3-audio",
+      "path": "/v1/media/e1dfbadeddef6a1ce9cea9232d91a1c16516c4c816c70e38e90da422ea326e3e.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-4-audio",
+      "path": "/v1/media/342aacfdba068ee6dc9aa62593723b061e971a85b60bddbc4bae915b73094d80.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-1-audio",
+      "path": "/v1/media/50a0e9dc51121f6a0ded960e0ac436a3ed81147057d2f543275c803e0f070d7e.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-1-audio",
+      "path": "/v1/media/dec8568983f84e7b7e185553fff143573dc2b6802ff49331e97090559acb4268.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай и выбери картинку.",
+      "hint": "Тим: Слушай слово до конца.",
+      "type": "listen-and-select",
+      "wordId": "play",
+      "choices": [
+        "ball",
+        "play",
+        "wash"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Тим: Сначала сделай руки чистыми.",
+      "type": "fill-gap",
+      "before": "I",
+      "after": "my hands.",
+      "options": [
+        {
+          "id": "ball",
+          "text": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "wash",
+          "text": "wash",
+          "wordId": "wash"
+        },
+        {
+          "id": "play",
+          "text": "play",
+          "wordId": "play"
+        }
+      ],
+      "answerId": "wash",
+      "audioId": "ex-2-line-1-audio"
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Ответь Тиму по-английски.",
+      "hint": "Тим: Скажи, с какой игрушкой ты играешь.",
+      "type": "dialogue",
+      "question": "What do you play with?",
+      "audioId": "ex-1-line-1-audio",
+      "replies": [
+        {
+          "id": "r3",
+          "text": "I go to bed.",
+          "audioId": "ex-1-line-4-audio"
+        },
+        {
+          "id": "r2",
+          "text": "I wash my hands.",
+          "audioId": "ex-1-line-3-audio"
+        },
+        {
+          "id": "r1",
+          "text": "I play with a ball.",
+          "audioId": "ex-1-line-2-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "ball"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Тим: Вспомни, чем ты играешь днём.",
+      "type": "fill-gap",
+      "before": "I play with a",
+      "after": ".",
+      "options": [
+        {
+          "id": "ball",
+          "text": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "play",
+          "text": "play",
+          "wordId": "play"
+        },
+        {
+          "id": "wash",
+          "text": "wash",
+          "wordId": "wash"
+        }
+      ],
+      "answerId": "ball",
+      "audioId": "ex-6-line-1-audio"
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Прочитай слово и выбери картинку.",
+      "hint": "Тим: Найди круглую игрушку для игры.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "text",
+          "wordId": "ball"
+        }
+      ],
+      "as": "image",
+      "options": [
+        {
+          "id": "wash",
+          "wordId": "wash"
+        },
+        {
+          "id": "play",
+          "wordId": "play"
+        },
+        {
+          "id": "ball",
+          "wordId": "ball"
+        }
+      ],
+      "answerId": "ball"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Выбери первую букву слова.",
+      "hint": "Тим: Слово начинается со звука [w].",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "wash"
+        },
+        {
+          "view": "audio",
+          "wordId": "wash"
+        }
+      ],
+      "as": "letter",
+      "options": [
+        {
+          "id": "l1",
+          "letter": "w"
+        },
+        {
+          "id": "l2",
+          "letter": "b"
+        },
+        {
+          "id": "l3",
+          "letter": "p"
+        }
+      ],
+      "answerId": "l1"
+    }
+  ]
+}

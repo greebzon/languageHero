@@ -1,0 +1,719 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-gde-spryatalsya-04",
+  "version": 2,
+  "language": "en",
+  "title": "Собери фразы",
+  "presentation": {
+    "intro": "Из знакомых слов получаются целые фразы. Давай попробуем!",
+    "completionTitle": "Фразы собраны!",
+    "completionMessage": "Теперь у тебя получается говорить целыми фразами. Тим в восторге!"
+  },
+  "texts": {
+    "en": {
+      "title": "Build Phrases",
+      "presentation": {
+        "intro": "You can make whole phrases from words you know. Let's try!",
+        "completionTitle": "Phrases Complete!",
+        "completionMessage": "Now you can say whole phrases. Tim is thrilled!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Build the phrase: “The cat is red”",
+          "hint": "Tim the fox: find the cat and its color."
+        },
+        "ex-2": {
+          "prompt": "Build the phrase: “The dog is small”",
+          "hint": "Tim the fox: choose the dog and the size word."
+        },
+        "ex-3": {
+          "prompt": "Build the phrase: “The ball is red”",
+          "hint": "Tim the fox: find the ball and its color."
+        },
+        "ex-4": {
+          "prompt": "Build the phrase: “The box is small”",
+          "hint": "Tim the fox: choose the box and the size word."
+        },
+        "ex-5": {
+          "prompt": "Build the phrase: “The cat is in the box”",
+          "hint": "Tim the fox: the cat is hiding inside the box."
+        },
+        "ex-6": {
+          "prompt": "Build the phrase: “The ball is on the bed”",
+          "hint": "Tim the fox: the ball is on top of the bed."
+        },
+        "ex-7": {
+          "prompt": "Build the phrase: “The dog is under the table”",
+          "hint": "Tim the fox: the dog is hiding under the table."
+        },
+        "ex-8": {
+          "prompt": "Build the phrase: “The cat is next to me”",
+          "hint": "Tim the fox: the cat is standing next to Tim."
+        }
+      },
+      "words": {
+        "bed": {
+          "translation": "A bed"
+        },
+        "box": {
+          "translation": "A box"
+        },
+        "cat": {
+          "translation": "A cat"
+        },
+        "dog": {
+          "translation": "A dog"
+        },
+        "ball": {
+          "translation": "A ball"
+        },
+        "chair": {
+          "translation": "A chair"
+        },
+        "table": {
+          "translation": "A table"
+        },
+        "basket": {
+          "translation": "A basket"
+        }
+      }
+    },
+    "he": {
+      "title": "לבנות משפטים",
+      "presentation": {
+        "intro": "ממילים מוכרות אפשר לבנות משפטים שלמים. בואו ננסה!",
+        "completionTitle": "המשפטים מוכנים!",
+        "completionMessage": "עכשיו אפשר לדבר במשפטים שלמים. טים ממש שמח!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "לבנות את המשפט: ״החתול אדום״",
+          "hint": "טים השועל: למצוא את החתול ואת הצבע שלו."
+        },
+        "ex-2": {
+          "prompt": "לבנות את המשפט: ״הכלב קטן״",
+          "hint": "טים השועל: לבחור את הכלב ואת מילת הגודל."
+        },
+        "ex-3": {
+          "prompt": "לבנות את המשפט: ״הכדור אדום״",
+          "hint": "טים השועל: למצוא את הכדור ואת הצבע שלו."
+        },
+        "ex-4": {
+          "prompt": "לבנות את המשפט: ״הקופסה קטנה״",
+          "hint": "טים השועל: לבחור את הקופסה ואת מילת הגודל."
+        },
+        "ex-5": {
+          "prompt": "לבנות את המשפט: ״החתול בתוך הקופסה״",
+          "hint": "טים השועל: החתול מסתתר בתוך הקופסה."
+        },
+        "ex-6": {
+          "prompt": "לבנות את המשפט: ״הכדור על המיטה״",
+          "hint": "טים השועל: הכדור נמצא מעל המיטה."
+        },
+        "ex-7": {
+          "prompt": "לבנות את המשפט: ״הכלב מתחת לשולחן״",
+          "hint": "טים השועל: הכלב מסתתר מתחת לשולחן."
+        },
+        "ex-8": {
+          "prompt": "לבנות את המשפט: ״החתול לידי״",
+          "hint": "טים השועל: החתול עומד ליד טים."
+        }
+      },
+      "words": {
+        "bed": {
+          "translation": "מיטה"
+        },
+        "box": {
+          "translation": "קופסה"
+        },
+        "cat": {
+          "translation": "חתול"
+        },
+        "dog": {
+          "translation": "כלב"
+        },
+        "ball": {
+          "translation": "כדור"
+        },
+        "chair": {
+          "translation": "כיסא"
+        },
+        "table": {
+          "translation": "שולחן"
+        },
+        "basket": {
+          "translation": "סל"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "table",
+      "text": "A table",
+      "spelling": "table",
+      "translation": "стол",
+      "imageId": "table-image",
+      "audioId": "table-audio"
+    },
+    {
+      "id": "box",
+      "text": "A box",
+      "spelling": "box",
+      "translation": "коробка",
+      "imageId": "box-image",
+      "audioId": "box-audio"
+    },
+    {
+      "id": "bed",
+      "text": "A bed",
+      "spelling": "bed",
+      "translation": "кровать",
+      "imageId": "bed-image",
+      "audioId": "bed-audio"
+    },
+    {
+      "id": "chair",
+      "text": "A chair",
+      "spelling": "chair",
+      "translation": "стул",
+      "imageId": "chair-image",
+      "audioId": "chair-audio"
+    },
+    {
+      "id": "basket",
+      "text": "A basket",
+      "spelling": "basket",
+      "translation": "корзина",
+      "imageId": "basket-image",
+      "audioId": "basket-audio"
+    },
+    {
+      "id": "ball",
+      "text": "A ball",
+      "spelling": "ball",
+      "translation": "мяч",
+      "imageId": "ball-image",
+      "audioId": "ball-audio"
+    },
+    {
+      "id": "cat",
+      "text": "A cat",
+      "spelling": "cat",
+      "translation": "кот",
+      "imageId": "cat-image",
+      "audioId": "cat-audio"
+    },
+    {
+      "id": "dog",
+      "text": "A dog",
+      "spelling": "dog",
+      "translation": "собака",
+      "imageId": "dog-image",
+      "audioId": "dog-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "table-image",
+      "path": "/v1/media/fd1d831da42ac8cda4933b59adbabc958695c3b46df4106a35c1fd68fd50cdc5.png",
+      "kind": "image"
+    },
+    {
+      "id": "table-audio",
+      "path": "/v1/media/ca2d9c5c01e970d50dd0fb0d61717fd36f6a31245710e25b3f302ba4d3ac2155.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "box-image",
+      "path": "/v1/media/80e183c026b525ddec8c4d9fa8b352260e41b54dce0ddaa100739d91132eff19.png",
+      "kind": "image"
+    },
+    {
+      "id": "box-audio",
+      "path": "/v1/media/cc64faed4914c2f80dab3faf9442f5dcd48919bb703a30548a4d12860d5f281a.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "bed-image",
+      "path": "/v1/media/633b5a7d4ad882167c80cd57d37aceb00291fe3999cd048738eb7934c8527f94.png",
+      "kind": "image"
+    },
+    {
+      "id": "bed-audio",
+      "path": "/v1/media/1c1cf77846c86e90eb9f5723da3b69ffb6989fd0326fa8de8143fa39f7b1bfa0.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "chair-image",
+      "path": "/v1/media/69a7c409f6943ba8ef35393359cc82adebb68b5983624ee0dd78fa40a1603471.png",
+      "kind": "image"
+    },
+    {
+      "id": "chair-audio",
+      "path": "/v1/media/d2401e76eb8db2c1a06e9269c03b3b9d2cfb99024b5922a09d15eac3526aed90.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "basket-image",
+      "path": "/v1/media/edd460a700535d41507d40fabf75b70104d97ae3da630d640844c2272110a888.png",
+      "kind": "image"
+    },
+    {
+      "id": "basket-audio",
+      "path": "/v1/media/986c7476aa8ce79dd379dd54c0579c59aa8f1c0d3d1f9bad02480fa122defd6f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ball-image",
+      "path": "/v1/media/7ded84b1b904ec433c6ed373ce08edde850335003a7634dc419a24f7dbf04f33.png",
+      "kind": "image"
+    },
+    {
+      "id": "ball-audio",
+      "path": "/v1/media/da3dd8d2b19f897506cb07e7937db88687efaac073bf5e7be2aed3e119691033.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "cat-image",
+      "path": "/v1/media/9734528f6177a11672458fa4f64dc5c6407f8aed8a3b50c1a42c2ea7c26ecb9d.png",
+      "kind": "image"
+    },
+    {
+      "id": "cat-audio",
+      "path": "/v1/media/1fa583e9150888190ba96c7902bb41b17d6c056bbe6ff4b8df39b8bb0caf621b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "dog-image",
+      "path": "/v1/media/22c8b36d7338f0eb9ddbf2c1ad8d131f7bc104e9016a39e0f8c79bec7e3ba43b.png",
+      "kind": "image"
+    },
+    {
+      "id": "dog-audio",
+      "path": "/v1/media/c792554a49420a37db1eb9d6785bce038fad0a1abd4f4cb20ed2c4ab1abd23e9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-1-audio",
+      "path": "/v1/media/82c4c11169a1fae8d350aeb6dc445f5dc17700e10ede1f0bd72dd4063d577b2d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-2-audio",
+      "path": "/v1/media/c6eb1c447e12bb47751486d8529482af3331b17eba7c3789c71bf3d0a60e3cbb.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-3-audio",
+      "path": "/v1/media/4175d92a111f9a224dd28b1decc76ce874a0534b941b22811fde6f5df906c42f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-4-audio",
+      "path": "/v1/media/2eecc1b3b0afbb679e9bb787d7ddb01f709d6e48d286a7b835d4461c270edc35.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-5-audio",
+      "path": "/v1/media/1bdd0f1872decfda72acb2f0f62b2ee78aed454393ca720a1d1ab32a11749c56.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-6-audio",
+      "path": "/v1/media/a79beb6d020996bc938ab07ba074f6443811d0f9c787695dea2cf04afc9a051e.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-7-audio",
+      "path": "/v1/media/cfac77f0b14c7a35716f44bdbb32ac77e4813e2158c17b4071d2ecd6164a0df9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-8-audio",
+      "path": "/v1/media/5f9dbba21928be2405343dca5df2d8cc7cba15910bb70b1a35c320d6cdbb4f25.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Собери фразу: «Кот красный»",
+      "hint": "Тим-лисёнок: найди кота и его цвет.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w3",
+          "text": "is"
+        },
+        {
+          "id": "w5",
+          "text": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w2",
+          "text": "cat",
+          "wordId": "cat"
+        },
+        {
+          "id": "w4",
+          "text": "red"
+        }
+      ],
+      "answer": [
+        "the",
+        "cat",
+        "is",
+        "red"
+      ],
+      "audioId": "sentence-1-audio"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Собери фразу: «Собака маленькая»",
+      "hint": "Тим-лисёнок: выбери собаку и слово про размер.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w5",
+          "text": "cat",
+          "wordId": "cat"
+        },
+        {
+          "id": "w3",
+          "text": "is"
+        },
+        {
+          "id": "w2",
+          "text": "dog",
+          "wordId": "dog"
+        },
+        {
+          "id": "w4",
+          "text": "small"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        }
+      ],
+      "answer": [
+        "the",
+        "dog",
+        "is",
+        "small"
+      ],
+      "audioId": "sentence-2-audio"
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери фразу: «Мяч красный»",
+      "hint": "Тим-лисёнок: найди мяч и его цвет.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w5",
+          "text": "box",
+          "wordId": "box"
+        },
+        {
+          "id": "w2",
+          "text": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "w3",
+          "text": "is"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w4",
+          "text": "red"
+        }
+      ],
+      "answer": [
+        "the",
+        "ball",
+        "is",
+        "red"
+      ],
+      "audioId": "sentence-3-audio"
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Собери фразу: «Коробка маленькая»",
+      "hint": "Тим-лисёнок: выбери коробку и слово про размер.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w4",
+          "text": "small"
+        },
+        {
+          "id": "w5",
+          "text": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "w2",
+          "text": "box",
+          "wordId": "box"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w3",
+          "text": "is"
+        }
+      ],
+      "answer": [
+        "the",
+        "box",
+        "is",
+        "small"
+      ],
+      "audioId": "sentence-4-audio"
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Собери фразу: «Кот в коробке»",
+      "hint": "Тим-лисёнок: кот спрятался внутри коробки.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w3",
+          "text": "is"
+        },
+        {
+          "id": "w2",
+          "text": "cat",
+          "wordId": "cat"
+        },
+        {
+          "id": "w5",
+          "text": "the"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w7",
+          "text": "under"
+        },
+        {
+          "id": "w8",
+          "text": "bed",
+          "wordId": "bed"
+        },
+        {
+          "id": "w6",
+          "text": "box",
+          "wordId": "box"
+        },
+        {
+          "id": "w4",
+          "text": "in"
+        }
+      ],
+      "answer": [
+        "the",
+        "cat",
+        "is",
+        "in",
+        "the",
+        "box"
+      ],
+      "audioId": "sentence-5-audio"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери фразу: «Мяч на кровати»",
+      "hint": "Тим-лисёнок: мяч лежит сверху на кровати.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w3",
+          "text": "is"
+        },
+        {
+          "id": "w8",
+          "text": "chair",
+          "wordId": "chair"
+        },
+        {
+          "id": "w2",
+          "text": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "w7",
+          "text": "in"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w5",
+          "text": "the"
+        },
+        {
+          "id": "w4",
+          "text": "on"
+        },
+        {
+          "id": "w6",
+          "text": "bed",
+          "wordId": "bed"
+        }
+      ],
+      "answer": [
+        "the",
+        "ball",
+        "is",
+        "on",
+        "the",
+        "bed"
+      ],
+      "audioId": "sentence-6-audio"
+    },
+    {
+      "id": "ex-7",
+      "prompt": "Собери фразу: «Собака под столом»",
+      "hint": "Тим-лисёнок: собака спряталась под столом.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w7",
+          "text": "on"
+        },
+        {
+          "id": "w2",
+          "text": "dog",
+          "wordId": "dog"
+        },
+        {
+          "id": "w6",
+          "text": "table",
+          "wordId": "table"
+        },
+        {
+          "id": "w5",
+          "text": "the"
+        },
+        {
+          "id": "w4",
+          "text": "under"
+        },
+        {
+          "id": "w3",
+          "text": "is"
+        },
+        {
+          "id": "w8",
+          "text": "basket",
+          "wordId": "basket"
+        }
+      ],
+      "answer": [
+        "the",
+        "dog",
+        "is",
+        "under",
+        "the",
+        "table"
+      ],
+      "audioId": "sentence-7-audio"
+    },
+    {
+      "id": "ex-8",
+      "prompt": "Собери фразу: «Кот рядом со мной»",
+      "hint": "Тим-лисёнок: кот стоит рядом с Тимом.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w8",
+          "text": "under"
+        },
+        {
+          "id": "w6",
+          "text": "me"
+        },
+        {
+          "id": "w3",
+          "text": "is"
+        },
+        {
+          "id": "w7",
+          "text": "box",
+          "wordId": "box"
+        },
+        {
+          "id": "w2",
+          "text": "cat",
+          "wordId": "cat"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w4",
+          "text": "next"
+        },
+        {
+          "id": "w5",
+          "text": "to"
+        }
+      ],
+      "answer": [
+        "the",
+        "cat",
+        "is",
+        "next",
+        "to",
+        "me"
+      ],
+      "audioId": "sentence-8-audio"
+    }
+  ]
+}

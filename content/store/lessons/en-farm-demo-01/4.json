@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 2,
+  "id": "en-farm-demo-01",
+  "version": 4,
+  "language": "en",
+  "title": "Урок 1: Ферма",
+  "presentation": {
+    "intro": "Тим приглашает в урок 1!",
+    "completionTitle": "Урок 1 пройден",
+    "completionMessage": "Ты справился, Тим гордится тобой!"
+  },
+  "texts": {
+    "en": {
+      "title": "Lesson 1: Farm",
+      "presentation": {
+        "intro": "Tim invites you to Lesson 1!",
+        "completionTitle": "Lesson 1 complete",
+        "completionMessage": "You did it! Tim is proud of you!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen and choose 1",
+          "hint": "This word starts with “a”"
+        },
+        "ex-2": {
+          "prompt": "Find the pairs 2",
+          "hint": "Match the word to the picture"
+        },
+        "ex-3": {
+          "prompt": "Build the word 3",
+          "hint": "Start with the first letter"
+        },
+        "ex-4": {
+          "prompt": "Listen and choose 4",
+          "hint": "This word starts with “d”"
+        },
+        "ex-5": {
+          "prompt": "Find the pairs 5",
+          "hint": "Match the word to the picture"
+        },
+        "ex-6": {
+          "prompt": "Build the word 6",
+          "hint": "Start with the first letter"
+        }
+      },
+      "words": {
+        "cat": {
+          "translation": "cat"
+        },
+        "dog": {
+          "translation": "dog"
+        },
+        "ball": {
+          "translation": "ball"
+        },
+        "apple": {
+          "translation": "apple"
+        }
+      }
+    },
+    "he": {
+      "title": "שיעור 1: חווה",
+      "presentation": {
+        "intro": "טים מזמין לשיעור 1!",
+        "completionTitle": "שיעור 1 הושלם",
+        "completionMessage": "הצלחת, טים גאה בך!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב ולבחור 1",
+          "hint": "המילה מתחילה באות «a»"
+        },
+        "ex-2": {
+          "prompt": "למצוא זוגות 2",
+          "hint": "לחבר את המילה לתמונה"
+        },
+        "ex-3": {
+          "prompt": "לבנות את המילה 3",
+          "hint": "להתחיל באות הראשונה"
+        },
+        "ex-4": {
+          "prompt": "להקשיב ולבחור 4",
+          "hint": "המילה מתחילה באות «d»"
+        },
+        "ex-5": {
+          "prompt": "למצוא זוגות 5",
+          "hint": "לחבר את המילה לתמונה"
+        },
+        "ex-6": {
+          "prompt": "לבנות את המילה 6",
+          "hint": "להתחיל באות הראשונה"
+        }
+      },
+      "words": {
+        "cat": {
+          "translation": "חתול"
+        },
+        "dog": {
+          "translation": "כלב"
+        },
+        "ball": {
+          "translation": "כדור"
+        },
+        "apple": {
+          "translation": "תפוח"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "apple",
+      "text": "Apple",
+      "spelling": "apple",
+      "translation": "Перевод apple",
+      "imageId": "apple-image",
+      "audioId": "apple-audio"
+    },
+    {
+      "id": "ball",
+      "text": "Ball",
+      "spelling": "ball",
+      "translation": "Перевод ball",
+      "imageId": "ball-image",
+      "audioId": "ball-audio"
+    },
+    {
+      "id": "cat",
+      "text": "Cat",
+      "spelling": "cat",
+      "translation": "Перевод cat",
+      "imageId": "cat-image",
+      "audioId": "cat-audio"
+    },
+    {
+      "id": "dog",
+      "text": "Dog",
+      "spelling": "dog",
+      "translation": "Перевод dog",
+      "imageId": "dog-image",
+      "audioId": "dog-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "apple-image",
+      "path": "/v1/media/7a84e7a212b070bdd3c0cf8d658050757dab7d873cf72dadedb5bfe9fd986e99.png",
+      "kind": "image"
+    },
+    {
+      "id": "apple-audio",
+      "path": "/v1/media/0a980d4feca2d76bf8d72783b148061be10ffd306364b4cfcff972a349a3c94c.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ball-image",
+      "path": "/v1/media/7ded84b1b904ec433c6ed373ce08edde850335003a7634dc419a24f7dbf04f33.png",
+      "kind": "image"
+    },
+    {
+      "id": "ball-audio",
+      "path": "/v1/media/40ba0f05631cba5e596e6719e45461ef30d2ac9023b86a4e8096b2c1022006f2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "cat-image",
+      "path": "/v1/media/9734528f6177a11672458fa4f64dc5c6407f8aed8a3b50c1a42c2ea7c26ecb9d.png",
+      "kind": "image"
+    },
+    {
+      "id": "cat-audio",
+      "path": "/v1/media/40249ebe4ffc80051ed0af6520121841ce995258ac756b8b2c172832d92df5a9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "dog-image",
+      "path": "/v1/media/22c8b36d7338f0eb9ddbf2c1ad8d131f7bc104e9016a39e0f8c79bec7e3ba43b.png",
+      "kind": "image"
+    },
+    {
+      "id": "dog-audio",
+      "path": "/v1/media/8a06044b6404fd9c3ff11102f5ccd1bdd26734bf4302a9ae33661c2e1e563a14.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай и выбери 1",
+      "hint": "Это слово начинается на «a»",
+      "type": "listen-and-select",
+      "wordId": "apple",
+      "choices": [
+        "apple",
+        "ball"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Найди пары 2",
+      "hint": "Соедини слово с картинкой",
+      "type": "match-pairs",
+      "wordIds": [
+        "ball",
+        "apple",
+        "cat"
+      ],
+      "imageOrder": [
+        "ball",
+        "apple",
+        "cat"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери слово 3",
+      "hint": "Начни с первой буквы",
+      "type": "build-word",
+      "wordId": "cat",
+      "tiles": [
+        {
+          "id": "t3",
+          "letter": "t"
+        },
+        {
+          "id": "t4",
+          "letter": "q"
+        },
+        {
+          "id": "t5",
+          "letter": "z"
+        },
+        {
+          "id": "t2",
+          "letter": "a"
+        },
+        {
+          "id": "t1",
+          "letter": "c"
+        }
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай и выбери 4",
+      "hint": "Это слово начинается на «d»",
+      "type": "listen-and-select",
+      "wordId": "dog",
+      "choices": [
+        "apple",
+        "dog"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Найди пары 5",
+      "hint": "Соедини слово с картинкой",
+      "type": "match-pairs",
+      "wordIds": [
+        "apple",
+        "ball",
+        "cat"
+      ],
+      "imageOrder": [
+        "cat",
+        "apple",
+        "ball"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери слово 6",
+      "hint": "Начни с первой буквы",
+      "type": "build-word",
+      "wordId": "ball",
+      "tiles": [
+        {
+          "id": "t4",
+          "letter": "l"
+        },
+        {
+          "id": "t6",
+          "letter": "z"
+        },
+        {
+          "id": "t3",
+          "letter": "l"
+        },
+        {
+          "id": "t1",
+          "letter": "b"
+        },
+        {
+          "id": "t2",
+          "letter": "a"
+        },
+        {
+          "id": "t5",
+          "letter": "q"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": 16,
+  "revision": 17,
   "languages": [
     {
       "code": "en",
@@ -751,7 +751,7 @@
         },
         {
           "id": "en-food-04",
-          "version": 3,
+          "version": 4,
           "title": "Напитки и перекус",
           "titles": {
             "en": "Drinks and Snacks",
@@ -791,7 +791,7 @@
       "lessons": [
         {
           "id": "he-ferma-zizo-01",
-          "version": 1,
+          "version": 2,
           "title": "Урок 1: Ферма",
           "titles": {
             "en": "Lesson 1: Farm",
@@ -806,7 +806,7 @@
         },
         {
           "id": "he-ferma-zizo-02",
-          "version": 1,
+          "version": 2,
           "title": "Урок 2: Ферма",
           "titles": {
             "en": "Lesson 2: Farm",
@@ -891,7 +891,7 @@
       "lessons": [
         {
           "id": "en-farm-demo-01",
-          "version": 3,
+          "version": 4,
           "title": "Урок 1: Ферма",
           "titles": {
             "en": "Lesson 1: Farm",
@@ -906,7 +906,7 @@
         },
         {
           "id": "en-farm-demo-02",
-          "version": 3,
+          "version": 4,
           "title": "Урок 2: Ферма",
           "titles": {
             "en": "Lesson 2: Farm",
@@ -1450,7 +1450,7 @@
       "lessons": [
         {
           "id": "en-adv-kakoy-on-01",
-          "version": 1,
+          "version": 2,
           "title": "Большой или маленький?",
           "titles": {
             "en": "Big or small?",
@@ -1466,7 +1466,7 @@
         },
         {
           "id": "en-adv-kakoy-on-02",
-          "version": 1,
+          "version": 2,
           "title": "Играем с цветами",
           "titles": {
             "en": "Let's Play with Colors",
@@ -1498,7 +1498,7 @@
         },
         {
           "id": "en-adv-kakoy-on-04",
-          "version": 1,
+          "version": 2,
           "title": "Собери фразы",
           "titles": {
             "en": "Build Sentences",
@@ -1544,7 +1544,7 @@
       "lessons": [
         {
           "id": "en-adv-chto-ya-umeyu-01",
-          "version": 1,
+          "version": 2,
           "title": "Кто как движется?",
           "titles": {
             "en": "Who Moves How?",
@@ -1560,7 +1560,7 @@
         },
         {
           "id": "en-adv-chto-ya-umeyu-02",
-          "version": 1,
+          "version": 2,
           "title": "Фраза с can",
           "titles": {
             "en": "A sentence with can",
@@ -1592,7 +1592,7 @@
         },
         {
           "id": "en-adv-chto-ya-umeyu-04",
-          "version": 1,
+          "version": 2,
           "title": "Собери фразы",
           "titles": {
             "en": "Build Phrases",
@@ -1638,7 +1638,7 @@
       "lessons": [
         {
           "id": "en-adv-gde-spryatalsya-01",
-          "version": 1,
+          "version": 2,
           "title": "Комната и новые вещи",
           "titles": {
             "en": "The Room and New Things",
@@ -1654,7 +1654,7 @@
         },
         {
           "id": "en-adv-gde-spryatalsya-02",
-          "version": 1,
+          "version": 2,
           "title": "Кто где сидит?",
           "titles": {
             "en": "Who Is Sitting Where?",
@@ -1670,7 +1670,7 @@
         },
         {
           "id": "en-adv-gde-spryatalsya-03",
-          "version": 1,
+          "version": 2,
           "title": "Найди мяч и корзину",
           "titles": {
             "en": "Find the Ball and the Basket",
@@ -1686,7 +1686,7 @@
         },
         {
           "id": "en-adv-gde-spryatalsya-04",
-          "version": 1,
+          "version": 2,
           "title": "Собери фразы",
           "titles": {
             "en": "Build Phrases",
@@ -1732,7 +1732,7 @@
       "lessons": [
         {
           "id": "en-adv-skolko-01",
-          "version": 1,
+          "version": 2,
           "title": "Считаем до четырёх",
           "titles": {
             "en": "Let's Count to Four",
@@ -1748,7 +1748,7 @@
         },
         {
           "id": "en-adv-skolko-02",
-          "version": 1,
+          "version": 2,
           "title": "Пять и знакомые вещи",
           "titles": {
             "en": "Five and Familiar Things",
@@ -1780,7 +1780,7 @@
         },
         {
           "id": "en-adv-skolko-04",
-          "version": 1,
+          "version": 2,
           "title": "Собери фразы",
           "titles": {
             "en": "Build Phrases",
@@ -1935,7 +1935,7 @@
         },
         {
           "id": "en-adv-moy-den-02",
-          "version": 1,
+          "version": 2,
           "title": "Игра с мячом",
           "titles": {
             "en": "Ball Game",
@@ -1967,7 +1967,7 @@
         },
         {
           "id": "en-adv-moy-den-04",
-          "version": 1,
+          "version": 2,
           "title": "Собери фразы",
           "titles": {
             "en": "Build Phrases",
@@ -2045,7 +2045,7 @@
         },
         {
           "id": "en-adv-odezhda-pogoda-03",
-          "version": 1,
+          "version": 2,
           "title": "Холодный день",
           "titles": {
             "en": "A Cold Day",
@@ -2061,7 +2061,7 @@
         },
         {
           "id": "en-adv-odezhda-pogoda-04",
-          "version": 1,
+          "version": 2,
           "title": "Собери фразы",
           "titles": {
             "en": "Build Phrases",

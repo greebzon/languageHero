@@ -1,0 +1,775 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-chto-ya-umeyu-04",
+  "version": 2,
+  "language": "en",
+  "title": "Собери фразы",
+  "presentation": {
+    "intro": "Из знакомых слов получаются целые фразы. Давай попробуем!",
+    "completionTitle": "Фразы собраны!",
+    "completionMessage": "Теперь у тебя получается говорить целыми фразами. Тим в восторге!"
+  },
+  "texts": {
+    "en": {
+      "title": "Build Phrases",
+      "presentation": {
+        "intro": "You can make whole phrases from words you know. Let's try!",
+        "completionTitle": "Phrases Built!",
+        "completionMessage": "Now you can say whole phrases. Tim is very excited!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Build the phrase: “I can run.”",
+          "hint": "Tim the fox: say that you can move fast."
+        },
+        "ex-2": {
+          "prompt": "Build the phrase: “A fish can swim.”",
+          "hint": "Tim the fox: find the fish and what it can do in water."
+        },
+        "ex-3": {
+          "prompt": "Build the phrase: “An owl can fly.”",
+          "hint": "Tim the fox: choose the bird and what it can do in the sky."
+        },
+        "ex-4": {
+          "prompt": "Build the phrase: “A rabbit can jump.”",
+          "hint": "Tim the fox: a rabbit moves with high jumps."
+        },
+        "ex-5": {
+          "prompt": "Build the phrase: “A little rabbit can jump.”",
+          "hint": "Tim the fox: add a word about the rabbit's size."
+        },
+        "ex-6": {
+          "prompt": "Build the phrase: “A cat can climb a tree.”",
+          "hint": "Tim the fox: a cat goes up a tall plant."
+        },
+        "ex-7": {
+          "prompt": "Build the phrase: “A fish can swim in water.”",
+          "hint": "Tim the fox: a fish moves where there is lots of water."
+        },
+        "ex-8": {
+          "prompt": "Build the phrase: “A dog can run in water.”",
+          "hint": "Tim the fox: find the dog, the movement, and the place."
+        }
+      },
+      "words": {
+        "cat": {
+          "translation": "a cat"
+        },
+        "dog": {
+          "translation": "a dog"
+        },
+        "fly": {
+          "translation": "to fly"
+        },
+        "owl": {
+          "translation": "an owl"
+        },
+        "run": {
+          "translation": "to run"
+        },
+        "fish": {
+          "translation": "a fish"
+        },
+        "jump": {
+          "translation": "to jump"
+        },
+        "swim": {
+          "translation": "to swim"
+        },
+        "climb": {
+          "translation": "to climb"
+        },
+        "rabbit": {
+          "translation": "a rabbit"
+        }
+      }
+    },
+    "he": {
+      "title": "לבנות משפטים",
+      "presentation": {
+        "intro": "ממילים מוכרות אפשר לבנות משפטים שלמים. בואו ננסה!",
+        "completionTitle": "המשפטים מוכנים!",
+        "completionMessage": "עכשיו אפשר לדבר במשפטים שלמים. טים ממש מתלהב!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "לבנות את המשפט: «אני יודע לרוץ.»",
+          "hint": "טים השועל: לומר שאפשר לזוז מהר."
+        },
+        "ex-2": {
+          "prompt": "לבנות את המשפט: «דג יודע לשחות.»",
+          "hint": "טים השועל: למצוא את הדג ואת מה שהוא יודע לעשות במים."
+        },
+        "ex-3": {
+          "prompt": "לבנות את המשפט: «ינשוף יודע לעוף.»",
+          "hint": "טים השועל: לבחור את הציפור ואת מה שהיא יודעת לעשות בשמיים."
+        },
+        "ex-4": {
+          "prompt": "לבנות את המשפט: «ארנב יודע לקפוץ.»",
+          "hint": "טים השועל: ארנב זז בקפיצות גבוהות."
+        },
+        "ex-5": {
+          "prompt": "לבנות את המשפט: «ארנב קטן יודע לקפוץ.»",
+          "hint": "טים השועל: להוסיף מילה על הגודל של הארנב."
+        },
+        "ex-6": {
+          "prompt": "לבנות את המשפט: «חתול יודע לטפס על עץ.»",
+          "hint": "טים השועל: חתול מטפס על צמח גבוה."
+        },
+        "ex-7": {
+          "prompt": "לבנות את המשפט: «דג יודע לשחות במים.»",
+          "hint": "טים השועל: דג זז במקום שיש בו הרבה מים."
+        },
+        "ex-8": {
+          "prompt": "לבנות את המשפט: «כלב יודע לרוץ במים.»",
+          "hint": "טים השועל: למצוא את הכלב, את התנועה ואת המקום."
+        }
+      },
+      "words": {
+        "cat": {
+          "translation": "חתול"
+        },
+        "dog": {
+          "translation": "כלב"
+        },
+        "fly": {
+          "translation": "לעוף"
+        },
+        "owl": {
+          "translation": "ינשוף"
+        },
+        "run": {
+          "translation": "לרוץ"
+        },
+        "fish": {
+          "translation": "דג"
+        },
+        "jump": {
+          "translation": "לקפוץ"
+        },
+        "swim": {
+          "translation": "לשחות"
+        },
+        "climb": {
+          "translation": "לטפס"
+        },
+        "rabbit": {
+          "translation": "ארנב"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "run",
+      "text": "run",
+      "spelling": "run",
+      "translation": "бежать",
+      "imageId": "run-image",
+      "audioId": "run-audio"
+    },
+    {
+      "id": "jump",
+      "text": "jump",
+      "spelling": "jump",
+      "translation": "прыгать",
+      "imageId": "jump-image",
+      "audioId": "jump-audio"
+    },
+    {
+      "id": "swim",
+      "text": "swim",
+      "spelling": "swim",
+      "translation": "плавать",
+      "imageId": "swim-image",
+      "audioId": "swim-audio"
+    },
+    {
+      "id": "fly",
+      "text": "fly",
+      "spelling": "fly",
+      "translation": "летать",
+      "imageId": "fly-image",
+      "audioId": "fly-audio"
+    },
+    {
+      "id": "climb",
+      "text": "climb",
+      "spelling": "climb",
+      "translation": "карабкаться, лазать",
+      "imageId": "climb-image",
+      "audioId": "climb-audio"
+    },
+    {
+      "id": "dog",
+      "text": "A dog",
+      "spelling": "dog",
+      "translation": "собака",
+      "imageId": "dog-image",
+      "audioId": "dog-audio"
+    },
+    {
+      "id": "fish",
+      "text": "A fish",
+      "spelling": "fish",
+      "translation": "рыбка",
+      "imageId": "fish-image",
+      "audioId": "fish-audio"
+    },
+    {
+      "id": "owl",
+      "text": "An owl",
+      "spelling": "owl",
+      "translation": "сова",
+      "imageId": "owl-image",
+      "audioId": "owl-audio"
+    },
+    {
+      "id": "rabbit",
+      "text": "A rabbit",
+      "spelling": "rabbit",
+      "translation": "кролик",
+      "imageId": "rabbit-image",
+      "audioId": "rabbit-audio"
+    },
+    {
+      "id": "cat",
+      "text": "A cat",
+      "spelling": "cat",
+      "translation": "кошка",
+      "imageId": "cat-image",
+      "audioId": "cat-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "run-image",
+      "path": "/v1/media/540a4948af8876bff78630072c3d9dd9a717852559b5f93b1297836bf13b9303.png",
+      "kind": "image"
+    },
+    {
+      "id": "run-audio",
+      "path": "/v1/media/385422a11019d94498f131d7166b242fad3a3aa804d9c413616f74031360cb05.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "jump-image",
+      "path": "/v1/media/2faf80900a99e4297fc986cb9d74046ad95313436dd6e4187350ca96b6295e26.png",
+      "kind": "image"
+    },
+    {
+      "id": "jump-audio",
+      "path": "/v1/media/fddc4497b126384a1a8865d09b95362f223a46da1fdc02b2d157a3a5c117908c.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "swim-image",
+      "path": "/v1/media/badbc4e4e9920b242b0124da5908d3726ca742edc7532c9907eddb33b83ac5d7.png",
+      "kind": "image"
+    },
+    {
+      "id": "swim-audio",
+      "path": "/v1/media/a19ea74823f488d17e54b08ef3ecd73f4628af1834dd722013f9d2f9ceb232cd.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "fly-image",
+      "path": "/v1/media/d62db6a04ee3853cafd883856fe7208e5601e4ac907ca04873e10cee5b3fbb4d.png",
+      "kind": "image"
+    },
+    {
+      "id": "fly-audio",
+      "path": "/v1/media/e86c7657711e6061945ffb8de01e1612fdd61d2dd04c5b6267e096bcbf8bdf0f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "climb-image",
+      "path": "/v1/media/460a94aaed4e24162fc8552db87ac14eda658934b5987e71e966a93c895b0dae.png",
+      "kind": "image"
+    },
+    {
+      "id": "climb-audio",
+      "path": "/v1/media/8952672c2e9b63ea262ce157c4ebe1e097714b591d724b25280fbe94c0678343.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "dog-image",
+      "path": "/v1/media/22c8b36d7338f0eb9ddbf2c1ad8d131f7bc104e9016a39e0f8c79bec7e3ba43b.png",
+      "kind": "image"
+    },
+    {
+      "id": "dog-audio",
+      "path": "/v1/media/c792554a49420a37db1eb9d6785bce038fad0a1abd4f4cb20ed2c4ab1abd23e9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "fish-image",
+      "path": "/v1/media/0913401706aca51c9865d2b4b1ad31d19a4f665f1c7f60954b6dfee0dd973c6f.png",
+      "kind": "image"
+    },
+    {
+      "id": "fish-audio",
+      "path": "/v1/media/a7c3f4648080f6780d4feab6b57645e2b09e601c7de5c92e5439e4c444bbeb35.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "owl-image",
+      "path": "/v1/media/272f03cc2bee45e545440109e751c29b3218f23368e83aa28cb7ec7b887f50f0.png",
+      "kind": "image",
+      "region": {
+        "columns": 2,
+        "rows": 2,
+        "column": 1,
+        "row": 1
+      }
+    },
+    {
+      "id": "owl-audio",
+      "path": "/v1/media/6a9b309b28e1588749f756d443b1b08aa624a268efb26248f87390db53e5e13d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "rabbit-image",
+      "path": "/v1/media/272f03cc2bee45e545440109e751c29b3218f23368e83aa28cb7ec7b887f50f0.png",
+      "kind": "image",
+      "region": {
+        "columns": 2,
+        "rows": 2,
+        "column": 0,
+        "row": 1
+      }
+    },
+    {
+      "id": "rabbit-audio",
+      "path": "/v1/media/9f7af3ed0a6407ac27ff07d7854d989588997fb8ec24f39ada81d887cdc2f4e5.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "cat-image",
+      "path": "/v1/media/9734528f6177a11672458fa4f64dc5c6407f8aed8a3b50c1a42c2ea7c26ecb9d.png",
+      "kind": "image"
+    },
+    {
+      "id": "cat-audio",
+      "path": "/v1/media/1fa583e9150888190ba96c7902bb41b17d6c056bbe6ff4b8df39b8bb0caf621b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-1-audio",
+      "path": "/v1/media/87bbecf9149c700168eb66622634b9d8077d4edf0a25bb3d05aef6e75848ef12.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-2-audio",
+      "path": "/v1/media/c34999a0b90dd593fec415aa848d0ebb791e201ce854547d43a279008b65c491.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-3-audio",
+      "path": "/v1/media/55232e0454bdf22407312690182c20ffb37d6336a7caa8584c8cfc3af5612e00.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-4-audio",
+      "path": "/v1/media/a5db5768a8313259f5bb5e87c2f886b416eed0f2700c0b4fcbb9d35836a792c1.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-5-audio",
+      "path": "/v1/media/1024146c5d691eb7c2753e0efeffcd1499f95498b0c4adf16bce6dd11627aaab.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-6-audio",
+      "path": "/v1/media/56fbe265879b5dad1c69a4e887c9c15969b409471dba02aa01e39a0b6b895a0e.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-7-audio",
+      "path": "/v1/media/f449067d634526fc90a8f8db446fa6b1115199ea6917d78d145eeba6fb351f6f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-8-audio",
+      "path": "/v1/media/72009fcc7c33281bf04c18b4ee518233220564e715cc293a281fe3a2c0b57a04.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Собери фразу: «Я умею бегать.»",
+      "hint": "Тим-лисёнок: скажи, что ты умеешь быстро двигаться.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w3",
+          "text": "run",
+          "wordId": "run"
+        },
+        {
+          "id": "w4",
+          "text": "jump",
+          "wordId": "jump"
+        },
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w2",
+          "text": "can"
+        }
+      ],
+      "answer": [
+        "i",
+        "can",
+        "run"
+      ],
+      "audioId": "sentence-1-audio"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Собери фразу: «Рыбка умеет плавать.»",
+      "hint": "Тим-лисёнок: найди рыбку и её умение в воде.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w1",
+          "text": "a"
+        },
+        {
+          "id": "w4",
+          "text": "swim",
+          "wordId": "swim"
+        },
+        {
+          "id": "w5",
+          "text": "fly",
+          "wordId": "fly"
+        },
+        {
+          "id": "w2",
+          "text": "fish",
+          "wordId": "fish"
+        },
+        {
+          "id": "w3",
+          "text": "can"
+        }
+      ],
+      "answer": [
+        "a",
+        "fish",
+        "can",
+        "swim"
+      ],
+      "audioId": "sentence-2-audio"
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери фразу: «Сова умеет летать.»",
+      "hint": "Тим-лисёнок: выбери птицу и её умение в небе.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w2",
+          "text": "owl",
+          "wordId": "owl"
+        },
+        {
+          "id": "w4",
+          "text": "fly",
+          "wordId": "fly"
+        },
+        {
+          "id": "w1",
+          "text": "an"
+        },
+        {
+          "id": "w3",
+          "text": "can"
+        },
+        {
+          "id": "w5",
+          "text": "swim",
+          "wordId": "swim"
+        }
+      ],
+      "answer": [
+        "an",
+        "owl",
+        "can",
+        "fly"
+      ],
+      "audioId": "sentence-3-audio"
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Собери фразу: «Кролик умеет прыгать.»",
+      "hint": "Тим-лисёнок: кролик двигается высокими прыжками.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w4",
+          "text": "jump",
+          "wordId": "jump"
+        },
+        {
+          "id": "w3",
+          "text": "can"
+        },
+        {
+          "id": "w5",
+          "text": "run",
+          "wordId": "run"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w2",
+          "text": "rabbit",
+          "wordId": "rabbit"
+        }
+      ],
+      "answer": [
+        "the",
+        "rabbit",
+        "can",
+        "jump"
+      ],
+      "audioId": "sentence-4-audio"
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Собери фразу: «Маленький кролик умеет прыгать.»",
+      "hint": "Тим-лисёнок: добавь слово про размер кролика.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w5",
+          "text": "jump",
+          "wordId": "jump"
+        },
+        {
+          "id": "w3",
+          "text": "rabbit",
+          "wordId": "rabbit"
+        },
+        {
+          "id": "w2",
+          "text": "small"
+        },
+        {
+          "id": "w4",
+          "text": "can"
+        },
+        {
+          "id": "w6",
+          "text": "fly",
+          "wordId": "fly"
+        },
+        {
+          "id": "w7",
+          "text": "owl",
+          "wordId": "owl"
+        }
+      ],
+      "answer": [
+        "the",
+        "small",
+        "rabbit",
+        "can",
+        "jump"
+      ],
+      "audioId": "sentence-5-audio"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери фразу: «Кошка умеет лазать по дереву.»",
+      "hint": "Тим-лисёнок: кошка забирается на высокое растение.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w7",
+          "text": "swim",
+          "wordId": "swim"
+        },
+        {
+          "id": "w3",
+          "text": "can"
+        },
+        {
+          "id": "w2",
+          "text": "cat",
+          "wordId": "cat"
+        },
+        {
+          "id": "w6",
+          "text": "tree"
+        },
+        {
+          "id": "w8",
+          "text": "water"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w5",
+          "text": "a"
+        },
+        {
+          "id": "w4",
+          "text": "climb",
+          "wordId": "climb"
+        }
+      ],
+      "answer": [
+        "the",
+        "cat",
+        "can",
+        "climb",
+        "a",
+        "tree"
+      ],
+      "audioId": "sentence-6-audio"
+    },
+    {
+      "id": "ex-7",
+      "prompt": "Собери фразу: «Рыбка умеет плавать в воде.»",
+      "hint": "Тим-лисёнок: рыбка движется там, где много воды.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w8",
+          "text": "rabbit",
+          "wordId": "rabbit"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w4",
+          "text": "swim",
+          "wordId": "swim"
+        },
+        {
+          "id": "w2",
+          "text": "fish",
+          "wordId": "fish"
+        },
+        {
+          "id": "w3",
+          "text": "can"
+        },
+        {
+          "id": "w5",
+          "text": "in"
+        },
+        {
+          "id": "w7",
+          "text": "jump",
+          "wordId": "jump"
+        },
+        {
+          "id": "w6",
+          "text": "water"
+        }
+      ],
+      "answer": [
+        "the",
+        "fish",
+        "can",
+        "swim",
+        "in",
+        "water"
+      ],
+      "audioId": "sentence-7-audio"
+    },
+    {
+      "id": "ex-8",
+      "prompt": "Собери фразу: «Собака умеет бегать в воде.»",
+      "hint": "Тим-лисёнок: найди собаку, движение и место.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w6",
+          "text": "water"
+        },
+        {
+          "id": "w7",
+          "text": "fly",
+          "wordId": "fly"
+        },
+        {
+          "id": "w8",
+          "text": "tree"
+        },
+        {
+          "id": "w5",
+          "text": "in"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w4",
+          "text": "run",
+          "wordId": "run"
+        },
+        {
+          "id": "w2",
+          "text": "dog",
+          "wordId": "dog"
+        },
+        {
+          "id": "w3",
+          "text": "can"
+        }
+      ],
+      "answer": [
+        "the",
+        "dog",
+        "can",
+        "run",
+        "in",
+        "water"
+      ],
+      "audioId": "sentence-8-audio"
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-gde-spryatalsya-03",
+  "version": 2,
+  "language": "en",
+  "title": "Найди мяч и корзину",
+  "presentation": {
+    "intro": "Тим-лисёнок говорит: «Мяч укатился, а зверята спрятались. Собери подсказки и скажи всё предложение!»",
+    "completionTitle": "Все найдены!",
+    "completionMessage": "Готово! Ты строишь фразы: The ball is in the basket. The cat is under the table. The dog is next to the bed."
+  },
+  "texts": {
+    "en": {
+      "title": "Find the Ball and the Basket",
+      "presentation": {
+        "intro": "Tim the fox says: “The ball rolled away, and the little animals are hiding. Collect the clues and say the whole sentence!”",
+        "completionTitle": "All Found!",
+        "completionMessage": "Done! You can make sentences: The ball is in the basket. The cat is under the table. The dog is next to the bed."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Listen to the word and choose the right picture.",
+          "hint": "Tim: Listen carefully first, then tap the picture."
+        },
+        "ex-2": {
+          "prompt": "Listen to the sentence and drag the toy to the right place.",
+          "hint": "Tim: Listen to where the little animal will hide."
+        },
+        "ex-3": {
+          "prompt": "Match the English words to their pictures.",
+          "hint": "Tim: Read the word and find the thing or little animal in the picture."
+        },
+        "ex-4": {
+          "prompt": "Listen to the sentence and drag the toy to the right place.",
+          "hint": "Tim: Find the place near the furniture."
+        },
+        "ex-5": {
+          "prompt": "Look at the picture and choose the English word.",
+          "hint": "Tim: Find the word for the round toy you play with."
+        },
+        "ex-6": {
+          "prompt": "Listen to the sentence and drag the toy to the right place.",
+          "hint": "Tim: Listen to where you need to move the toy."
+        }
+      },
+      "words": {
+        "bed": {
+          "translation": "a bed"
+        },
+        "cat": {
+          "translation": "a cat"
+        },
+        "dog": {
+          "translation": "a dog"
+        },
+        "ball": {
+          "translation": "a ball"
+        },
+        "table": {
+          "translation": "a table"
+        },
+        "basket": {
+          "translation": "a basket"
+        }
+      }
+    },
+    "he": {
+      "title": "למצוא את הכדור ואת הסל",
+      "presentation": {
+        "intro": "טים השועל אומר: ״הכדור התגלגל, והחיות הקטנות מתחבאות. בואו לאסוף רמזים ולומר את כל המשפט!״",
+        "completionTitle": "הכל נמצא!",
+        "completionMessage": "סיימנו! אפשר לבנות משפטים: The ball is in the basket. The cat is under the table. The dog is next to the bed."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להקשיב למילה ולבחור את התמונה הנכונה.",
+          "hint": "טים: קודם להקשיב טוב, ואז ללחוץ על התמונה."
+        },
+        "ex-2": {
+          "prompt": "להקשיב למשפט ולגרור את הצעצוע למקום הנכון.",
+          "hint": "טים: להקשיב איפה החיה הקטנה תתחבא."
+        },
+        "ex-3": {
+          "prompt": "לחבר את המילים באנגלית לתמונות שלהן.",
+          "hint": "טים: לקרוא את המילה ולמצוא בתמונה את החפץ או את החיה הקטנה."
+        },
+        "ex-4": {
+          "prompt": "להקשיב למשפט ולגרור את הצעצוע למקום הנכון.",
+          "hint": "טים: למצוא מקום ליד הרהיט."
+        },
+        "ex-5": {
+          "prompt": "להסתכל על התמונה ולבחור את המילה באנגלית.",
+          "hint": "טים: למצוא את המילה לצעצוע העגול שמשחקים איתו."
+        },
+        "ex-6": {
+          "prompt": "להקשיב למשפט ולגרור את הצעצוע למקום הנכון.",
+          "hint": "טים: להקשיב לאן צריך להעביר את הצעצוע."
+        }
+      },
+      "words": {
+        "bed": {
+          "translation": "מיטה"
+        },
+        "cat": {
+          "translation": "חתול"
+        },
+        "dog": {
+          "translation": "כלב"
+        },
+        "ball": {
+          "translation": "כדור"
+        },
+        "table": {
+          "translation": "שולחן"
+        },
+        "basket": {
+          "translation": "סל"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "table",
+      "text": "A table",
+      "spelling": "table",
+      "translation": "стол",
+      "imageId": "table-image",
+      "audioId": "table-audio"
+    },
+    {
+      "id": "bed",
+      "text": "A bed",
+      "spelling": "bed",
+      "translation": "кровать",
+      "imageId": "bed-image",
+      "audioId": "bed-audio"
+    },
+    {
+      "id": "basket",
+      "text": "A basket",
+      "spelling": "basket",
+      "translation": "корзина",
+      "imageId": "basket-image",
+      "audioId": "basket-audio"
+    },
+    {
+      "id": "ball",
+      "text": "A ball",
+      "spelling": "ball",
+      "translation": "мяч",
+      "imageId": "ball-image",
+      "audioId": "ball-audio"
+    },
+    {
+      "id": "cat",
+      "text": "A cat",
+      "spelling": "cat",
+      "translation": "кот",
+      "imageId": "cat-image",
+      "audioId": "cat-audio"
+    },
+    {
+      "id": "dog",
+      "text": "A dog",
+      "spelling": "dog",
+      "translation": "собака",
+      "imageId": "dog-image",
+      "audioId": "dog-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "table-image",
+      "path": "/v1/media/fd1d831da42ac8cda4933b59adbabc958695c3b46df4106a35c1fd68fd50cdc5.png",
+      "kind": "image"
+    },
+    {
+      "id": "table-audio",
+      "path": "/v1/media/ca2d9c5c01e970d50dd0fb0d61717fd36f6a31245710e25b3f302ba4d3ac2155.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "bed-image",
+      "path": "/v1/media/633b5a7d4ad882167c80cd57d37aceb00291fe3999cd048738eb7934c8527f94.png",
+      "kind": "image"
+    },
+    {
+      "id": "bed-audio",
+      "path": "/v1/media/1c1cf77846c86e90eb9f5723da3b69ffb6989fd0326fa8de8143fa39f7b1bfa0.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "basket-image",
+      "path": "/v1/media/edd460a700535d41507d40fabf75b70104d97ae3da630d640844c2272110a888.png",
+      "kind": "image"
+    },
+    {
+      "id": "basket-audio",
+      "path": "/v1/media/986c7476aa8ce79dd379dd54c0579c59aa8f1c0d3d1f9bad02480fa122defd6f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ball-image",
+      "path": "/v1/media/7ded84b1b904ec433c6ed373ce08edde850335003a7634dc419a24f7dbf04f33.png",
+      "kind": "image"
+    },
+    {
+      "id": "ball-audio",
+      "path": "/v1/media/da3dd8d2b19f897506cb07e7937db88687efaac073bf5e7be2aed3e119691033.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "cat-image",
+      "path": "/v1/media/9734528f6177a11672458fa4f64dc5c6407f8aed8a3b50c1a42c2ea7c26ecb9d.png",
+      "kind": "image"
+    },
+    {
+      "id": "cat-audio",
+      "path": "/v1/media/1fa583e9150888190ba96c7902bb41b17d6c056bbe6ff4b8df39b8bb0caf621b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "dog-image",
+      "path": "/v1/media/22c8b36d7338f0eb9ddbf2c1ad8d131f7bc104e9016a39e0f8c79bec7e3ba43b.png",
+      "kind": "image"
+    },
+    {
+      "id": "dog-audio",
+      "path": "/v1/media/c792554a49420a37db1eb9d6785bce038fad0a1abd4f4cb20ed2c4ab1abd23e9.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-1-audio",
+      "path": "/v1/media/ac9ffe8bdda6172baebca154856249c5a18358f57e43b4f9c2ba9c34477275a6.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-4-line-1-audio",
+      "path": "/v1/media/58591b68d90f49d87d354e9aa531425c1caba625938d69f49be8e8519bc2cbfa.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-1-audio",
+      "path": "/v1/media/61b02c689dfd320d75ee3d4125c444123bad03896a6b4fc1d239b7c0ca76cad3.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-scene-1-image",
+      "path": "/v1/media/ce2bc4985b293f50c3af007973762355388a1e297ccd5864a68c64ea297ab2a4.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-4-scene-1-image",
+      "path": "/v1/media/9a6300ae6194c24a177446370a7e75eccb8900ffd24bf04e8351655e347a2d17.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-6-scene-1-image",
+      "path": "/v1/media/1e5b21d55811ed3bcaacf9debee157c1754531896e42d854e8a730125d461e8a.png",
+      "kind": "image"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Послушай слово и выбери правильную картинку.",
+      "hint": "Тим: Сначала послушай внимательно, потом нажми на картинку.",
+      "type": "listen-and-select",
+      "wordId": "cat",
+      "choices": [
+        "bed",
+        "basket",
+        "cat",
+        "dog"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Послушай фразу и перетащи игрушку на нужное место.",
+      "hint": "Тим: Послушай, куда спрячется зверёк.",
+      "type": "place-it",
+      "instruction": "Put the cat in the basket.",
+      "audioId": "ex-4-line-1-audio",
+      "sceneImageId": "ex-4-scene-1-image",
+      "itemImageId": "cat-image",
+      "zones": [
+        {
+          "id": "z1",
+          "box": {
+            "x": 0.071,
+            "y": 0.619,
+            "w": 0.148,
+            "h": 0.136
+          }
+        },
+        {
+          "id": "z2",
+          "box": {
+            "x": 0.245,
+            "y": 0.429,
+            "w": 0.229,
+            "h": 0.105
+          }
+        },
+        {
+          "id": "z3",
+          "box": {
+            "x": 0.51,
+            "y": 0.341,
+            "w": 0.184,
+            "h": 0.248
+          }
+        }
+      ],
+      "answerId": "z1",
+      "wordIds": [
+        "cat"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Соедини английские слова с их картинками.",
+      "hint": "Тим: Прочитай слово и найди предмет или зверька на картинке.",
+      "type": "match-pairs",
+      "wordIds": [
+        "table",
+        "bed",
+        "basket",
+        "dog"
+      ],
+      "imageOrder": [
+        "dog",
+        "basket",
+        "table",
+        "bed"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай фразу и перетащи игрушку на нужное место.",
+      "hint": "Тим: Найди место рядом с мебелью.",
+      "type": "place-it",
+      "instruction": "Put the dog next to the bed.",
+      "audioId": "ex-6-line-1-audio",
+      "sceneImageId": "ex-6-scene-1-image",
+      "itemImageId": "dog-image",
+      "zones": [
+        {
+          "id": "z1",
+          "box": {
+            "x": 0.51,
+            "y": 0.3,
+            "w": 0.294,
+            "h": 0.227
+          }
+        },
+        {
+          "id": "z3",
+          "box": {
+            "x": 0.775,
+            "y": 0.682,
+            "w": 0.143,
+            "h": 0.13
+          }
+        }
+      ],
+      "answerId": "z1",
+      "wordIds": [
+        "dog"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Посмотри на картинку и выбери английское слово.",
+      "hint": "Тим: Найди слово для круглой игрушки, с которой играют.",
+      "type": "choice",
+      "show": [
+        {
+          "view": "image",
+          "wordId": "ball"
+        }
+      ],
+      "as": "text",
+      "options": [
+        {
+          "id": "dog",
+          "wordId": "dog"
+        },
+        {
+          "id": "table",
+          "wordId": "table"
+        },
+        {
+          "id": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "basket",
+          "wordId": "basket"
+        }
+      ],
+      "answerId": "ball"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Послушай фразу и перетащи игрушку на нужное место.",
+      "hint": "Тим: Слушай, куда нужно перенести игрушку.",
+      "type": "place-it",
+      "instruction": "Put the ball under the table.",
+      "audioId": "ex-2-line-1-audio",
+      "sceneImageId": "ex-2-scene-1-image",
+      "itemImageId": "ball-image",
+      "zones": [
+        {
+          "id": "z1",
+          "box": {
+            "x": 0.08,
+            "y": 0.434,
+            "w": 0.229,
+            "h": 0.123
+          }
+        },
+        {
+          "id": "z2",
+          "box": {
+            "x": 0.615,
+            "y": 0.11,
+            "w": 0.317,
+            "h": 0.202
+          }
+        },
+        {
+          "id": "z3",
+          "box": {
+            "x": 0.75,
+            "y": 0.715,
+            "w": 0.157,
+            "h": 0.132
+          }
+        }
+      ],
+      "answerId": "z1",
+      "wordIds": [
+        "ball"
+      ]
+    }
+  ]
+}

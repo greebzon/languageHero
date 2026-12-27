@@ -1,0 +1,718 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-moy-den-04",
+  "version": 2,
+  "language": "en",
+  "title": "Собери фразы",
+  "presentation": {
+    "intro": "Из знакомых слов получаются целые фразы. Давай попробуем!",
+    "completionTitle": "Фразы собраны!",
+    "completionMessage": "Теперь у тебя получается говорить целыми фразами. Тим в восторге!"
+  },
+  "texts": {
+    "en": {
+      "title": "Build Phrases",
+      "presentation": {
+        "intro": "You can make whole phrases from words you know. Let’s try!",
+        "completionTitle": "Phrases built!",
+        "completionMessage": "Now you can speak in whole phrases. Tim is so excited!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Build the phrase: “I eat bread”",
+          "hint": "Tim the fox: choose the action you do when you eat bread."
+        },
+        "ex-2": {
+          "prompt": "Build the phrase: “I drink milk”",
+          "hint": "Tim the fox: this sentence is about milk."
+        },
+        "ex-3": {
+          "prompt": "Build the phrase: “I wash”",
+          "hint": "Tim the fox: think about being clean in the morning."
+        },
+        "ex-4": {
+          "prompt": "Build the phrase: “I sleep”",
+          "hint": "Tim the fox: you do this at night."
+        },
+        "ex-5": {
+          "prompt": "Build the phrase: “The red ball is on the bed”",
+          "hint": "Tim the fox: find the ball, its color, and its place."
+        },
+        "ex-6": {
+          "prompt": "Build the phrase: “I read in bed”",
+          "hint": "Tim the fox: this is about a book and a cozy place."
+        },
+        "ex-7": {
+          "prompt": "Build the phrase: “I play with a ball”",
+          "hint": "Tim the fox: choose an action and a toy."
+        },
+        "ex-8": {
+          "prompt": "Build the phrase: “I go to bed”",
+          "hint": "Tim the fox: this happens when it is time to sleep."
+        }
+      },
+      "words": {
+        "bed": {
+          "translation": "a bed"
+        },
+        "eat": {
+          "translation": "to eat"
+        },
+        "ball": {
+          "translation": "a ball"
+        },
+        "milk": {
+          "translation": "milk"
+        },
+        "play": {
+          "translation": "to play"
+        },
+        "read": {
+          "translation": "to read"
+        },
+        "wash": {
+          "translation": "to wash"
+        },
+        "bread": {
+          "translation": "bread"
+        },
+        "drink": {
+          "translation": "to drink"
+        },
+        "sleep": {
+          "translation": "to sleep"
+        }
+      }
+    },
+    "he": {
+      "title": "מרכיבים משפטים",
+      "presentation": {
+        "intro": "ממילים מוכרות אפשר ליצור משפטים שלמים. בואו ננסה!",
+        "completionTitle": "המשפטים מוכנים!",
+        "completionMessage": "עכשיו אפשר לדבר במשפטים שלמים. טים מתלהב!"
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "להרכיב את המשפט: ״אני אוכל לחם״",
+          "hint": "טים השועל: לבחור את הפעולה שעושים כשאוכלים לחם."
+        },
+        "ex-2": {
+          "prompt": "להרכיב את המשפט: ״אני שותה חלב״",
+          "hint": "טים השועל: המשפט הזה על חלב."
+        },
+        "ex-3": {
+          "prompt": "להרכיב את המשפט: ״אני מתרחץ״",
+          "hint": "טים השועל: לחשוב על ניקיון בבוקר."
+        },
+        "ex-4": {
+          "prompt": "להרכיב את המשפט: ״אני ישן״",
+          "hint": "טים השועל: את הפעולה הזאת עושים בלילה."
+        },
+        "ex-5": {
+          "prompt": "להרכיב את המשפט: ״הכדור האדום על המיטה״",
+          "hint": "טים השועל: למצוא את הכדור, את הצבע שלו ואת המקום."
+        },
+        "ex-6": {
+          "prompt": "להרכיב את המשפט: ״אני קורא במיטה״",
+          "hint": "טים השועל: זה על ספר ועל מקום נעים."
+        },
+        "ex-7": {
+          "prompt": "להרכיב את המשפט: ״אני משחק בכדור״",
+          "hint": "טים השועל: לבחור פעולה וצעצוע."
+        },
+        "ex-8": {
+          "prompt": "להרכיב את המשפט: ״אני הולך למיטה״",
+          "hint": "טים השועל: זה קורה כשמגיע זמן לישון."
+        }
+      },
+      "words": {
+        "bed": {
+          "translation": "מיטה"
+        },
+        "eat": {
+          "translation": "לאכול"
+        },
+        "ball": {
+          "translation": "כדור"
+        },
+        "milk": {
+          "translation": "חלב"
+        },
+        "play": {
+          "translation": "לשחק"
+        },
+        "read": {
+          "translation": "לקרוא"
+        },
+        "wash": {
+          "translation": "לרחוץ"
+        },
+        "bread": {
+          "translation": "לחם"
+        },
+        "drink": {
+          "translation": "לשתות"
+        },
+        "sleep": {
+          "translation": "לישון"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "sleep",
+      "text": "Sleep",
+      "spelling": "sleep",
+      "translation": "спать",
+      "imageId": "sleep-image",
+      "audioId": "sleep-audio"
+    },
+    {
+      "id": "eat",
+      "text": "Eat",
+      "spelling": "eat",
+      "translation": "есть",
+      "imageId": "eat-image",
+      "audioId": "eat-audio"
+    },
+    {
+      "id": "play",
+      "text": "Play",
+      "spelling": "play",
+      "translation": "играть",
+      "imageId": "play-image",
+      "audioId": "play-audio"
+    },
+    {
+      "id": "wash",
+      "text": "Wash",
+      "spelling": "wash",
+      "translation": "мыть",
+      "imageId": "wash-image",
+      "audioId": "wash-audio"
+    },
+    {
+      "id": "read",
+      "text": "Read",
+      "spelling": "read",
+      "translation": "читать",
+      "imageId": "read-image",
+      "audioId": "read-audio"
+    },
+    {
+      "id": "drink",
+      "text": "Drink",
+      "spelling": "drink",
+      "translation": "пить",
+      "imageId": "drink-image",
+      "audioId": "drink-audio"
+    },
+    {
+      "id": "bed",
+      "text": "A bed",
+      "spelling": "bed",
+      "translation": "кровать",
+      "imageId": "bed-image",
+      "audioId": "bed-audio"
+    },
+    {
+      "id": "milk",
+      "text": "Milk",
+      "spelling": "milk",
+      "translation": "молоко",
+      "imageId": "milk-image",
+      "audioId": "milk-audio"
+    },
+    {
+      "id": "bread",
+      "text": "Bread",
+      "spelling": "bread",
+      "translation": "хлеб",
+      "imageId": "bread-image",
+      "audioId": "bread-audio"
+    },
+    {
+      "id": "ball",
+      "text": "A ball",
+      "spelling": "ball",
+      "translation": "мяч",
+      "imageId": "ball-image",
+      "audioId": "ball-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "sleep-image",
+      "path": "/v1/media/d7a59de90f55c26ad03a4a28f16cde3b555aa65c95ec4c9be4f83a6eba98a1c0.png",
+      "kind": "image"
+    },
+    {
+      "id": "sleep-audio",
+      "path": "/v1/media/66508ebdaa8335a2c5d85b6334aac97c1052c09afb016e6123801f6cce9f80e2.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "eat-image",
+      "path": "/v1/media/972de85d7c0f97a08557f97aa2fecdf62c78883dd8ab33b26bb9e7d9054da51d.png",
+      "kind": "image"
+    },
+    {
+      "id": "eat-audio",
+      "path": "/v1/media/f52d79ba3e5f44c15e02ce2823df04ada86470ab639e8660501453e633cb0d6b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "play-image",
+      "path": "/v1/media/34443f65d0d8deee5369458a6e6f2cf95497dbd054083b7f73842694c21a79b0.png",
+      "kind": "image"
+    },
+    {
+      "id": "play-audio",
+      "path": "/v1/media/549da22fa4ce1e4d35fbf6bbd40ac06c0145afb97441a2c246995ad0c8cf4b4f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "wash-image",
+      "path": "/v1/media/b2acdf010064ee6e08cf25976197fa9cb5cec5dc3dbd5724a2b9b6a3c53215a4.png",
+      "kind": "image"
+    },
+    {
+      "id": "wash-audio",
+      "path": "/v1/media/7c9e949b606924ac59a927a25bc3a86ad8d26cb631879f9c5bd18ff20d0053c8.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "read-image",
+      "path": "/v1/media/c2ce57ee702af7f2c4ca8e39d36f3c927fd8299e2047ae41aae834b0d81aedaa.png",
+      "kind": "image"
+    },
+    {
+      "id": "read-audio",
+      "path": "/v1/media/0447abe3d0bf41ef0b1268d52ce7a828ce5c9d6fb994e91821ed90faa4c919fd.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "drink-image",
+      "path": "/v1/media/db822b9983f147dfaf22ad93cd4ca347f901af65b677feca652a31fb232cc6d2.png",
+      "kind": "image"
+    },
+    {
+      "id": "drink-audio",
+      "path": "/v1/media/fc867240ab3b6d6c477d26db7531275f31347f875f83b5a5ee0b7c25c546e621.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "bed-image",
+      "path": "/v1/media/72393e2015bb5f3cf04585ce55796652d297add61e1f32bc14e4197719a20b85.png",
+      "kind": "image"
+    },
+    {
+      "id": "bed-audio",
+      "path": "/v1/media/1c1cf77846c86e90eb9f5723da3b69ffb6989fd0326fa8de8143fa39f7b1bfa0.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "milk-image",
+      "path": "/v1/media/f3d6b130740dd2960183c9342bf1f050f1e8fe50336ee64ff26f4f4dfd8969ab.png",
+      "kind": "image"
+    },
+    {
+      "id": "milk-audio",
+      "path": "/v1/media/be26fa2aa378f91383e0eba04226cff38718c5bf4c523f132dbcde175092f42b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "bread-image",
+      "path": "/v1/media/8c4dbc106d87a6a05c546227a3a4fb39165d14cd06d292e6b4a2ca3526df82d7.png",
+      "kind": "image"
+    },
+    {
+      "id": "bread-audio",
+      "path": "/v1/media/f394bea7b6402d630042ee2038fbc10c034e9ebdec27e6b7f18cc8d258c36a84.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ball-image",
+      "path": "/v1/media/7ded84b1b904ec433c6ed373ce08edde850335003a7634dc419a24f7dbf04f33.png",
+      "kind": "image"
+    },
+    {
+      "id": "ball-audio",
+      "path": "/v1/media/da3dd8d2b19f897506cb07e7937db88687efaac073bf5e7be2aed3e119691033.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-1-audio",
+      "path": "/v1/media/80f0bbd803d89fc2cb660380643d0946d7172594614d964666f3a2793569aedb.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-2-audio",
+      "path": "/v1/media/e56f5e5ab94d6c57ca9f67cdc90a4e6a5b05d69fe41a904548cb3281738149dd.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-3-audio",
+      "path": "/v1/media/25873b288e23e2cb2791ec43feae389e6c830fa92b249bfab7160e84c50be274.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-4-audio",
+      "path": "/v1/media/aaf31dd6b1895777368ad3fabe74f4f59a02e514d2c783e3bb23bfe7ef10b40d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-5-audio",
+      "path": "/v1/media/70540e719073badf06ed10ce46557a185eb41272b59074da365322b41583c4cf.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-6-audio",
+      "path": "/v1/media/d5147e21fb808401caf3976d9679116f79de8250c1ad588a5434c236e1f3c229.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-7-audio",
+      "path": "/v1/media/a501448b84012a341c7772a8f659ee08c71cbd0c67a4c8038322fb872243546a.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "sentence-8-audio",
+      "path": "/v1/media/e9d477c6356bce7b8a050730f1f428e3b0b144374896a4c4d764699bcddbc413.wav",
+      "kind": "audio"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Собери фразу: «Я ем хлеб»",
+      "hint": "Тим лисёнок: выбери действие, когда ты ешь хлеб.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w4",
+          "text": "milk",
+          "wordId": "milk"
+        },
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w2",
+          "text": "eat",
+          "wordId": "eat"
+        },
+        {
+          "id": "w3",
+          "text": "bread",
+          "wordId": "bread"
+        }
+      ],
+      "answer": [
+        "i",
+        "eat",
+        "bread"
+      ],
+      "audioId": "sentence-1-audio"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Собери фразу: «Я пью молоко»",
+      "hint": "Тим лисёнок: это предложение про молоко.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w4",
+          "text": "bread",
+          "wordId": "bread"
+        },
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w2",
+          "text": "drink",
+          "wordId": "drink"
+        },
+        {
+          "id": "w3",
+          "text": "milk",
+          "wordId": "milk"
+        }
+      ],
+      "answer": [
+        "i",
+        "drink",
+        "milk"
+      ],
+      "audioId": "sentence-2-audio"
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Собери фразу: «Я умываюсь»",
+      "hint": "Тим лисёнок: подумай о чистоте утром.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w3",
+          "text": "eat",
+          "wordId": "eat"
+        },
+        {
+          "id": "w2",
+          "text": "wash",
+          "wordId": "wash"
+        },
+        {
+          "id": "w1",
+          "text": "i"
+        }
+      ],
+      "answer": [
+        "i",
+        "wash"
+      ],
+      "audioId": "sentence-3-audio"
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Собери фразу: «Я сплю»",
+      "hint": "Тим лисёнок: это действие бывает ночью.",
+      "ageBands": [
+        "6-7"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w3",
+          "text": "drink",
+          "wordId": "drink"
+        },
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w2",
+          "text": "sleep",
+          "wordId": "sleep"
+        }
+      ],
+      "answer": [
+        "i",
+        "sleep"
+      ],
+      "audioId": "sentence-4-audio"
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Собери фразу: «Красный мяч на кровати»",
+      "hint": "Тим лисёнок: найди мяч, его цвет и место.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w8",
+          "text": "read",
+          "wordId": "read"
+        },
+        {
+          "id": "w4",
+          "text": "is"
+        },
+        {
+          "id": "w3",
+          "text": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "w5",
+          "text": "in"
+        },
+        {
+          "id": "w6",
+          "text": "bed",
+          "wordId": "bed"
+        },
+        {
+          "id": "w7",
+          "text": "milk",
+          "wordId": "milk"
+        },
+        {
+          "id": "w1",
+          "text": "the"
+        },
+        {
+          "id": "w2",
+          "text": "red"
+        }
+      ],
+      "answer": [
+        "the",
+        "red",
+        "ball",
+        "is",
+        "in",
+        "bed"
+      ],
+      "audioId": "sentence-5-audio"
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Собери фразу: «Я читаю в кровати»",
+      "hint": "Тим лисёнок: это про книгу и уютное место.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w5",
+          "text": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w4",
+          "text": "bed",
+          "wordId": "bed"
+        },
+        {
+          "id": "w6",
+          "text": "sleep",
+          "wordId": "sleep"
+        },
+        {
+          "id": "w3",
+          "text": "in"
+        },
+        {
+          "id": "w2",
+          "text": "read",
+          "wordId": "read"
+        }
+      ],
+      "answer": [
+        "i",
+        "read",
+        "in",
+        "bed"
+      ],
+      "audioId": "sentence-6-audio"
+    },
+    {
+      "id": "ex-7",
+      "prompt": "Собери фразу: «Я играю с мячом»",
+      "hint": "Тим лисёнок: выбери действие и игрушку.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w6",
+          "text": "bread",
+          "wordId": "bread"
+        },
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w2",
+          "text": "play",
+          "wordId": "play"
+        },
+        {
+          "id": "w7",
+          "text": "wash",
+          "wordId": "wash"
+        },
+        {
+          "id": "w5",
+          "text": "ball",
+          "wordId": "ball"
+        },
+        {
+          "id": "w3",
+          "text": "with"
+        },
+        {
+          "id": "w4",
+          "text": "the"
+        }
+      ],
+      "answer": [
+        "i",
+        "play",
+        "with",
+        "the",
+        "ball"
+      ],
+      "audioId": "sentence-7-audio"
+    },
+    {
+      "id": "ex-8",
+      "prompt": "Собери фразу: «Я иду в кровать»",
+      "hint": "Тим лисёнок: это бывает, когда пора спать.",
+      "ageBands": [
+        "8-9"
+      ],
+      "type": "build-sentence",
+      "tokens": [
+        {
+          "id": "w3",
+          "text": "to"
+        },
+        {
+          "id": "w2",
+          "text": "go"
+        },
+        {
+          "id": "w4",
+          "text": "bed",
+          "wordId": "bed"
+        },
+        {
+          "id": "w1",
+          "text": "i"
+        },
+        {
+          "id": "w6",
+          "text": "play",
+          "wordId": "play"
+        },
+        {
+          "id": "w5",
+          "text": "milk",
+          "wordId": "milk"
+        }
+      ],
+      "answer": [
+        "i",
+        "go",
+        "to",
+        "bed"
+      ],
+      "audioId": "sentence-8-audio"
+    }
+  ]
+}

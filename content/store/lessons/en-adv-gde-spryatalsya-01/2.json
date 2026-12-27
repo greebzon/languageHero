@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adv-gde-spryatalsya-01",
+  "version": 2,
+  "language": "en",
+  "title": "Комната и новые вещи",
+  "presentation": {
+    "intro": "Тим-лисёнок говорит: «Посмотри, сколько вещей в комнате! Давай назовём их по-английски.»",
+    "completionTitle": "Комната названа!",
+    "completionMessage": "Отлично! Ты умеешь называть table, box, bed, chair, basket и ball. Теперь в комнате легко искать игрушки."
+  },
+  "texts": {
+    "en": {
+      "title": "The Room and New Things",
+      "presentation": {
+        "intro": "Tim the fox says: “Look at all the things in the room! Let’s name them in English.”",
+        "completionTitle": "The Room Is Named!",
+        "completionMessage": "Great! You can name table, box, bed, chair, basket and ball. Now it is easy to look for toys in the room."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "Choose the word for the gap.",
+          "hint": "Tim the fox: A basket is a place where you can put a ball."
+        },
+        "ex-2": {
+          "prompt": "Listen to the sentence and choose the picture.",
+          "hint": "Tim the fox: Find the ball on the bed."
+        },
+        "ex-3": {
+          "prompt": "Listen and drag the thing to the right place.",
+          "hint": "Tim the fox: Listen to the words after Put the ball."
+        },
+        "ex-4": {
+          "prompt": "Listen to the sentence and choose the picture.",
+          "hint": "Tim the fox: Find the ball under the table."
+        },
+        "ex-5": {
+          "prompt": "Listen and drag the thing to the right place.",
+          "hint": "Tim the fox: Next to means “close by.”"
+        },
+        "ex-6": {
+          "prompt": "Answer Tim in English.",
+          "hint": "Tim the fox: The question starts with Where. Choose the answer about a place."
+        }
+      },
+      "words": {
+        "bed": {
+          "translation": "A bed = bed"
+        },
+        "box": {
+          "translation": "A box = box"
+        },
+        "ball": {
+          "translation": "A ball = ball"
+        },
+        "chair": {
+          "translation": "A chair = chair"
+        },
+        "table": {
+          "translation": "A table = table"
+        },
+        "basket": {
+          "translation": "A basket = basket"
+        }
+      }
+    },
+    "he": {
+      "title": "החדר ודברים חדשים",
+      "presentation": {
+        "intro": "טים השועל אומר: ״ראו כמה דברים יש בחדר! בואו נקרא להם באנגלית.״",
+        "completionTitle": "החדר קיבל שמות!",
+        "completionMessage": "כל הכבוד! אפשר לקרוא ל-table, box, bed, chair, basket ו-ball בשמות. עכשיו קל לחפש צעצועים בחדר."
+      },
+      "exercises": {
+        "ex-1": {
+          "prompt": "לבחור את המילה החסרה.",
+          "hint": "טים השועל: סל הוא מקום שאפשר לשים בו כדור."
+        },
+        "ex-2": {
+          "prompt": "להקשיב למשפט ולבחור תמונה.",
+          "hint": "טים השועל: למצוא את הכדור על המיטה."
+        },
+        "ex-3": {
+          "prompt": "להקשיב ולגרור את החפץ למקום הנכון.",
+          "hint": "טים השועל: להקשיב למילים שאחרי Put the ball."
+        },
+        "ex-4": {
+          "prompt": "להקשיב למשפט ולבחור תמונה.",
+          "hint": "טים השועל: למצוא את הכדור מתחת לשולחן."
+        },
+        "ex-5": {
+          "prompt": "להקשיב ולגרור את החפץ למקום הנכון.",
+          "hint": "טים השועל: Next to זה ״ליד״."
+        },
+        "ex-6": {
+          "prompt": "לענות לטים באנגלית.",
+          "hint": "טים השועל: השאלה מתחילה ב-Where. לבחור תשובה על מקום."
+        }
+      },
+      "words": {
+        "bed": {
+          "translation": "A bed = מיטה"
+        },
+        "box": {
+          "translation": "A box = קופסה"
+        },
+        "ball": {
+          "translation": "A ball = כדור"
+        },
+        "chair": {
+          "translation": "A chair = כיסא"
+        },
+        "table": {
+          "translation": "A table = שולחן"
+        },
+        "basket": {
+          "translation": "A basket = סל"
+        }
+      }
+    }
+  },
+  "words": [
+    {
+      "id": "table",
+      "text": "A table",
+      "spelling": "table",
+      "translation": "стол",
+      "imageId": "table-image",
+      "audioId": "table-audio"
+    },
+    {
+      "id": "box",
+      "text": "A box",
+      "spelling": "box",
+      "translation": "коробка",
+      "imageId": "box-image",
+      "audioId": "box-audio"
+    },
+    {
+      "id": "bed",
+      "text": "A bed",
+      "spelling": "bed",
+      "translation": "кровать",
+      "imageId": "bed-image",
+      "audioId": "bed-audio"
+    },
+    {
+      "id": "chair",
+      "text": "A chair",
+      "spelling": "chair",
+      "translation": "стул",
+      "imageId": "chair-image",
+      "audioId": "chair-audio"
+    },
+    {
+      "id": "basket",
+      "text": "A basket",
+      "spelling": "basket",
+      "translation": "корзина",
+      "imageId": "basket-image",
+      "audioId": "basket-audio"
+    },
+    {
+      "id": "ball",
+      "text": "A ball",
+      "spelling": "ball",
+      "translation": "мяч",
+      "imageId": "ball-image",
+      "audioId": "ball-audio"
+    }
+  ],
+  "media": [
+    {
+      "id": "table-image",
+      "path": "/v1/media/fd1d831da42ac8cda4933b59adbabc958695c3b46df4106a35c1fd68fd50cdc5.png",
+      "kind": "image"
+    },
+    {
+      "id": "table-audio",
+      "path": "/v1/media/ca2d9c5c01e970d50dd0fb0d61717fd36f6a31245710e25b3f302ba4d3ac2155.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "box-image",
+      "path": "/v1/media/80e183c026b525ddec8c4d9fa8b352260e41b54dce0ddaa100739d91132eff19.png",
+      "kind": "image"
+    },
+    {
+      "id": "box-audio",
+      "path": "/v1/media/cc64faed4914c2f80dab3faf9442f5dcd48919bb703a30548a4d12860d5f281a.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "bed-image",
+      "path": "/v1/media/633b5a7d4ad882167c80cd57d37aceb00291fe3999cd048738eb7934c8527f94.png",
+      "kind": "image"
+    },
+    {
+      "id": "bed-audio",
+      "path": "/v1/media/1c1cf77846c86e90eb9f5723da3b69ffb6989fd0326fa8de8143fa39f7b1bfa0.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "chair-image",
+      "path": "/v1/media/69a7c409f6943ba8ef35393359cc82adebb68b5983624ee0dd78fa40a1603471.png",
+      "kind": "image"
+    },
+    {
+      "id": "chair-audio",
+      "path": "/v1/media/d2401e76eb8db2c1a06e9269c03b3b9d2cfb99024b5922a09d15eac3526aed90.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "basket-image",
+      "path": "/v1/media/edd460a700535d41507d40fabf75b70104d97ae3da630d640844c2272110a888.png",
+      "kind": "image"
+    },
+    {
+      "id": "basket-audio",
+      "path": "/v1/media/986c7476aa8ce79dd379dd54c0579c59aa8f1c0d3d1f9bad02480fa122defd6f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ball-image",
+      "path": "/v1/media/7ded84b1b904ec433c6ed373ce08edde850335003a7634dc419a24f7dbf04f33.png",
+      "kind": "image"
+    },
+    {
+      "id": "ball-audio",
+      "path": "/v1/media/da3dd8d2b19f897506cb07e7937db88687efaac073bf5e7be2aed3e119691033.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-line-1-audio",
+      "path": "/v1/media/48148bde51683bccb99ce6ff26449af091975e7d67d4846351e320aef0642170.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-2-line-1-audio",
+      "path": "/v1/media/ab56cc972d24ded8a3a2284cbe5a8b251e6b8cfe3f931d69e3e29bbbf913b3f4.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-3-line-1-audio",
+      "path": "/v1/media/b56a0aa947882ed2dba3f8ffc6675b3d8f9a3651bbb233006b6d6a91db6f782b.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-3-line-2-audio",
+      "path": "/v1/media/3625e785bb411913f113b0b555891faf22645d03df828ffef045a62cfe07bc7d.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-3-line-3-audio",
+      "path": "/v1/media/4bad12157cb865f61d8f5f73f95a5f6a27280208c0ca4a05965dfc4b6445ab18.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-3-line-4-audio",
+      "path": "/v1/media/afe1d747ae708172b149207b3c4bfab88fed4a57a0cfabb60b273298e63927cb.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-4-line-1-audio",
+      "path": "/v1/media/94b691ee73a80daf23c6edb714692cce551df9f31651ad6f1e1a072433667a8f.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-5-line-1-audio",
+      "path": "/v1/media/f0179f203308adcaeecaa2d9d691f4098a828b4707dc1ac152eb98fde153932c.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-6-line-1-audio",
+      "path": "/v1/media/bb99bd6b511c968fdac0070574296783cb70d03c554b5630963df9230bef3644.wav",
+      "kind": "audio"
+    },
+    {
+      "id": "ex-1-scene-1-image",
+      "path": "/v1/media/f838c3377678dbb12e82e53a2b0ceb93d47fe6ca39194fa30ddbcb4af2fb38dd.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-2-scene-1-image",
+      "path": "/v1/media/3e2e8e7b1cdceb3c64f4383b0b5939a1e7fda28ee68e02c5b08ffea26829eacc.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-2-scene-2-image",
+      "path": "/v1/media/4fd20d48efad8c7f8580872c33d0e1405e1ed5108fa9a433fbd4c44d551c3242.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-2-scene-3-image",
+      "path": "/v1/media/215be06cbdf8933e75d8f574333f7606b254bee1ff93ccd961483710eb5f98ea.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-5-scene-1-image",
+      "path": "/v1/media/b20ed728e74021d944a70812d2d27eb572620e9328db9a51b6791230a128c296.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-6-scene-1-image",
+      "path": "/v1/media/23d9f2c882ee44bd0dad58dc6493cd0f27f53cc99296e79c6a8bc3ce45f8d79b.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-6-scene-2-image",
+      "path": "/v1/media/0e1a0033fc72e2fbb678e15d09d796ecf579651982bcd82dd887ef775b3b87c9.png",
+      "kind": "image"
+    },
+    {
+      "id": "ex-6-scene-3-image",
+      "path": "/v1/media/bd0e042b7074cb6d337d3385a636b1648419738fe28ac1e934120b3686cdaa11.png",
+      "kind": "image"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-1",
+      "prompt": "Выбери слово для пропуска.",
+      "hint": "Тим-лисёнок: Корзина — это место, куда можно положить мяч.",
+      "type": "fill-gap",
+      "before": "The ball is in the",
+      "after": ".",
+      "options": [
+        {
+          "id": "table",
+          "text": "table",
+          "wordId": "table"
+        },
+        {
+          "id": "box",
+          "text": "box",
+          "wordId": "box"
+        },
+        {
+          "id": "bed",
+          "text": "bed",
+          "wordId": "bed"
+        },
+        {
+          "id": "basket",
+          "text": "basket",
+          "wordId": "basket"
+        }
+      ],
+      "answerId": "basket",
+      "audioId": "ex-4-line-1-audio"
+    },
+    {
+      "id": "ex-2",
+      "prompt": "Послушай фразу и выбери картинку.",
+      "hint": "Тим-лисёнок: Найди мячик на кровати.",
+      "type": "scene-choice",
+      "phrase": "The ball is on the bed.",
+      "audioId": "ex-6-line-1-audio",
+      "options": [
+        {
+          "id": "s2",
+          "imageId": "ex-6-scene-2-image"
+        },
+        {
+          "id": "s1",
+          "imageId": "ex-6-scene-1-image"
+        },
+        {
+          "id": "s3",
+          "imageId": "ex-6-scene-3-image"
+        }
+      ],
+      "answerId": "s1",
+      "wordIds": [
+        "bed",
+        "ball"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "prompt": "Послушай и перетащи предмет на нужное место.",
+      "hint": "Тим-лисёнок: Слушай слова after Put the ball.",
+      "type": "place-it",
+      "instruction": "Put the ball under the table.",
+      "audioId": "ex-1-line-1-audio",
+      "sceneImageId": "ex-1-scene-1-image",
+      "itemImageId": "ball-image",
+      "zones": [
+        {
+          "id": "z1",
+          "box": {
+            "x": 0.072,
+            "y": 0.484,
+            "w": 0.208,
+            "h": 0.125
+          }
+        },
+        {
+          "id": "z2",
+          "box": {
+            "x": 0.386,
+            "y": 0.265,
+            "w": 0.125,
+            "h": 0.142
+          }
+        },
+        {
+          "id": "z3",
+          "box": {
+            "x": 0.738,
+            "y": 0.332,
+            "w": 0.196,
+            "h": 0.249
+          }
+        }
+      ],
+      "answerId": "z1",
+      "wordIds": [
+        "ball"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "prompt": "Послушай фразу и выбери картинку.",
+      "hint": "Тим-лисёнок: Найди мячик под столом.",
+      "type": "scene-choice",
+      "phrase": "The ball is under the table.",
+      "audioId": "ex-2-line-1-audio",
+      "options": [
+        {
+          "id": "s3",
+          "imageId": "ex-2-scene-3-image"
+        },
+        {
+          "id": "s1",
+          "imageId": "ex-2-scene-1-image"
+        },
+        {
+          "id": "s2",
+          "imageId": "ex-2-scene-2-image"
+        }
+      ],
+      "answerId": "s1",
+      "wordIds": [
+        "ball",
+        "table"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "prompt": "Послушай и перетащи предмет на нужное место.",
+      "hint": "Тим-лисёнок: Next to значит «рядом».",
+      "type": "place-it",
+      "instruction": "Put the box next to the chair.",
+      "audioId": "ex-5-line-1-audio",
+      "sceneImageId": "ex-5-scene-1-image",
+      "itemImageId": "box-image",
+      "zones": [
+        {
+          "id": "z1",
+          "box": {
+            "x": 0.228,
+            "y": 0.399,
+            "w": 0.125,
+            "h": 0.188
+          }
+        },
+        {
+          "id": "z2",
+          "box": {
+            "x": 0.324,
+            "y": 0.436,
+            "w": 0.179,
+            "h": 0.101
+          }
+        },
+        {
+          "id": "z3",
+          "box": {
+            "x": 0.719,
+            "y": 0.184,
+            "w": 0.231,
+            "h": 0.216
+          }
+        }
+      ],
+      "answerId": "z1",
+      "wordIds": [
+        "box"
+      ]
+    },
+    {
+      "id": "ex-6",
+      "prompt": "Ответь Тиму по-английски.",
+      "hint": "Тим-лисёнок: Вопрос начинается с Where. Выбери ответ про место.",
+      "type": "dialogue",
+      "question": "Where is the box?",
+      "audioId": "ex-3-line-1-audio",
+      "replies": [
+        {
+          "id": "r2",
+          "text": "I like the ball.",
+          "audioId": "ex-3-line-3-audio"
+        },
+        {
+          "id": "r3",
+          "text": "The chair is big.",
+          "audioId": "ex-3-line-4-audio"
+        },
+        {
+          "id": "r1",
+          "text": "It is in the basket.",
+          "audioId": "ex-3-line-2-audio"
+        }
+      ],
+      "answerId": "r1",
+      "wordIds": [
+        "box"
+      ]
+    }
+  ]
+}
